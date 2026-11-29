@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Planet · сервис и магазин игровых консолей, Санкт-Петербург</title>
+<meta name="description" content="Game Planet: ремонт и магазин игровых консолей в Санкт-Петербурге, улица Правды, 7. Рейтинг 5.0 на 636 отзывах в 2ГИС.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b14;--bg2:#10122080;--card:#12142a;--ink:#eef0ff;--ink2:#9aa0c8;--line:#232749;--neon:#7c5cff;--cyan:#21e6ff;--pink:#ff3d8b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:#000;color:#8fa0ff;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,11,20,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Rajdhani,sans-serif;font-weight:700;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--neon),var(--cyan));display:grid;place-items:center;font-style:normal;font-size:20px}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:14px 24px;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:linear-gradient(135deg,var(--neon),#5b8bff);color:#fff;box-shadow:0 12px 30px -10px rgba(124,92,255,.9)}
+.b2{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.hero{padding:64px 0 44px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.tag{display:inline-flex;gap:8px;background:#1a1d3d;color:var(--cyan);font-weight:700;font-size:13px;padding:7px 14px;border-radius:99px;border:1px solid var(--line)}
+h1{font-family:Rajdhani,sans-serif;font-weight:700;font-size:64px;line-height:1;margin:18px 0;text-transform:uppercase;letter-spacing:.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--neon),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--ink2);max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.facts b{display:block;font-family:Rajdhani,sans-serif;font-size:40px;color:var(--cyan)}.facts span{font-size:14px;color:var(--ink2)}
+.art{aspect-ratio:1/1;border-radius:32px;background:radial-gradient(circle at 30% 20%,#2c2670,#0f1130 60%);border:1px solid var(--line);position:relative;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(10,11,20,.88);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;align-items:center;gap:14px}
+.badge b{font-family:Rajdhani,sans-serif;font-size:36px;color:var(--cyan)}.badge span{font-size:14px;color:var(--ink2)}
+section{padding:70px 0}
+h2{font-family:Rajdhani,sans-serif;font-weight:700;font-size:44px;line-height:1.05;text-transform:uppercase}
+.sub{color:var(--ink2);margin-top:10px;max-width:620px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--neon);transform:translateY(-3px)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#1d2050;display:grid;place-items:center;font-size:26px;margin-bottom:14px}
+.card h3{font-size:19px;font-weight:700;margin-bottom:6px}.card p{color:var(--ink2);font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.st{border-top:2px solid var(--pink);padding-top:16px}.st b{font-family:Rajdhani,sans-serif;font-size:32px;color:var(--pink)}.st h4{font-size:18px;margin:4px 0}.st p{color:var(--ink2);font-size:14.5px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+.panel label{display:block;font-weight:700;font-size:14px;margin:16px 0 7px;color:var(--ink2)}.panel label:first-child{margin-top:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px solid var(--line);background:transparent;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer;font-family:inherit;color:var(--ink)}
+.chip.on{background:#241f66;border-color:var(--neon);color:#fff}
+input[type=text],input[type=tel]{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);font:inherit;background:#0c0e22;color:var(--ink)}
+.ok{display:none;margin-top:14px;padding:14px;border-radius:12px;background:#10361f;color:#6ff0a0;font-weight:700}
+.info{background:linear-gradient(160deg,#1a1d44,#12142a);border:1px solid var(--line);border-radius:24px;padding:30px}.info h3{font-family:Rajdhani,sans-serif;font-size:30px;text-transform:uppercase;margin-bottom:12px}
+.info p{margin:8px 0;font-size:16px}.info a{font-weight:700;border-bottom:2px solid var(--cyan)}
+.rev{margin-top:18px;background:#0c0e22;border-radius:14px;padding:14px 16px;font-size:14px;color:var(--ink2)}
+footer{padding:34px 0;text-align:center;color:var(--ink2);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){.hero,.book{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}h1{font-size:44px}h2{font-size:34px}.links{display:none}.hero{padding-top:34px}}
+</style></head><body>
+<div class="demo">Демо-версия сайта, подготовленная специально для Game Planet</div>
+<header><div class="wrap nav"><a class="logo" href="#"><i>🎮</i>Game Planet</a>
+<nav class="links"><a href="#what">Что у нас</a><a href="#how">Как проходит ремонт</a><a href="#book">Заявка</a><a href="#contacts">Контакты</a></nav>
+<a class="btn b1" href="#book">Оставить заявку</a></div></header>
+<main>
+<div class="wrap hero"><div>
+<span class="tag">⭐ 5.0 в 2ГИС · Санкт-Петербург</span>
+<h1>Сервис и магазин <em>игровых консолей</em></h1>
+<p class="lead">Game Planet: ремонт консолей и цифровой техники, видеоигры, диски и аудио-видеотехника в Санкт-Петербурге. Оставьте заявку на сайте, и она придёт мастеру прямо в Telegram.</p>
+<div class="cta"><a class="btn b1" href="#book">Заявка на ремонт</a><a class="btn b2" href="tel:+79313478755">+7 931 347-87-55</a></div>
+<div class="facts"><div><b>5.0</b><span>рейтинг в 2ГИС</span></div><div><b>636</b><span>отзывов</span></div><div><b>1 мин</b><span>на заявку</span></div></div>
+</div>
+<div class="art"><svg viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#21e6ff"/></linearGradient></defs>
+<circle cx="330" cy="70" r="60" fill="#ff3d8b" opacity=".18"/><circle cx="60" cy="330" r="90" fill="#21e6ff" opacity=".12"/>
+<g transform="translate(55 105)"><path d="M40 20h210c28 0 50 22 56 58l12 74c4 26-14 48-40 48-14 0-26-6-34-18l-14-20H80l-14 20c-8 12-20 18-34 18-26 0-44-22-40-48l12-74c6-36 28-58 56-58z" fill="#181b3d" stroke="url(#g)" stroke-width="5"/>
+<rect x="64" y="70" width="60" height="16" rx="8" fill="url(#g)"/><rect x="86" y="48" width="16" height="60" rx="8" fill="url(#g)"/>
+<circle cx="214" cy="62" r="13" fill="#ff3d8b"/><circle cx="246" cy="92" r="13" fill="#21e6ff"/><circle cx="182" cy="92" r="13" fill="#7c5cff"/><circle cx="214" cy="122" r="13" fill="#6ff0a0"/></g></svg>
+<div class="badge"><b>5.0</b><span>Средняя оценка по 636 отзывам в 2ГИС</span></div></div></div>
+
+<section id="what"><div class="wrap"><h2>Что у нас</h2><p class="sub">Сервис и магазин в одном месте.</p>
+<div class="grid"><div class="card"><div class="ic">🛠️</div><h3>Ремонт компьютеров и цифровой техники</h3><p>Диагностика и ремонт: заявка уходит мастеру сразу.</p></div>
+<div class="card"><div class="ic">🎮</div><h3>Видеоигры</h3><p>Игры для консолей в магазине Game Planet.</p></div>
+<div class="card"><div class="ic">💿</div><h3>CD и DVD диски</h3><p>Диски и носители для коллекции и для игры.</p></div>
+<div class="card"><div class="ic">🔊</div><h3>Аудио- и видеотехника</h3><p>Техника для дома и игровых вечеров.</p></div>
+<div class="card"><div class="ic">💬</div><h3>Ответ в мессенджере</h3><p>Заявки приходят мастеру в Telegram, ответ быстрее.</p></div>
+<div class="card"><div class="ic">📍</div><h3>Удобный адрес</h3><p>Санкт-Петербург, улица Правды, 7.</p></div></div></div></section>
+
+<section id="how"><div class="wrap"><h2>Как проходит ремонт</h2><p class="sub">Три простых шага от заявки до готовой техники.</p>
+<div class="steps"><div class="st"><b>01</b><h4>Заявка</h4><p>Опишите, что случилось с консолью или техникой.</p></div><div class="st"><b>02</b><h4>Диагностика</h4><p>Мастер оценит неисправность и согласует с вами.</p></div><div class="st"><b>03</b><h4>Возврат</h4><p>Забираете отремонтированное устройство на улице Правды, 7.</p></div></div></div></section>
+
+<section id="book"><div class="wrap"><h2>Заявка на ремонт</h2><p class="sub">Это демо: форма показывает, как заявки будут приходить вам в Telegram.</p>
+<div class="book"><div class="panel"><label>Что нужно починить</label><div class="chips" id="t"><button class="chip on">🎮 Консоль</button><button class="chip">💻 Компьютер</button><button class="chip">📺 Другая техника</button></div>
+<label>Что случилось</label><input type="text" placeholder="Коротко опишите проблему">
+<label>Имя</label><input type="text" placeholder="Как к вам обращаться">
+<label>Телефон или Telegram</label><input type="tel" placeholder="+7 ___ ___-__-__">
+<button class="btn b1" style="margin-top:20px;width:100%" id="send">Отправить заявку</button><div class="ok" id="ok">Заявка отправлена! Мастер свяжется с вами в ближайшее время.</div></div>
+<div class="info" id="contacts"><h3>Контакты</h3><p>📍 Санкт-Петербург, улица Правды, 7</p><p>📞 <a href="tel:+79313478755">+7 931 347-87-55</a></p><p>💬 <a href="https://vk.ru/gameplanetspb">vk.ru/gameplanetspb</a></p><p>⭐ Рейтинг в 2ГИС: 5.0 (636 отзывов)</p><div class="rev">Адрес, телефон, ВКонтакте и рейтинг взяты из карточки Game Planet в 2ГИС.</div></div></div></div></section>
+</main>
+<footer><div class="wrap">© Game Planet, сервис и магазин игровых консолей, Санкт-Петербург</div></footer>
+<script>
+document.querySelectorAll('#t .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#t .chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}});
+document.getElementById('send').onclick=function(){document.getElementById('ok').style.display='block'};
+</script></body></html>
