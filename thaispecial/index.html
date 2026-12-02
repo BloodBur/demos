@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тай Спешл - тайский массаж и SPA в Ростове-на-Дону</title>
+<meta name="description" content="Тай Спешл на переулке Семашко, 23: настоящий тайский массаж от мастеров из Таиланда, SPA для двоих, подарочные сертификаты.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14110d;--bg2:#1d1913;--card:#241f17;--gold:#c9a45c;--gold2:#e2c487;--cream:#f3ead9;--mute:#b3a68f;--line:rgba(201,164,92,.22);--green:#2f4a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+header{position:sticky;top:0;z-index:30;background:rgba(20,17,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;letter-spacing:.04em;color:var(--gold2)}
+.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:-4px}
+nav{display:flex;gap:28px;font-size:14px;color:var(--mute)}
+nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.bg{background:var(--gold);color:#1a140c}.bg:hover{background:var(--gold2)}
+.bo{border:1px solid var(--line);color:var(--cream);background:transparent}
+.hdb{padding:10px 18px;font-size:14px}
+.hero{position:relative;padding:80px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(201,164,92,.22),transparent 65%)}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:var(--gold2)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:68px;line-height:1.02;margin:22px 0 18px}
+h1 em{color:var(--gold2)}
+.lead{font-size:18px;color:var(--mute);max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.offer{margin-top:30px;display:inline-flex;align-items:center;gap:14px;background:var(--green);border-radius:18px;padding:14px 20px}
+.offer b{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--gold2);line-height:1}
+.offer span{font-size:14px}
+.lotus{position:relative;aspect-ratio:4/5;border-radius:240px 240px 30px 30px;background:linear-gradient(170deg,#3a2e1f,#1d1913 70%);border:1px solid var(--line);overflow:hidden}
+.lotus svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;left:18px;bottom:22px;right:18px;background:rgba(20,17,13,.85);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.badge b{font-family:"Cormorant Garamond",serif;font-size:32px;color:var(--gold2)}
+.badge span{font-size:12px;color:var(--mute)}
+section{padding:80px 0}
+.kick{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:46px;line-height:1.1;margin-top:10px}
+.sub{color:var(--mute);margin-top:12px;max-width:600px}
+.rit{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.ri{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px}
+.ri i{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold)}
+.ri h4{font-size:16px;margin:8px 0 6px}.ri p{font-size:14px;color:var(--mute)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.tab{padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px Manrope;cursor:pointer}
+.tab.on{background:var(--gold);color:#1a140c;border-color:var(--gold)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.sv h3{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;color:var(--gold2)}
+.sv p{font-size:14px;color:var(--mute);flex:1}
+.sv button{align-self:flex-start;margin-top:6px;background:transparent;border:1px solid var(--gold);color:var(--gold2);padding:9px 16px;border-radius:999px;font:600 13px Manrope;cursor:pointer}
+.sv button:hover{background:var(--gold);color:#1a140c}
+.pair{background:linear-gradient(135deg,#2f4a3a,#1d2a22);border-radius:30px;padding:50px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.pair h2{font-size:42px}
+.gift{border:1px dashed var(--gold);border-radius:22px;padding:28px;text-align:center}
+.gift b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold2);display:block}
+.gift p{font-size:14px;color:var(--mute);margin:8px 0 16px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.rv{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:24px}
+.rv .st{color:var(--gold);letter-spacing:3px;font-size:14px}
+.rv p{margin-top:10px;font-size:15px}
+.rv small{display:block;margin-top:12px;color:var(--mute);font-size:12px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.form input,.form select{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:#16120d;color:var(--cream);font:15px Manrope}
+.form .ok{display:none;text-align:center;padding:20px 0}
+.form .ok b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold2);display:block}
+.info li{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info li span{color:var(--mute);text-align:right}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:13px;color:var(--mute)}
+.fl{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:960px){.hg,.pair,.book{grid-template-columns:1fr}.rit{grid-template-columns:repeat(2,1fr)}.svc,.rev{grid-template-columns:1fr 1fr}nav{display:none}h1{font-size:48px}.lotus{max-width:400px;width:100%;margin:0 auto}.pair{padding:32px}}
+@media(max-width:560px){.wrap{padding:0 16px}.rit,.svc,.rev{grid-template-columns:1fr}h1{font-size:40px}h2,.pair h2{font-size:34px}.hero{padding:40px 0 50px}section{padding:56px 0}.hdb{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="logo" href="#top">Тай Спешл<small>THAI MASSAGE &amp; SPA</small></a>
+<nav><a href="#ritual">Ритуал</a><a href="#menu">Программы</a><a href="#gift">Сертификаты</a><a href="#reviews">Отзывы</a><a href="#book">Запись</a></nav>
+<a class="btn bg hdb" href="#book">Записаться</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap hg">
+<div>
+<span class="pill">★ 4,9 · 102 отзыва в 2ГИС</span>
+<h1>Настоящий <em>тайский</em> массаж в&nbsp;центре Ростова</h1>
+<p class="lead">Мастера из Таиланда, свечи, травяные ароматы и чай после сеанса. Час, после которого вы выходите другим человеком.</p>
+<div class="cta"><a class="btn bg" href="#book">Выбрать время</a><a class="btn bo" href="tel:+79895451010">+7 989 545-10-10</a></div>
+<div class="offer"><b>-10%</b><span>на первый визит</span></div>
+</div>
+<div class="lotus">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="gl" cx="50%" cy="45%"><stop offset="0" stop-color="#e2c487" stop-opacity=".45"/><stop offset="1" stop-color="#e2c487" stop-opacity="0"/></radialGradient></defs>
+<circle cx="200" cy="230" r="170" fill="url(#gl)"/>
+<g fill="none" stroke="#c9a45c" stroke-width="2">
+<path d="M200 330c-30-50-30-110 0-160 30 50 30 110 0 160z" fill="#c9a45c" fill-opacity=".18"/>
+<path d="M200 330c-60-25-95-80-90-140 50 20 85 75 90 140z" fill="#c9a45c" fill-opacity=".12"/>
+<path d="M200 330c60-25 95-80 90-140-50 20-85 75-90 140z" fill="#c9a45c" fill-opacity=".12"/>
+<path d="M200 330c-85-5-140-50-150-105 55 0 115 40 150 105z"/>
+<path d="M200 330c85-5 140-50 150-105-55 0-115 40-150 105z"/>
+<path d="M90 345c70 18 150 18 220 0"/></g>
+<g fill="#e2c487"><circle cx="120" cy="120" r="2"/><circle cx="300" cy="95" r="2.5"/><circle cx="330" cy="170" r="1.6"/><circle cx="80" cy="200" r="1.8"/><circle cx="250" cy="60" r="1.5"/></g>
+</svg>
+<div class="badge"><div><b>4,9</b><br><span>рейтинг в 2ГИС</span></div><div style="text-align:right"><b>102</b><br><span>отзыва гостей</span></div></div>
+</div>
+</div></div>
+
+<section id="ritual" style="background:var(--bg2)"><div class="wrap">
+<span class="kick">Как у нас всё устроено</span>
+<h2 class="serif">Ритуал, как в Таиланде</h2>
+<p class="sub">Гости в отзывах чаще всего вспоминают не только массаж, но и всё, что вокруг него.</p>
+<div class="rit">
+<div class="ri"><i>01</i><h4>Встреча и чай</h4><p>Администратор поможет выбрать программу под ваше самочувствие.</p></div>
+<div class="ri"><i>02</i><h4>Омовение ног</h4><p>Перед сеансом, как принято в Таиланде.</p></div>
+<div class="ri"><i>03</i><h4>Мастера из Таиланда</h4><p>Классическая тайская техника, свечи, тайская музыка и ароматы.</p></div>
+<div class="ri"><i>04</i><h4>Лёгкость после</h4><p>Уходит напряжение в спине и плечах, хочется вернуться снова.</p></div>
+</div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+<span class="kick">Программы</span>
+<h2 class="serif">Выберите свой массаж</h2>
+<p class="sub">Нажмите «Записаться» у программы, и она сразу подставится в форму записи.</p>
+<div class="tabs" id="tabs"></div>
+<div class="svc" id="svc"></div>
+</div></section>
+
+<section id="gift" style="padding-top:0"><div class="wrap">
+<div class="pair">
+<div><span class="kick">Для двоих и в подарок</span><h2 class="serif">SPA для двоих и парный массаж</h2><p class="sub" style="color:#c9d6cc">Одна из самых популярных программ: вдвоём в одной комнате, в одно время. Гости часто приходят парой в день рождения или годовщину.</p><div class="cta"><a class="btn bg" href="#book" data-pick="SPA для двоих">Записаться вдвоём</a></div></div>
+<div class="gift"><b>Подарочный сертификат</b><p>На любую программу или сумму. Отличный подарок близким.</p><a class="btn bo" href="#book" data-pick="Подарочный сертификат">Заказать сертификат</a></div>
+</div>
+</div></section>
+
+<section id="reviews" style="background:var(--bg2)"><div class="wrap">
+<span class="kick">Отзывы из 2ГИС</span>
+<h2 class="serif">Что говорят гости</h2>
+<div class="rev">
+<div class="rv"><div class="st">★★★★★</div><p>«Лучший массаж в Ростове! Невероятные ощущения, тёплый приём, гостеприимный администратор!»</p><small>отзыв в 2ГИС</small></div>
+<div class="rv"><div class="st">★★★★★</div><p>«Шикарное место! Тайский массаж на высшем уровне, перед массажем моют ноги, как в Таиланде».</p><small>отзыв в 2ГИС</small></div>
+<div class="rv"><div class="st">★★★★★</div><p>«Попробовала массаж с травяными мешочками, очень необычный и приятный опыт».</p><small>отзыв в 2ГИС</small></div>
+</div>
+</div></section>
+
+<section id="book"><div class="wrap book">
+<div>
+<span class="kick">Запись</span>
+<h2 class="serif">Выберите время</h2>
+<p class="sub">Оставьте заявку, администратор напишет вам и подтвердит запись.</p>
+<ul class="info" style="margin-top:24px">
+<li>Адрес <span>Ростов-на-Дону, переулок Семашко, 23</span></li>
+<li>Телефон <span>+7 989 545-10-10</span></li>
+<li>Оплата <span>картой, наличными, переводом, по QR</span></li>
+<li>Первый визит <span>скидка 10%</span></li>
+</ul>
+</div>
+<div class="form" id="form">
+<div id="fw">
+<select id="prog"></select>
+<input id="nm" placeholder="Ваше имя" style="margin-top:10px">
+<input id="ph" placeholder="Телефон" inputmode="tel" style="margin-top:10px">
+<input id="dt" placeholder="Удобный день и время" style="margin-top:10px">
+<button class="btn bg" id="go" style="width:100%;margin-top:12px">Записаться</button>
+</div>
+<div class="ok" id="ok"><b>Заявка принята</b>Администратор скоро напишет вам. В рабочей версии заявка сразу приходит в Telegram салона.</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap fl"><span>Тай Спешл, Ростов-на-Дону, переулок Семашко, 23. Демо-версия сайта.</span><span>+7 989 545-10-10</span></div></footer>
+
+<script>
+var S=[
+{c:'Массаж',n:'Тайский массаж',d:'Классика: растяжки, акупрессура, работа со всем телом. Для тех, кто хочет почувствовать себя заново.'},
+{c:'Массаж',n:'Релаксирующий массаж',d:'Мягкий масляный массаж, чтобы выдохнуть после тяжёлой недели.'},
+{c:'Массаж',n:'Спортивный массаж',d:'После тренировок и нагрузок: глубокая проработка мышц.'},
+{c:'Массаж',n:'Массаж в 4 руки',d:'Два мастера синхронно. Самое глубокое расслабление.'},
+{c:'Массаж',n:'Массаж лица',d:'Снимает напряжение и отёки, лицо выглядит свежее.'},
+{c:'Массаж',n:'Массаж для беременных',d:'Бережная техника в удобном положении.'},
+{c:'SPA',n:'SPA для двоих',d:'Парная программа в одной комнате: идеально в подарок.'},
+{c:'SPA',n:'Стоунтерапия',d:'Тёплые камни глубоко прогревают и расслабляют.'},
+{c:'SPA',n:'Обёртывание',d:'Уход за кожей и тонус, хорошо сочетается с массажем.'},
+{c:'SPA',n:'Антицеллюлитный массаж',d:'Интенсивная работа с проблемными зонами.'},
+{c:'SPA',n:'Лимфодренаж',d:'Лёгкость в теле, уходят отёки.'},
+{c:'Детям',n:'Детский массаж',d:'Мягкий массаж для детей, по согласованию с родителями.'}];
+var cat='Все';
+function tabs(){var h='';['Все','Массаж','SPA','Детям'].forEach(function(x){h+='<button class="tab'+(x==cat?' on':'')+'" data-t="'+x+'">'+x+'</button>'});document.getElementById('tabs').innerHTML=h}
+function svc(){var h='';S.forEach(function(x){if(cat!='Все'&&x.c!=cat)return;h+='<div class="sv"><h3>'+x.n+'</h3><p>'+x.d+'</p><button data-pick="'+x.n+'">Записаться</button></div>'});document.getElementById('svc').innerHTML=h}
+function opts(){var h='';S.concat([{n:'Подарочный сертификат'}]).forEach(function(x){h+='<option>'+x.n+'</option>'});document.getElementById('prog').innerHTML=h}
+document.addEventListener('click',function(e){var t=e.target;
+if(t.dataset.t){cat=t.dataset.t;tabs();svc()}
+if(t.dataset.pick){e.preventDefault();document.getElementById('prog').value=t.dataset.pick;document.getElementById('book').scrollIntoView({behavior:'smooth'})}
+if(t.id=='go'){var n=document.getElementById('nm').value.trim(),p=document.getElementById('ph').value.trim();if(!n||!p){document.getElementById(n?'ph':'nm').focus();return}document.getElementById('fw').style.display='none';document.getElementById('ok').style.display='block'}
+});
+tabs();svc();opts();
+</script>
+</body>
+</html>
