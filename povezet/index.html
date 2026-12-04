@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>«Повезёт» — доставка в Георгиевске</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf6;--ink:#14231a;--muted:#5c6b61;--green:#0f8a4f;--green2:#0b6b3d;--sun:#ffc93c;--card:#fff;--line:#e7eae3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:30;background:rgba(251,250,246,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:Unbounded,sans-serif;font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--sun);display:grid;place-items:center;font-style:normal;font-size:18px}
+nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:500}
+nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;border:none;border-radius:14px;padding:15px 26px;font:800 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--green2);transform:translateY(-1px)}
+.btn.y{background:var(--sun);color:var(--ink)}
+.btn.y:hover{background:#f3b815}
+.hero{padding:60px 0 80px;background:radial-gradient(circle at 85% 20%,#fff1c4 0,transparent 45%),radial-gradient(circle at 10% 90%,#dff3e6 0,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#e7f5ec;color:var(--green2);font-weight:700;font-size:13px;padding:7px 14px;border-radius:30px;margin-bottom:20px}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(15,138,79,.18)}
+h1{font-family:Unbounded,sans-serif;font-size:clamp(34px,5.2vw,60px);line-height:1.05;font-weight:800;letter-spacing:-1px}
+h1 span{background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.lead{font-size:18px;color:var(--muted);margin:22px 0 30px;max-width:540px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
+.stats b{font-family:Unbounded,sans-serif;font-size:28px;display:block}
+.stats small{color:var(--muted);font-size:13px}
+.phone{background:var(--ink);border-radius:36px;padding:14px;box-shadow:0 40px 70px -35px rgba(20,35,26,.6);max-width:360px;margin-left:auto}
+.screen{background:var(--bg);border-radius:26px;overflow:hidden}
+.sh{background:var(--green);color:#fff;padding:18px}
+.sh small{opacity:.8;font-size:12px}
+.sh div{font-weight:800;font-size:17px}
+.track{padding:16px;display:grid;gap:10px}
+.tr{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tr .e{width:38px;height:38px;border-radius:11px;background:#fff3cf;display:grid;place-items:center;font-size:19px;flex:none}
+.tr p{font-size:13px;color:var(--muted)}
+.tr strong{font-size:14px;display:block;color:var(--ink)}
+.tr.on{border-color:var(--green);background:#f0faf4}
+.bar{height:6px;border-radius:6px;background:#e7eae3;overflow:hidden;margin:4px 16px 18px}
+.bar i{display:block;height:100%;width:72%;background:var(--green);border-radius:6px;animation:go 3s ease-in-out infinite alternate}
+@keyframes go{from{width:35%}to{width:88%}}
+section{padding:84px 0}
+h2{font-family:Unbounded,sans-serif;font-size:clamp(26px,3.6vw,40px);line-height:1.1;margin-bottom:12px;letter-spacing:-.5px}
+.sub{color:var(--muted);max-width:600px;margin-bottom:40px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
+.cat:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(20,35,26,.45)}
+.cat .ic{font-size:36px;margin-bottom:16px;display:block}
+.cat h3{font-size:18px;margin-bottom:6px}
+.cat p{color:var(--muted);font-size:14px}
+.cat.main{background:var(--green);color:#fff;border-color:var(--green)}
+.cat.main p{color:#d4f0df}
+.how{background:var(--ink);color:#fff;border-radius:34px;padding:56px}
+.how .sub{color:#b8c6bd}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.st{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px}
+.st em{font-style:normal;font-family:Unbounded,sans-serif;color:var(--sun);font-size:30px;display:block;margin-bottom:8px}
+.st p{color:#c9d4cd;font-size:15px}
+.partners{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pt{background:var(--card);border:1px dashed #c9d1c6;border-radius:18px;padding:20px;text-align:center;color:var(--muted);font-size:14px}
+.pt b{display:block;font-size:30px;margin-bottom:6px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.order{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;box-shadow:0 30px 60px -40px rgba(20,35,26,.5)}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:500}
+input,textarea,select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font:15px Manrope,sans-serif;background:#fcfdfb}
+textarea{min-height:90px;resize:vertical}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{padding:9px 14px;border-radius:12px;border:1px solid var(--line);cursor:pointer;font-size:14px;font-weight:700;user-select:none;background:#fff}
+.tab.on{background:var(--sun);border-color:var(--sun)}
+.ok{display:none;text-align:center;padding:30px}
+.ok b{font-family:Unbounded,sans-serif;font-size:22px;display:block;margin-bottom:8px}
+.perks{display:grid;gap:14px}
+.perk{display:flex;gap:14px;align-items:flex-start}
+.perk span{width:42px;height:42px;border-radius:12px;background:#e7f5ec;display:grid;place-items:center;font-size:20px;flex:none}
+.perk p{color:var(--muted);font-size:14px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.rv .s{color:#f0a500;margin-bottom:10px;letter-spacing:2px}
+.rv p{font-size:15px}
+.rv small{display:block;margin-top:14px;color:var(--muted)}
+.contact{background:var(--sun);border-radius:34px;padding:46px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact h2{margin:0}
+.contact p{margin-top:8px;font-weight:500}
+footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;box-shadow:0 14px 30px -10px rgba(15,138,79,.7)}
+@media(max-width:900px){
+ nav{display:none}
+ .hero .wrap,.order{grid-template-columns:1fr}
+ .phone{margin:0 auto}
+ .cats,.partners{grid-template-columns:1fr 1fr}
+ .steps,.reviews{grid-template-columns:1fr}
+ .how,.contact{padding:30px 22px}
+ .row{grid-template-columns:1fr}
+ section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="logo"><i>🚚</i>Повезёт</div>
+ <nav><a href="#what">Что везём</a><a href="#how">Как работаем</a><a href="#order">Заказать</a><a href="#rv">Отзывы</a></nav>
+ <a class="btn" href="tel:+79614428337" style="padding:11px 18px;font-size:14px">📞 Позвонить</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="pill"><b></b>Георгиевск · курьеры на линии</span>
+  <h1>Еда из ресторанов и кафе <span>к вашей двери</span></h1>
+  <p class="lead">Привезём заказ из любимого кафе, а ещё цветы, торты, лекарства и всё, что нужно. Быстро, аккуратно и в целой упаковке.</p>
+  <div class="actions"><a class="btn" href="#order">Оформить доставку</a><a class="btn y" href="#what">Что можем привезти</a></div>
+  <div class="stats">
+   <div><b>5.0</b><small>рейтинг в 2ГИС</small></div>
+   <div><b>с 2021</b><small>возим по городу</small></div>
+   <div><b>24/7</b><small>принимаем заявки на сайте</small></div>
+  </div>
+ </div>
+ <div class="phone"><div class="screen">
+  <div class="sh"><small>Ваш заказ</small><div>Курьер уже в пути 🛵</div></div>
+  <div class="track">
+   <div class="tr"><span class="e">✅</span><div><strong>Заказ принят</strong><p>Оператор подтвердил детали</p></div></div>
+   <div class="tr"><span class="e">🍲</span><div><strong>Забрали из кафе</strong><p>Всё горячее и упаковано</p></div></div>
+   <div class="tr on"><span class="e">🛵</span><div><strong>Едем к вам</strong><p>Курьер позвонит у двери</p></div></div>
+  </div>
+  <div class="bar"><i></i></div>
+ </div></div>
+</div></section>
+
+<section id="what"><div class="wrap">
+ <h2>Что везём</h2>
+ <p class="sub">Главное у нас — еда из ресторанов и кафе города. Но если нужно что-то ещё, просто напишите.</p>
+ <div class="cats">
+  <div class="cat main" data-t="Еда"><span class="ic">🍔</span><h3>Еда из кафе</h3><p>Из ресторанов и кафе Георгиевска, горячим.</p></div>
+  <div class="cat" data-t="Цветы и торты"><span class="ic">💐</span><h3>Цветы и торты</h3><p>К празднику, к свиданию, просто так.</p></div>
+  <div class="cat" data-t="Аптека"><span class="ic">💊</span><h3>Лекарства</h3><p>Заберём заказ из аптеки и привезём.</p></div>
+  <div class="cat" data-t="Поручение"><span class="ic">📦</span><h3>Любые поручения</h3><p>Бытовые мелочи, документы, посылки.</p></div>
+ </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+ <div class="how">
+  <h2>Как это работает</h2>
+  <p class="sub">Три шага, и заказ уже едет к вам.</p>
+  <div class="steps">
+   <div class="st"><em>01</em><h3>Оставляете заявку</h3><p>На сайте или по телефону: что привезти, откуда и куда.</p></div>
+   <div class="st"><em>02</em><h3>Оператор уточняет</h3><p>Перезваниваем, подтверждаем заказ и стоимость доставки.</p></div>
+   <div class="st"><em>03</em><h3>Курьер привозит</h3><p>Аккуратно, вовремя и в целой упаковке. Оплата удобным способом.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>Кафе и рестораны</h2>
+ <p class="sub">Здесь будут карточки ваших заведений-партнёров с меню, чтобы клиент выбирал прямо на сайте.</p>
+ <div class="partners">
+  <div class="pt"><b>🍕</b>Пицца и роллы</div>
+  <div class="pt"><b>🥙</b>Шаурма и выпечка</div>
+  <div class="pt"><b>🍖</b>Шашлык и гриль</div>
+  <div class="pt"><b>🍰</b>Кондитерские</div>
+ </div>
+ <p class="note">В демо-версии категории примерные. В рабочем сайте подставим ваших реальных партнёров и их меню.</p>
+</div></section>
+
+<section id="order" style="padding-top:0"><div class="wrap order">
+ <div>
+  <h2>Оформить доставку</h2>
+  <p class="sub" style="margin-bottom:28px">Заявка уходит оператору, он перезвонит и всё подтвердит.</p>
+  <div class="perks">
+   <div class="perk"><span>⚡</span><div><b>Быстро</b><p>Курьеры работают по всему городу.</p></div></div>
+   <div class="perk"><span>📦</span><div><b>Аккуратно</b><p>Еда приезжает горячей, торты не перевёрнутыми.</p></div></div>
+   <div class="perk"><span>💳</span><div><b>Удобная оплата</b><p>Наличные, перевод с карты или через банк.</p></div></div>
+  </div>
+ </div>
+ <div class="ocard">
+  <form id="f">
+   <div><label>Что везём</label><div class="tabs" id="tabs"><span class="tab on">Еда</span><span class="tab">Цветы и торты</span><span class="tab">Аптека</span><span class="tab">Поручение</span></div></div>
+   <div><label>Откуда и что забрать</label><textarea placeholder="Например: кафе на Пионерской, 2 шаурмы и морс"></textarea></div>
+   <div class="row">
+    <div><label>Адрес доставки</label><input placeholder="Улица, дом, квартира" required></div>
+    <div><label>Когда</label><select><option>Как можно скорее</option><option>Ко времени</option></select></div>
+   </div>
+   <div class="row">
+    <div><label>Имя</label><input placeholder="Как к вам обращаться" required></div>
+    <div><label>Телефон</label><input type="tel" placeholder="+7" required></div>
+   </div>
+   <button class="btn" type="submit" style="justify-content:center">Отправить заявку</button>
+  </form>
+  <div class="ok" id="ok"><b>Заявка принята 🚚</b>Оператор перезвонит в ближайшие минуты.</div>
+ </div>
+</div></section>
+
+<section id="rv" style="padding-top:0"><div class="wrap">
+ <h2>Отзывы клиентов</h2>
+ <p class="sub">Из 2ГИС, без правок.</p>
+ <div class="reviews">
+  <div class="rv"><div class="s">★★★★★</div><p>Пользуемся услугами этой службы доставки уже более 2,5 лет. Операторы внимательно выслушают, курьеры быстро привезут. Заказывали не только еду, но и лекарство и даже цветы.</p><small>2ГИС</small></div>
+  <div class="rv"><div class="s">★★★★★</div><p>Служба доставки мирового уровня, бережное отношение к каждому заказу, привозят всё очень быстро. Если доставка, то только «Повезёт».</p><small>2ГИС</small></div>
+  <div class="rv"><div class="s">★★★★★</div><p>Доставляют быстро и качественно, приезжает всё в целости и сохранности, не перевёрнутое. Цены адекватные. Рекомендую!</p><small>2ГИС</small></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="contact">
+  <div><h2>Удобнее позвонить?</h2><p>Георгиевск, Пионерская улица, 33</p></div>
+  <a class="btn" href="tel:+79614428337">+7 961 442-83-37</a>
+ </div>
+</div></section>
+
+<footer>© Служба доставки «Повезёт», Георгиевск</footer>
+<a class="btn fab" href="#order">🚚 Заказать</a>
+
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.remove('on'));t.classList.add('on')});
+document.querySelectorAll('.cat').forEach(c=>c.onclick=()=>{const v=c.dataset.t;tabs.forEach(x=>x.classList.toggle('on',x.textContent===v));document.getElementById('order').scrollIntoView({behavior:'smooth'})});
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
