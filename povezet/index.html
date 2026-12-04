@@ -69,6 +69,13 @@ h2{font-family:Unbounded,sans-serif;font-size:clamp(26px,3.6vw,40px);line-height
 .pt{background:var(--card);border:1px dashed #c9d1c6;border-radius:18px;padding:20px;text-align:center;color:var(--muted);font-size:14px}
 .pt b{display:block;font-size:30px;margin-bottom:6px}
 .note{font-size:13px;color:var(--muted);margin-top:14px}
+.plist{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pc{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.pc .pl{width:54px;height:54px;border-radius:14px;background:#fff3cf;display:grid;place-items:center;font-size:26px;flex:none}
+.pc b{display:block;font-size:16px}
+.pc small{color:var(--muted);font-size:13px}
+.pc .mn{margin-left:auto;background:#e7f5ec;color:var(--green2);font-weight:800;font-size:14px;padding:9px 14px;border-radius:12px;text-decoration:none}
+.biz{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:#fff8e6;border:1px solid #f3e2b0;border-radius:34px;padding:46px}
 .order{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
 .ocard{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;box-shadow:0 30px 60px -40px rgba(20,35,26,.5)}
 form{display:grid;gap:14px}
@@ -100,6 +107,8 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
  .hero .wrap,.order{grid-template-columns:1fr}
  .phone{margin:0 auto}
  .cats,.partners{grid-template-columns:1fr 1fr}
+ .plist,.biz{grid-template-columns:1fr}
+ .biz{padding:28px 18px}
  .steps,.reviews{grid-template-columns:1fr}
  .how,.contact{padding:30px 22px}
  .row{grid-template-columns:1fr}
@@ -110,7 +119,7 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
 <body>
 <header><div class="wrap">
  <div class="logo"><i>🚚</i>Повезёт</div>
- <nav><a href="#what">Что везём</a><a href="#how">Как работаем</a><a href="#order">Заказать</a><a href="#rv">Отзывы</a></nav>
+ <nav><a href="#what">Что везём</a><a href="#how">Как работаем</a><a href="#order">Заказать</a><a href="#biz">Партнёрам</a><a href="#rv">Отзывы</a></nav>
  <a class="btn" href="tel:+79614428337" style="padding:11px 18px;font-size:14px">📞 Позвонить</a>
 </div></header>
 
@@ -119,7 +128,7 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
   <span class="pill"><b></b>Георгиевск · курьеры на линии</span>
   <h1>Еда из ресторанов и кафе <span>к вашей двери</span></h1>
   <p class="lead">Привезём заказ из любимого кафе, а ещё цветы, торты, лекарства и всё, что нужно. Быстро, аккуратно и в целой упаковке.</p>
-  <div class="actions"><a class="btn" href="#order">Оформить доставку</a><a class="btn y" href="#what">Что можем привезти</a></div>
+  <div class="actions"><a class="btn" href="#order">Оформить доставку</a><a class="btn y" href="#biz">Подключить заведение</a></div>
   <div class="stats">
    <div><b>5.0</b><small>рейтинг в 2ГИС</small></div>
    <div><b>с 2021</b><small>возим по городу</small></div>
@@ -161,15 +170,43 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
- <h2>Кафе и рестораны</h2>
- <p class="sub">Здесь будут карточки ваших заведений-партнёров с меню, чтобы клиент выбирал прямо на сайте.</p>
- <div class="partners">
-  <div class="pt"><b>🍕</b>Пицца и роллы</div>
-  <div class="pt"><b>🥙</b>Шаурма и выпечка</div>
-  <div class="pt"><b>🍖</b>Шашлык и гриль</div>
-  <div class="pt"><b>🍰</b>Кондитерские</div>
+ <h2>Заказать из кафе-партнёров</h2>
+ <p class="sub">Выберите заведение, откройте меню и оформите доставку. Мы заберём и привезём.</p>
+ <div class="plist">
+  <div class="pc"><div class="pl">🍕</div><div><b>Пиццерия «Название»</b><small>пицца · роллы · 40-60 мин</small></div><a href="#order" class="mn">Меню</a></div>
+  <div class="pc"><div class="pl">🥙</div><div><b>Кафе «Название»</b><small>шаурма · выпечка · 30-45 мин</small></div><a href="#order" class="mn">Меню</a></div>
+  <div class="pc"><div class="pl">🍖</div><div><b>Гриль-бар «Название»</b><small>шашлык · гриль · 50-70 мин</small></div><a href="#order" class="mn">Меню</a></div>
+  <div class="pc"><div class="pl">🍰</div><div><b>Кондитерская «Название»</b><small>торты · десерты · ко времени</small></div><a href="#order" class="mn">Меню</a></div>
  </div>
- <p class="note">В демо-версии категории примерные. В рабочем сайте подставим ваших реальных партнёров и их меню.</p>
+ <p class="note">В демо-версии названия условные. На рабочем сайте здесь будут ваши реальные заведения с логотипами и меню.</p>
+</div></section>
+
+<section id="biz" style="padding-top:0"><div class="wrap">
+ <div class="biz">
+  <div>
+   <span class="pill" style="background:#fff3cf;color:#7a5a00"><b style="background:#f0a500;box-shadow:0 0 0 4px rgba(240,165,0,.2)"></b>Для кафе и ресторанов</span>
+   <h2>Доставка для вашего заведения без своих курьеров</h2>
+   <p class="sub" style="margin-bottom:24px">Подключайтесь к «Повезёт»: мы забираем заказы у вас и привозим гостям по Георгиевску, а вы занимаетесь кухней.</p>
+   <div class="perks">
+    <div class="perk"><span>💰</span><div><b>Фиксированная цена за доставку</b><p>Без процентов с чека. Понятно, сколько стоит каждый заказ.</p></div></div>
+    <div class="perk"><span>🛵</span><div><b>Курьеры наши</b><p>Не нужно нанимать, обучать и искать замену.</p></div></div>
+    <div class="perk"><span>📣</span><div><b>Ваше заведение на нашем сайте</b><p>Карточка с меню в разделе партнёров, новые гости из доставки.</p></div></div>
+   </div>
+  </div>
+  <div class="ocard">
+   <form id="fb">
+    <div><label>Заведение</label><input placeholder="Название и адрес" required></div>
+    <div class="row">
+     <div><label>Контактное лицо</label><input placeholder="Имя" required></div>
+     <div><label>Телефон</label><input type="tel" placeholder="+7" required></div>
+    </div>
+    <div><label>Сколько доставок в день примерно</label><select><option>до 10</option><option>10-30</option><option>больше 30</option></select></div>
+    <button class="btn y" type="submit" style="justify-content:center">Стать партнёром</button>
+    <p class="note" style="margin:0">Заявка сразу уходит оператору в Telegram, он свяжется и расскажет об условиях.</p>
+   </form>
+   <div class="ok" id="okb"><b>Заявка отправлена 🤝</b>Оператор свяжется в ближайшее время.</div>
+  </div>
+ </div>
 </div></section>
 
 <section id="order" style="padding-top:0"><div class="wrap order">
@@ -224,6 +261,7 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
 const tabs=[...document.querySelectorAll('.tab')];
 tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.remove('on'));t.classList.add('on')});
 document.querySelectorAll('.cat').forEach(c=>c.onclick=()=>{const v=c.dataset.t;tabs.forEach(x=>x.classList.toggle('on',x.textContent===v));document.getElementById('order').scrollIntoView({behavior:'smooth'})});
+document.getElementById('fb').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('okb').style.display='block'};
 document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
 </script>
 </body>
