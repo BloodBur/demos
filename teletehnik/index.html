@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ремонт телевизоров в Северодвинске — выезд за 30-45 минут</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--ink:#0f1a2e;--muted:#5d6b82;--card:#fff;--line:#e1e6ef;--bl:#1f5eff;--am:#ffb21f;--gr:#14a86b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:76px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{font-weight:800;font-size:18px;letter-spacing:.5px}
+.logo span{color:var(--bl)}
+.hd{display:flex;align-items:center;gap:14px;font-size:14px}
+.hd small{color:var(--muted);display:block;font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:14px;padding:15px 20px;font:800 16px Manrope,sans-serif;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-1px)}
+.call{background:var(--bl);color:#fff;box-shadow:0 10px 24px -10px rgba(31,94,255,.8)}
+.tg{background:#e8f1ff;color:var(--bl)}
+.hero{padding:34px 0 26px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:8px;background:#e7f8f0;color:var(--gr);font-weight:800;font-size:13px;padding:6px 12px;border-radius:30px;margin-bottom:16px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--gr);animation:p 1.5s infinite}
+@keyframes p{50%{opacity:.3}}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.08;letter-spacing:-.5px}
+h1 span{color:var(--bl)}
+.lead{color:var(--muted);font-size:17px;margin:14px 0 20px}
+.pts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;font-weight:700}
+.pt b{display:block;font-size:20px;color:var(--bl)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{flex:1;min-width:200px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.pnl{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 60px -40px rgba(15,26,46,.5)}
+.pnl h3{font-size:19px;margin-bottom:4px}
+.pnl p.s{color:var(--muted);font-size:14px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;user-select:none}
+.chip.on{border-color:var(--bl);background:#eef3ff;color:var(--bl)}
+form{display:grid;gap:10px}
+input{width:100%;padding:14px;border-radius:12px;border:1.5px solid var(--line);font:600 16px Manrope,sans-serif}
+.ok{display:none;text-align:center;padding:20px}
+.ok b{display:block;font-size:20px;color:var(--gr);margin-bottom:4px}
+section{padding:46px 0}
+h2{font-size:clamp(24px,3.6vw,36px);margin-bottom:8px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin-bottom:22px}
+.rvs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.rv .st{color:var(--am);letter-spacing:2px;font-size:15px}
+.rv p{margin:8px 0 10px;font-size:15px}
+.rv small{color:var(--muted);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sx{background:var(--ink);color:#fff;border-radius:18px;padding:18px}
+.sx b{display:block;font-size:30px;color:var(--am)}
+.sx span{font-size:14px;opacity:.85}
+.price{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pr{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.pr b{white-space:nowrap}
+.pr.h{display:none}
+.more{width:100%;background:#f7f9fd;border:none;padding:14px;font:800 15px Manrope,sans-serif;color:var(--bl);cursor:pointer}
+.disc{background:#fff6e0;border:1px dashed var(--am);border-radius:14px;padding:12px 16px;font-weight:700;font-size:14px;margin-bottom:14px}
+.gar{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.g b{display:block;font-size:17px;margin-bottom:4px}
+.g p{color:var(--muted);font-size:14px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 12px;display:flex;gap:8px}
+.bar .btn{flex:1;padding:14px 10px;font-size:15px}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
+@media(min-width:901px){.bar{display:none}body{padding-bottom:0}}
+@media(max-width:900px){
+ .hero .wrap{grid-template-columns:1fr}
+ .hd .ph{display:none}
+ .rvs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:85%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+ .rv{scroll-snap-align:start}
+ .stats{grid-template-columns:1fr 1fr}
+ .gar{grid-template-columns:1fr}
+ section{padding:36px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="logo">ТЕЛЕ<span>ТЕХНИК</span></div>
+ <div class="hd"><div class="ph"><a href="tel:+79090358601"><b>+7 909 035-86-01</b></a><small>с 8:00 до 21:00, без выходных</small></div><a class="btn call" href="tel:+79090358601" style="padding:10px 14px;font-size:14px">Позвонить</a></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="live"><i></i>Мастера на линии · Северодвинск</span>
+  <h1>Ремонт телевизоров <span>в день обращения</span></h1>
+  <p class="lead">Приедем за 30-45 минут, бесплатно найдём поломку и починим, чаще всего в тот же день. Цена мастера совпадает с ценой на сайте.</p>
+  <div class="pts">
+   <div class="pt"><b>0 ₽</b>выезд и диагностика при ремонте</div>
+   <div class="pt"><b>до 2 лет</b>гарантия на ремонт</div>
+   <div class="pt"><b>97%</b>заказов в день обращения</div>
+   <div class="pt"><b>от 200 ₽</b>цены в прайсе ниже</div>
+  </div>
+  <div class="acts"><a class="btn call" href="tel:+79090358601">📞 Вызвать мастера</a><a class="btn tg" href="https://t.me/+79090358601">✈️ Написать в Telegram</a></div>
+  <p class="note">Не хотите звонить? Напишите в Telegram или оставьте номер, перезвоним сами.</p>
+ </div>
+ <div class="pnl" id="form">
+  <h3>Что с телевизором?</h3>
+  <p class="s">Отметьте поломку, перезвоним за пару минут и назовём цену.</p>
+  <div class="chips" id="ch"><span class="chip">Не включается</span><span class="chip">Нет картинки</span><span class="chip">Полосы</span><span class="chip">Нет звука</span><span class="chip">Не ловит каналы</span><span class="chip">Другое</span></div>
+  <form id="f">
+   <input placeholder="Ваше имя">
+   <input type="tel" placeholder="+7 ___ ___-__-__" required>
+   <button class="btn call" type="submit">Жду звонка мастера</button>
+  </form>
+  <div class="ok" id="ok"><b>Заявка принята</b>Перезвоним в течение нескольких минут.</div>
+ </div>
+</div></section>
+
+<section style="padding-top:10px"><div class="wrap">
+ <h2>Отзывы клиентов</h2>
+ <p class="sub">Что пишут после ремонта.</p>
+ <div class="rvs">
+  <div class="rv"><div class="st">★★★★★</div><p>Большое спасибо мастеру. На экране телевизора Elenberg изображение было всего-то 1/4. Мастер сам увёз телевизор в мастерскую и сам привёз назад. Работает отлично.</p><small>Анна · 31 января 2025</small></div>
+  <div class="rv"><div class="st">★★★★★</div><p>Не включался телевизор DEXP. Мастер Андрей грамотно подошёл к проблеме, сделал диагностику, и телевизор заработал. Побольше бы таких мастеров.</p><small>Юрий · 14 июня 2024</small></div>
+  <div class="rv"><div class="st">★★★★★</div><p>Починили даже старую модель, работает.</p><small>Николай · 15 августа 2025</small></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>Цены на ремонт</h2>
+ <p class="sub">Актуальный прайс, декабрь 2026. Точную цену назовёт мастер после бесплатной диагностики.</p>
+ <div class="disc">🎁 Скидка от 5% на все услуги при заказе с сайта</div>
+ <div class="price" id="pl">
+  <div class="pr"><span>Настройка</span><b>200 ₽</b></div>
+  <div class="pr"><span>Разъёмы</span><b>300 ₽</b></div>
+  <div class="pr"><span>Блок питания</span><b>600 ₽</b></div>
+  <div class="pr"><span>Память: замена или перепрошивка</span><b>600 ₽</b></div>
+  <div class="pr"><span>Wi-Fi модуль</span><b>600 ₽</b></div>
+  <div class="pr"><span>Антенна</span><b>700 ₽</b></div>
+  <div class="pr"><span>Модуль подсветки</span><b>1000 ₽</b></div>
+  <div class="pr"><span>Тюнер</span><b>1000 ₽</b></div>
+  <div class="pr h"><span>Драйвер сканера</span><b>750 ₽</b></div>
+  <div class="pr h"><span>Дешифратор</span><b>800 ₽</b></div>
+  <div class="pr h"><span>Блок каналов</span><b>900 ₽</b></div>
+  <div class="pr h"><span>Плата субмодуля</span><b>900 ₽</b></div>
+  <div class="pr h"><span>Блок строчной/цифровой развёртки</span><b>950 ₽</b></div>
+  <div class="pr h"><span>Память RAM</span><b>1000 ₽</b></div>
+  <div class="pr h"><span>Видеоусилитель</span><b>1000 ₽</b></div>
+  <div class="pr h"><span>Блок цветности</span><b>1000 ₽</b></div>
+  <div class="pr h"><span>Драйвер инвертора</span><b>1350 ₽</b></div>
+  <div class="pr h"><span>Цифровой блок</span><b>1500 ₽</b></div>
+  <div class="pr h"><span>Ресиверы плазменной панели</span><b>2000 ₽</b></div>
+  <div class="pr h"><span>Дисплей</span><b>2000 ₽</b></div>
+  <div class="pr h"><span>Матрица</span><b>2500 ₽</b></div>
+  <button class="more" id="more" type="button">Показать весь прайс ↓</button>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>За последние 365 дней</h2>
+ <div class="stats" style="margin-top:18px">
+  <div class="sx"><b>785</b><span>телевизоров отремонтировано</span></div>
+  <div class="sx"><b>97%</b><span>заказов в день обращения</span></div>
+  <div class="sx"><b>290</b><span>бесплатных диагностик</span></div>
+  <div class="sx"><b>30-45</b><span>минут до приезда мастера</span></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>Тройная гарантия</h2>
+ <div class="gar" style="margin-top:18px">
+  <div class="g"><b>От 6 до 24 месяцев</b><p>Гарантия на все услуги.</p></div>
+  <div class="g"><b>От 12 до 24 месяцев</b><p>Гарантия на запчасти и комплектующие.</p></div>
+  <div class="g"><b>Честная цена</b><p>Не зарабатываем на запчастях, оригинальные детали и проверенные аналоги.</p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="pnl" style="text-align:center">
+  <h2>Телевизор не работает?</h2>
+  <p class="sub" style="margin-bottom:16px">LCD, LED, 3D и плазма любых брендов. Приём заказов с 8:00 до 21:00 без выходных.</p>
+  <div class="acts" style="max-width:560px;margin:0 auto"><a class="btn call" href="tel:+79090358601">📞 +7 909 035-86-01</a><a class="btn tg" href="https://t.me/+79090358601">✈️ Telegram</a></div>
+ </div>
+</div></section>
+
+<footer>© Телетехник · ремонт телевизоров в Северодвинске</footer>
+<div class="bar"><a class="btn call" href="tel:+79090358601">📞 Позвонить</a><a class="btn tg" href="https://t.me/+79090358601">✈️ Telegram</a></div>
+<script>
+var C=document.querySelectorAll('#ch .chip');C.forEach(function(c){c.onclick=function(){c.classList.toggle('on')}});
+document.getElementById('more').onclick=function(){document.querySelectorAll('.pr.h').forEach(function(r){r.style.display='flex'});this.style.display='none'};
+document.getElementById('f').onsubmit=function(e){e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
