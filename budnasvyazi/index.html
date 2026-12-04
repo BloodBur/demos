@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>«Будь на связи» — ремонт телефонов и ноутбуков в Анапе</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f17;--panel:#121826;--line:#232c3f;--ink:#eef2fa;--muted:#93a0b8;--acc:#36e2a4;--acc2:#4aa8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,15,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;gap:10px}
+.logo b{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;color:#06120d;font-size:15px}
+nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:14px}
+nav a:hover{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#06120d;border:none;border-radius:12px;padding:14px 24px;font:700 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{padding:70px 0 80px;background:radial-gradient(circle at 80% 10%,rgba(74,168,255,.18),transparent 40%),radial-gradient(circle at 10% 80%,rgba(54,226,164,.14),transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.chip{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--muted);margin-bottom:20px}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,5.4vw,62px);line-height:1.04;letter-spacing:-1px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:18px;margin:20px 0 30px;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.kpi{display:flex;gap:30px;margin-top:36px}
+.kpi b{font-family:'Space Grotesk',sans-serif;font-size:30px;display:block}
+.kpi small{color:var(--muted);font-size:13px}
+.calc{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.calc h3{font-family:'Space Grotesk',sans-serif;font-size:20px;margin-bottom:4px}
+.calc p.s{color:var(--muted);font-size:14px;margin-bottom:18px}
+.lbl{font-size:12px;color:var(--muted);margin:14px 0 8px;text-transform:uppercase;letter-spacing:.8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{padding:9px 13px;border:1px solid var(--line);border-radius:10px;font-size:14px;cursor:pointer;user-select:none;transition:.15s}
+.opt:hover{border-color:var(--acc2)}
+.opt.on{background:rgba(54,226,164,.12);border-color:var(--acc);color:var(--acc)}
+.res{margin-top:20px;padding:16px;border-radius:14px;background:#0d1320;border:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.res b{font-family:'Space Grotesk',sans-serif;font-size:18px}
+.res small{color:var(--muted);display:block;font-size:12px}
+section{padding:84px 0}
+h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,3.8vw,42px);letter-spacing:-.5px;margin-bottom:12px}
+.sub{color:var(--muted);max-width:600px;margin-bottom:40px}
+.svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.2s}
+.svc:hover{border-color:var(--acc2);transform:translateY(-3px)}
+.svc .e{font-size:30px;margin-bottom:12px}
+.svc h3{font-size:17px;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:14px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.w{padding:24px;border-radius:20px;background:linear-gradient(180deg,rgba(74,168,255,.08),transparent);border:1px solid var(--line)}
+.w b{display:block;font-size:17px;margin-bottom:6px}
+.w p{color:var(--muted);font-size:14px}
+.rvs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rv{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.rv .st{color:#ffcc4d;letter-spacing:2px;margin-bottom:8px}
+.rv p{font-size:15px}
+.rv small{display:block;color:var(--muted);margin-top:12px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:40px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:#0d1320;color:var(--ink);font:15px Inter,sans-serif}
+textarea{min-height:80px}
+.ok{display:none;text-align:center;padding:24px}
+.ok b{font-family:'Space Grotesk',sans-serif;font-size:22px;display:block;margin-bottom:6px;color:var(--acc)}
+.ci div{padding:12px 0;border-bottom:1px solid var(--line)}
+.ci small{display:block;color:var(--muted);font-size:12px}
+footer{padding:36px 0;text-align:center;color:var(--muted);font-size:13px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 10px 30px -8px rgba(54,226,164,.6)}
+@media(max-width:900px){
+ nav{display:none}
+ .hero .wrap,.book{grid-template-columns:1fr}
+ .svcs{grid-template-columns:1fr 1fr}
+ .why,.rvs{grid-template-columns:1fr}
+ .book{padding:26px 20px}
+ section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="logo"><b>⚡</b>Будь на связи</div>
+ <nav><a href="#svc">Услуги</a><a href="#why">Почему мы</a><a href="#rv">Отзывы</a><a href="#book">Записаться</a></nav>
+ <a class="btn" href="tel:+79883823701" style="padding:10px 16px;font-size:14px">Позвонить</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="chip"><i></i>Анапа, Парковая улица, 64</span>
+  <h1>Ремонт телефонов, ноутбуков <em>и всего, что не включается</em></h1>
+  <p class="lead">Смартфоны, ноутбуки, планшеты, приставки. Быстро, аккуратно и объясняем, что сломалось, простыми словами.</p>
+  <div class="acts"><a class="btn" href="#calc">Узнать стоимость</a><a class="btn o" href="#book">Записаться на ремонт</a></div>
+  <div class="kpi"><div><b>5.0</b><small>рейтинг в 2ГИС</small></div><div><b>4 вида</b><small>техники чиним</small></div></div>
+ </div>
+ <div class="calc" id="calc">
+  <h3>Сколько стоит ремонт?</h3>
+  <p class="s">Выберите устройство и проблему, покажем ориентир.</p>
+  <div class="lbl">Устройство</div>
+  <div class="opts" id="dev"><span class="opt on">Смартфон</span><span class="opt">Ноутбук</span><span class="opt">Планшет</span><span class="opt">Приставка</span></div>
+  <div class="lbl">Что случилось</div>
+  <div class="opts" id="iss"><span class="opt on">Разбит экран</span><span class="opt">Не заряжается</span><span class="opt">Не включается</span><span class="opt">Тормозит / Windows</span><span class="opt">Другое</span></div>
+  <div class="res"><div><small id="sel">Смартфон · Разбит экран</small><b>Цена из вашего прайса</b></div><a class="btn" href="#book" style="padding:10px 16px;font-size:14px">Записаться</a></div>
+ </div>
+</div></section>
+
+<section id="svc"><div class="wrap">
+ <h2>Что чиним</h2>
+ <p class="sub">Берёмся и за то, от чего отказываются другие: гости в отзывах это отдельно отмечают.</p>
+ <div class="svcs">
+  <div class="svc"><div class="e">📱</div><h3>Смартфоны</h3><p>Замена дисплея, в том числе на iPhone, разъёмы, батареи.</p></div>
+  <div class="svc"><div class="e">💻</div><h3>Ноутбуки</h3><p>Установка Windows, чистка, ремонт после поломок.</p></div>
+  <div class="svc"><div class="e">📲</div><h3>Планшеты</h3><p>Быстрый и недорогой ремонт с понятным объяснением.</p></div>
+  <div class="svc"><div class="e">🎮</div><h3>Приставки</h3><p>Настройка и ремонт игровых консолей, например Xbox.</p></div>
+ </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+ <h2>Почему к нам</h2>
+ <div class="why">
+  <div class="w"><b>⚡ Быстро</b><p>Многое делаем при клиенте или в тот же день.</p></div>
+  <div class="w"><b>🧠 Понятно</b><p>Объясняем, что сломалось и сколько будет стоить, до начала работ.</p></div>
+  <div class="w"><b>🕘 Ждём до закрытия</b><p>Даже если вы пришли в последние минуты, поможем.</p></div>
+ </div>
+</div></section>
+
+<section id="rv" style="padding-top:0"><div class="wrap">
+ <h2>Отзывы</h2>
+ <p class="sub">Из 2ГИС, без правок.</p>
+ <div class="rvs">
+  <div class="rv"><div class="st">★★★★★</div><p>Обратился за настройкой Xbox, единственные кто не отказался и принялся за работу. Сделали оперативно, объяснили и сделали скидку.</p><small>2ГИС</small></div>
+  <div class="rv"><div class="st">★★★★★</div><p>Менял экран на iPhone 15, всё чётко, быстро и не дорого 👍</p><small>2ГИС</small></div>
+  <div class="rv"><div class="st">★★★★★</div><p>Очень быстро и качественно починили планшет и главное не дорого. Вежливый персонал, всё понятно объяснили.</p><small>2ГИС</small></div>
+ </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+ <div class="book">
+  <div class="ci">
+   <h2>Запись на ремонт</h2>
+   <p class="sub" style="margin-bottom:16px">Оставьте заявку, перезвоним и скажем, когда приносить.</p>
+   <div><small>Адрес</small>Анапа, Парковая улица, 64</div>
+   <div><small>Телефон / WhatsApp</small><a href="tel:+79883823701">+7 988 382-37-01</a></div>
+   <div><small>Telegram</small>@bud_na_svyazi</div>
+  </div>
+  <div>
+   <form id="f">
+    <select><option>Смартфон</option><option>Ноутбук</option><option>Планшет</option><option>Приставка</option></select>
+    <textarea placeholder="Что случилось с устройством?"></textarea>
+    <input placeholder="Имя" required>
+    <input type="tel" placeholder="Телефон" required>
+    <button class="btn" type="submit" style="justify-content:center">Отправить заявку</button>
+   </form>
+   <div class="ok" id="ok"><b>Заявка отправлена</b>Скоро перезвоним.</div>
+  </div>
+ </div>
+</div></section>
+
+<footer>© «Будь на связи», Анапа</footer>
+<a class="btn fab" href="#book">Записаться</a>
+<script>
+function grp(id){const el=[...document.querySelectorAll('#'+id+' .opt')];el.forEach(o=>o.onclick=()=>{el.forEach(x=>x.classList.remove('on'));o.classList.add('on');upd()});}
+function upd(){const d=document.querySelector('#dev .on').textContent,i=document.querySelector('#iss .on').textContent;document.getElementById('sel').textContent=d+' · '+i;}
+grp('dev');grp('iss');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
