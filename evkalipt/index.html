@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>«Эвкалипт» — цветочная мастерская в Дмитрове и Яхроме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ec;--ink:#1f2a22;--muted:#6b7468;--card:#fffdf8;--line:#e4ded0;--gr:#3e6b4f;--sage:#a8c3a0;--rose:#e9b8b0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:80px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,243,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 26px 'Cormorant Garamond',serif;display:flex;align-items:center;gap:8px}
+.logo i{font-style:normal;color:var(--gr)}
+nav a{margin-left:24px;font-size:14px;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--gr)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:40px;padding:15px 26px;font:800 15px Manrope,sans-serif;cursor:pointer;transition:.2s;background:var(--gr);color:#fff}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{padding:56px 0 64px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.kick{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gr);font-weight:800;margin-bottom:16px}
+h1{font:500 clamp(42px,6.4vw,78px)/1 'Cormorant Garamond',serif}
+h1 em{color:var(--gr)}
+.lead{color:var(--muted);font-size:18px;margin:22px 0 30px;max-width:500px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:30px;margin-top:36px;flex-wrap:wrap}
+.facts b{font:700 34px 'Cormorant Garamond',serif;display:block;line-height:1}
+.facts small{color:var(--muted);font-size:13px}
+.art{position:relative;aspect-ratio:1/1.05;border-radius:200px 200px 24px 24px;background:radial-gradient(circle at 30% 25%,#fff 0,transparent 45%),linear-gradient(160deg,#cfe0c6,#a8c3a0 55%,#7fa483);overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.tagc{position:absolute;left:18px;bottom:18px;background:var(--card);border-radius:16px;padding:12px 16px;font-size:13px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.tagc b{display:block;font-size:15px}
+section{padding:76px 0}
+h2{font:500 clamp(34px,4.6vw,54px)/1.05 'Cormorant Garamond',serif;margin-bottom:10px}
+.sub{color:var(--muted);max-width:600px;margin-bottom:34px}
+.bwrap{display:grid;grid-template-columns:1.4fr .9fr;gap:24px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fl{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.dot{height:96px;border-radius:14px;display:grid;place-items:center}
+.dot svg{width:64px;height:64px}
+.fl b{font-size:15px;line-height:1.25}
+.fl .pr{color:var(--gr);font-weight:800}
+.qt{display:flex;align-items:center;justify-content:space-between;background:#f1ede3;border-radius:30px;padding:4px}
+.qt button{width:34px;height:34px;border-radius:50%;border:none;background:#fff;font:800 18px Manrope,sans-serif;cursor:pointer}
+.qt span{font-weight:800}
+.cart{position:sticky;top:84px;background:var(--ink);color:#fff;border-radius:24px;padding:24px}
+.cart h3{font:500 30px 'Cormorant Garamond',serif;margin-bottom:6px}
+.cart .s{opacity:.7;font-size:14px;margin-bottom:14px}
+.ci{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.15)}
+.empty{opacity:.6;font-size:14px;padding:8px 0}
+.pk{display:flex;align-items:center;gap:10px;margin:14px 0;font-size:14px;cursor:pointer}
+.pk input{width:18px;height:18px;accent-color:var(--sage)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.sum b{font:700 34px 'Cormorant Garamond',serif}
+.cart .btn{width:100%;background:var(--sage);color:var(--ink)}
+.note{font-size:12px;opacity:.6;margin-top:10px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.w{border-top:1.5px solid var(--ink);padding-top:16px}
+.w b{font:700 22px 'Cormorant Garamond',serif;display:block;margin-bottom:6px}
+.w p{color:var(--muted);font-size:14px}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.m{border-radius:20px;padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end}
+.m:nth-child(1){background:#e7efe2}.m:nth-child(2){background:#f3e2dc}.m:nth-child(3){background:#efe8d6}.m:nth-child(4){background:#e3e9ef}
+.m b{font:700 22px 'Cormorant Garamond',serif}
+.m span{font-size:13px;color:var(--muted)}
+.loy{background:var(--gr);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.loy h2{color:#fff}
+.loy ul{list-style:none;display:grid;gap:12px}
+.loy li{background:rgba(255,255,255,.1);border-radius:14px;padding:14px 16px;font-weight:600}
+.adr{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ad{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.ad small{display:block;color:var(--gr);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.ad .new{display:inline-block;background:var(--rose);border-radius:20px;padding:2px 8px;font-size:11px;font-weight:800;margin-left:6px;color:var(--ink)}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);padding:10px 12px;display:flex;gap:8px}
+.bar .btn{flex:1;padding:13px 10px;font-size:14px}
+@media(min-width:901px){.bar{display:none}body{padding-bottom:0}}
+@media(max-width:900px){
+ nav{display:none}
+ .hero .wrap,.bwrap,.loy{grid-template-columns:1fr}
+ .art{max-width:380px;width:100%;margin:0 auto}
+ .grid{grid-template-columns:1fr 1fr}
+ .why,.more,.adr{grid-template-columns:1fr 1fr}
+ .cart{position:static}
+ .loy{padding:28px 20px}
+ section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="logo"><i>❦</i>Эвкалипт</div>
+ <nav><a href="#build">Собрать букет</a><a href="#why">О нас</a><a href="#loy">Бонусы</a><a href="#adr">Адреса</a></nav>
+ <a class="btn" href="tel:+79686015004" style="padding:10px 18px;font-size:14px">Позвонить</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="kick">Цветочная мастерская · Дмитров и Яхрома</div>
+  <h1>Цветы <em>с душой</em>, доставка за 2-4 часа</h1>
+  <p class="lead">Более 10 лет дарим моменты счастья. Свежие поставки из Голландии, Кении и Эквадора несколько раз в неделю. Соберите букет онлайн или доверьтесь флористу.</p>
+  <div class="acts"><a class="btn" href="#build">Собрать свой букет</a><a class="btn o" href="https://wa.me/79686015004">Написать флористу</a></div>
+  <div class="facts"><div><b>5.0</b><small>рейтинг в 2ГИС</small></div><div><b>10+</b><small>лет работы</small></div><div><b>4</b><small>мастерские</small></div></div>
+ </div>
+ <div class="art">
+  <svg viewBox="0 0 400 420" aria-hidden="true">
+   <g fill="none" stroke="#3e6b4f" stroke-width="3" stroke-linecap="round"><path d="M200 420 C200 330 190 270 170 200"/><path d="M200 420 C205 320 230 260 250 190"/><path d="M200 420 C198 340 200 280 205 150"/></g>
+   <g fill="#5f8a68"><ellipse cx="150" cy="300" rx="34" ry="12" transform="rotate(-35 150 300)"/><ellipse cx="250" cy="290" rx="34" ry="12" transform="rotate(30 250 290)"/><ellipse cx="185" cy="250" rx="26" ry="10" transform="rotate(-60 185 250)"/><ellipse cx="225" cy="240" rx="26" ry="10" transform="rotate(55 225 240)"/></g>
+   <g transform="translate(170 190)"><circle r="44" fill="#e9b8b0"/><circle r="30" fill="#f3d2cc"/><circle r="15" fill="#e09d93"/></g>
+   <g transform="translate(252 180)"><circle r="38" fill="#fff4ea"/><circle r="24" fill="#fbe7d4"/><circle r="10" fill="#e8c9a3"/></g>
+   <g transform="translate(206 128)"><circle r="40" fill="#d7c2e8"/><circle r="26" fill="#e7dbf1"/><circle r="11" fill="#b99bd4"/></g>
+   <g fill="#fff" opacity=".9"><circle cx="128" cy="140" r="6"/><circle cx="118" cy="160" r="5"/><circle cx="290" cy="120" r="6"/><circle cx="300" cy="142" r="5"/><circle cx="140" cy="118" r="4"/></g>
+  </svg>
+  <div class="tagc"><b>Экологичная упаковка</b>самовывоз или доставка</div>
+ </div>
+</div></section>
+
+<section id="build" style="padding-top:20px"><div class="wrap">
+ <h2>Соберите букет сами</h2>
+ <p class="sub">Выберите цветы поштучно, мы соберём и красиво упакуем. Цены из нашего актуального ассортимента.</p>
+ <div class="bwrap">
+  <div class="grid" id="grid"></div>
+  <div class="cart">
+   <h3>Ваш букет</h3>
+   <p class="s">Добавляйте цветы слева.</p>
+   <div id="items"><div class="empty">Пока пусто</div></div>
+   <label class="pk"><input type="checkbox" id="pack" checked> Стильная упаковка от флориста</label>
+   <div class="sum"><span>Итого за цветы</span><b id="tot">0 ₽</b></div>
+   <a class="btn" id="send" href="https://wa.me/79686015004">Оформить заказ</a>
+   <p class="note">Заказ уйдёт флористу в WhatsApp, он подтвердит наличие, стоимость упаковки и время доставки.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+ <h2>Почему «Эвкалипт»</h2>
+ <div class="why" style="margin-top:30px">
+  <div class="w"><b>С любовью</b><p>Флористы влюблены в цветы и вкладывают душу в каждую композицию.</p></div>
+  <div class="w"><b>Свежесть</b><p>Поставки несколько раз в неделю, строгий контроль качества.</p></div>
+  <div class="w"><b>На любой бюджет</b><p>От скромного букета ромашек до роскошной композиции из орхидей.</p></div>
+  <div class="w"><b>Быстро</b><p>Доставка за 2-4 часа по городу, самовывоз, заказы в мессенджерах.</p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>Ещё в мастерских</h2>
+ <div class="more" style="margin-top:26px">
+  <div class="m"><b>Комнатные растения</b><span>для дома и в подарок</span></div>
+  <div class="m"><b>Сухоцветы</b><span>композиции, которые стоят долго</span></div>
+  <div class="m"><b>Мягкие игрушки</b><span>к букету или отдельно</span></div>
+  <div class="m"><b>Подарочная упаковка</b><span>упакуем ваш подарок красиво</span></div>
+ </div>
+</div></section>
+
+<section id="loy" style="padding-top:0"><div class="wrap">
+ <div class="loy">
+  <div><h2>Для постоянных клиентов</h2><p style="opacity:.8">Сохраняем историю заказов, подскажем по уходу за цветами и всегда идём навстречу пожеланиям.</p></div>
+  <ul><li>🌿 Накопительная скидка</li><li>🎁 Бонусы за каждый заказ</li><li>🌷 Специальные цены на сезонные цветы</li></ul>
+ </div>
+</div></section>
+
+<section id="adr" style="padding-top:0"><div class="wrap">
+ <h2>Наши мастерские</h2>
+ <p class="sub">Заходите за букетом или забирайте заказ сами.</p>
+ <div class="adr">
+  <div class="ad"><small>Дмитров</small>ул. Спасская, 1А</div>
+  <div class="ad"><small>Дмитров <span class="new">новая</span></small>ул. Внуковская, 73</div>
+  <div class="ad"><small>Яхрома</small>ул. Ленина, 2</div>
+  <div class="ad"><small>Яхрома</small>пл. Генерала Кузнецова, 1А</div>
+ </div>
+ <p style="margin-top:20px;font-weight:700">Телефон: <a href="tel:+79686015004" style="color:var(--gr)">8-968-601-50-04</a></p>
+</div></section>
+
+<footer>© Цветочная мастерская «Эвкалипт» · Дмитров · Яхрома</footer>
+<div class="bar"><a class="btn" href="#build">Собрать букет</a><a class="btn o" href="tel:+79686015004">Позвонить</a></div>
+<script>
+var F=[["Пионы",350,"#f3c9cf","#d9798a"],["Эустома (лизиантус)",350,"#e6dcf3","#9c7cc4"],["Гортензия",400,"#dbe6f5","#7d9fd1"],["Лилия",650,"#fbf1e1","#e0b36a"],["Альстромерия",160,"#fde3d4","#ec8f62"],["Сантини",180,"#e6f2d9","#8ab35e"],["Гипсофила",200,"#f4f4f1","#c8c8bf"],["Танацетум",160,"#f8f3d2","#d9c247"],["Ирис",100,"#e2e1f6","#6b6ac9"],["Диантус",130,"#f8dbe5","#d1608a"],["Гвоздика красная",95,"#f7d6d3","#c73a35"],["Хризантема кустовая",210,"#eaf3dc","#7ba44c"]];
+var Q={};
+function svg(c){return '<svg viewBox="0 0 64 64"><g fill="'+c+'"><circle cx="32" cy="18" r="10"/><circle cx="46" cy="30" r="10"/><circle cx="40" cy="46" r="10"/><circle cx="24" cy="46" r="10"/><circle cx="18" cy="30" r="10"/></g><circle cx="32" cy="34" r="8" fill="#fff" opacity=".85"/></svg>'}
+var g=document.getElementById('grid'),h='';
+F.forEach(function(f,i){h+='<div class="fl"><div class="dot" style="background:'+f[2]+'">'+svg(f[3])+'</div><b>'+f[0]+'</b><span class="pr">'+f[1]+' ₽ / шт</span><div class="qt"><button type="button" data-i="'+i+'" data-d="-1">−</button><span id="q'+i+'">0</span><button type="button" data-i="'+i+'" data-d="1">+</button></div></div>'});
+g.innerHTML=h;
+g.onclick=function(e){var b=e.target.closest('button');if(!b)return;var i=+b.dataset.i;Q[i]=Math.max(0,(Q[i]||0)+(+b.dataset.d));document.getElementById('q'+i).textContent=Q[i];upd()};
+function upd(){var s=0,rows='',txt=[];Object.keys(Q).forEach(function(i){if(!Q[i])return;var f=F[i],v=f[1]*Q[i];s+=v;rows+='<div class="ci"><span>'+f[0]+' × '+Q[i]+'</span><span>'+v+' ₽</span></div>';txt.push(f[0]+' x'+Q[i])});
+document.getElementById('items').innerHTML=rows||'<div class="empty">Пока пусто</div>';document.getElementById('tot').textContent=s.toLocaleString('ru-RU')+' ₽';
+var m='Здравствуйте! Хочу букет: '+(txt.join(', ')||'подберите, пожалуйста')+(document.getElementById('pack').checked?', с упаковкой':'');document.getElementById('send').href='https://wa.me/79686015004?text='+encodeURIComponent(m)}
+document.getElementById('pack').onchange=upd;
+Q[0]=3;Q[6]=2;Q[5]=4;[0,6,5].forEach(function(i){document.getElementById('q'+i).textContent=Q[i]});upd();
+</script>
+</body>
+</html>
