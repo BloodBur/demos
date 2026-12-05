@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ЛилиАн - салон красоты в Оби</title>
+<meta name="description" content="ЛилиАн «Счастливые люди», Обь, Большевистская, 132: наращивание волос, стрижки, брови и ресницы, эпиляция. 4.9 и 79 отзывов в 2ГИС.">
+<style>
+:root{--bg:#141210;--bg2:#1d1a17;--card:#24201c;--ink:#f3ece4;--mut:#b5aa9d;--gold:#d8b27a;--gold2:#f0d7ae;--line:#3a332c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:rgba(20,18,16,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font:italic 400 28px/1 Georgia,serif;color:var(--gold2)}.logo small{display:block;font:11px/1.2 "Segoe UI",Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--mut);font-style:normal;margin-top:3px}
+.menu{display:flex;gap:22px;font-size:15px;color:var(--mut)}.menu a{text-decoration:none}
+.btn{display:inline-block;border:0;cursor:pointer;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1612;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;transition:.2s;font-size:16px}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(216,178,122,.25)}
+.btn.line{background:transparent;color:var(--gold2);border:1px solid var(--gold);}
+.hero{padding:72px 0 64px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:50%;top:-200px;width:700px;height:700px;margin-left:-100px;border-radius:50%;background:radial-gradient(circle,rgba(216,178,122,.22),transparent 60%)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--gold2)}
+h1{font:400 clamp(38px,6vw,64px)/1.04 Georgia,serif;margin:18px 0 16px}
+h1 i{color:var(--gold)}
+.lead{font-size:18px;color:var(--mut);margin:0 0 28px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strands{position:relative;height:380px}
+.s{position:absolute;bottom:0;width:14px;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,var(--gold2),var(--gold) 50%,#7a5a33)}
+.badge{position:absolute;right:0;top:30px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+.badge b{display:block;font:400 34px/1 Georgia,serif;color:var(--gold2)}.badge span{color:var(--mut);font-size:14px}
+section{padding:60px 0}
+.alt{background:var(--bg2)}
+h2{font:400 clamp(30px,4vw,42px)/1.12 Georgia,serif;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 30px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.2s}
+.c:hover{border-color:var(--gold)}
+.c .n{font:400 30px/1 Georgia,serif;color:var(--gold)}
+.c h3{margin:12px 0 6px;font-size:18px}.c p{margin:0 0 12px;color:var(--mut);font-size:14px}.c b{color:var(--gold2)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.opt{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.o{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:15px}
+.o.on{background:var(--gold);color:#1b1612;border-color:var(--gold)}
+.res{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.res .t{font:400 44px/1 Georgia,serif;color:var(--gold2);margin:6px 0 10px}
+.res p{color:var(--mut);font-size:14px;margin:0 0 16px}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.r{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:15px}
+.r .st{color:var(--gold);letter-spacing:2px;margin-bottom:8px}.r p{margin:0;color:var(--mut)}
+form{display:grid;gap:10px}
+input,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+.ok{display:none;background:var(--card);border:1px solid var(--gold);border-radius:12px;padding:16px;color:var(--gold2)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+footer{padding:30px 0 50px;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media(max-width:860px){.hg,.calc,.book{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.rev{grid-template-columns:1fr}.menu{display:none}.strands{height:260px}}
+@media(max-width:480px){.svc{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="logo">ЛилиАн<small>счастливые люди</small></div>
+<nav class="menu"><a href="#svc">Услуги</a><a href="#calc">Наращивание</a><a href="#rev">Отзывы</a><a href="#book">Контакты</a></nav>
+<a class="btn" href="#book">Записаться</a></div></header>
+
+<div class="wrap hero"><div class="hg">
+<div>
+<span class="pill">★ 4.9 · 79 отзывов в 2ГИС · Обь</span>
+<h1>Длина и объём, <i>о которых вы мечтали</i></h1>
+<p class="lead">Салон красоты ЛилиАн на Большевистской, 132: наращивание волос, стрижки и окрашивание, брови и ресницы, эпиляция. Рассчитайте наращивание онлайн и запишитесь на консультацию.</p>
+<div class="cta"><a class="btn" href="#calc">Рассчитать наращивание</a><a class="btn line" href="#book">Записаться</a></div>
+</div>
+<div class="strands" id="strands"><div class="badge"><b>4.9</b><span>79 отзывов в 2ГИС</span></div></div>
+</div></div>
+
+<section id="svc" class="alt"><div class="wrap">
+<h2>Услуги салона</h2><p class="sub">Всё для красоты в одном месте.</p>
+<div class="svc">
+<div class="c"><div class="n">01</div><h3>Наращивание волос</h3><p>Капсульное и ленточное, подбор цвета и длины.</p><b>от 9 000 ₽</b></div>
+<div class="c"><div class="n">02</div><h3>Стрижки и окрашивание</h3><p>Женские и мужские стрижки, тонирование, уход.</p><b>от 700 ₽</b></div>
+<div class="c"><div class="n">03</div><h3>Брови и ресницы</h3><p>Коррекция, окрашивание, ламинирование.</p><b>от 500 ₽</b></div>
+<div class="c"><div class="n">04</div><h3>Эпиляция</h3><p>Аккуратно и комфортно, разные зоны.</p><b>от 600 ₽</b></div>
+</div></div></section>
+
+<section id="calc"><div class="wrap">
+<h2>Калькулятор наращивания</h2><p class="sub">Выберите длину и объём, увидите ориентировочную стоимость.</p>
+<div class="calc">
+<div>
+<div>Длина</div><div class="opt" id="len"></div>
+<div>Объём</div><div class="opt" id="vol"></div>
+<div>Технология</div><div class="opt" id="tec"></div>
+</div>
+<div class="res"><div>Ориентировочно</div><div class="t" id="sum">-</div><p id="det">Выберите параметры</p><a class="btn" href="#book">Записаться на консультацию</a></div>
+</div>
+<p class="note">Цены для примера, в рабочей версии поставим ваш прайс.</p>
+</div></section>
+
+<section id="rev" class="alt"><div class="wrap">
+<h2>Нам доверяют</h2><p class="sub">4.9 из 5 по 79 отзывам в 2ГИС. В рабочей версии покажем ваши настоящие отзывы.</p>
+<div class="rev">
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв клиентки из 2ГИС о наращивании.</p></div>
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв о стрижке или окрашивании.</p></div>
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв о бровях и ресницах.</p></div>
+</div></div></section>
+
+<section id="book"><div class="wrap book">
+<div><h2>Запись и контакты</h2>
+<p class="sub">Обь, Большевистская улица, 132<br><a href="tel:+79965490580">+7 996 549-05-80</a></p>
+<div class="cta"><a class="btn line" href="https://wa.me/79137947454" target="_blank" rel="noopener">WhatsApp</a><a class="btn line" href="https://vk.ru/beauty_salon_nsk154" target="_blank" rel="noopener">ВКонтакте</a><a class="btn line" href="https://2gis.ru/firm/70000001112713734" target="_blank" rel="noopener">2ГИС</a></div></div>
+<div><form id="f"><input required placeholder="Ваше имя"><input required type="tel" placeholder="Телефон"><select><option>Наращивание волос</option><option>Стрижка / окрашивание</option><option>Брови и ресницы</option><option>Эпиляция</option></select><button class="btn" type="submit">Записаться</button></form>
+<div class="ok" id="ok">Спасибо! Заявка принята, администратор скоро напишет вам.</div></div>
+</div></section>
+
+<footer>ЛилиАн «Счастливые люди» · Обь · демо-версия сайта</footer>
+<script>
+const st=document.getElementById('strands');for(let i=0;i<16;i++){const d=document.createElement('div');d.className='s';d.style.left=(6+i*5.2)+'%';d.style.height=(150+Math.sin(i*1.3)*60+i*9)+'px';d.style.opacity=.55+(i%3)*.15;st.appendChild(d)}
+const L=[["40 см",1],["50 см",1.25],["60 см",1.55],["70 см",1.9]],V=[["100 прядей",9000],["150 прядей",12500],["200 прядей",16000]],T=[["Капсульное",1],["Ленточное",0.85]];
+const sel={l:null,v:null,t:null};
+function mk(id,arr,key){const el=document.getElementById(id);arr.forEach((a,i)=>{const b=document.createElement('button');b.className='o';b.textContent=a[0];b.onclick=()=>{sel[key]=i;[...el.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');calc()};el.appendChild(b)})}
+mk('len',L,'l');mk('vol',V,'v');mk('tec',T,'t');
+function calc(){if(sel.l===null||sel.v===null||sel.t===null){document.getElementById('det').textContent='Выберите все параметры';return}const s=Math.round(V[sel.v][1]*L[sel.l][1]*T[sel.t][1]/100)*100;document.getElementById('sum').textContent='от '+s.toLocaleString('ru-RU')+' ₽';document.getElementById('det').textContent=T[sel.t][0]+', '+L[sel.l][0]+', '+V[sel.v][0]+'. Волосы и работа мастера включены.'}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
