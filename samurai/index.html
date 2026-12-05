@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Samurai - барбершоп в Оренбурге</title>
+<meta name="description" content="Барбершоп Samurai, Оренбург, Транспортная, 1/1. Мужские стрижки, борода, камуфляж седины. Онлайн-запись. 4.6 в 2ГИС.">
+<style>
+:root{--bg:#0e0e0f;--bg2:#161617;--card:#1c1c1e;--ink:#f2efe9;--mut:#a29d95;--red:#c8312b;--red2:#e5483f;--line:#2c2c2f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:rgba(14,14,15,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px/1 "Segoe UI",Arial,sans-serif;letter-spacing:4px}
+.sun{width:26px;height:26px;border-radius:50%;background:var(--red)}
+.menu{display:flex;gap:24px;font-size:15px;color:var(--mut)}.menu a{text-decoration:none}.menu a:hover{color:var(--ink)}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--red);color:#fff;font-weight:700;padding:13px 26px;border-radius:4px;text-decoration:none;font-size:15px;letter-spacing:.5px;transition:.2s}
+.btn:hover{background:var(--red2);transform:translateY(-1px)}
+.btn.line{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.hero{position:relative;padding:80px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:40px;width:460px;height:460px;border-radius:50%;background:var(--red);opacity:.9}
+.hero:after{content:"侍";position:absolute;right:40px;top:90px;font:900 300px/1 serif;color:#0e0e0f;opacity:.92}
+.hc{position:relative;z-index:1;max-width:600px}
+.kicker{color:var(--red2);letter-spacing:4px;text-transform:uppercase;font-size:13px;font-weight:700}
+h1{font:900 clamp(42px,7vw,78px)/.98 "Segoe UI",Arial,sans-serif;margin:16px 0 18px;text-transform:uppercase;letter-spacing:-1px}
+.lead{font-size:18px;color:var(--mut);margin:0 0 28px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:30px;margin-top:36px;flex-wrap:wrap}
+.facts b{display:block;font:800 30px/1 "Segoe UI",Arial,sans-serif}.facts span{color:var(--mut);font-size:13px}
+section{padding:64px 0}.alt{background:var(--bg2)}
+h2{font:900 clamp(30px,4vw,44px)/1.05 "Segoe UI",Arial,sans-serif;margin:0 0 10px;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--red2)}
+.sub{color:var(--mut);margin:0 0 30px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.row:hover .nm{color:var(--red2)}
+.nm{font-weight:600;font-size:17px;transition:.2s}.nm small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+.pr{font-weight:800;white-space:nowrap}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.mp{height:220px;background:linear-gradient(160deg,#2a2a2d,#141415);position:relative}
+.mp:after{content:"";position:absolute;left:50%;top:44%;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:linear-gradient(180deg,#3a3a3e,#222225)}
+.mb{padding:18px}.mb h3{margin:0 0 4px}.mb p{margin:0;color:var(--mut);font-size:14px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px}
+.lbl{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:2px;margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.ch{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:4px;padding:8px 14px;cursor:pointer;font-size:14px}
+.ch.on{background:var(--red);border-color:var(--red)}
+.ch.off{opacity:.3;cursor:default;text-decoration:line-through}
+.sum{font:800 34px/1 "Segoe UI",Arial,sans-serif;margin:8px 0 6px}
+.sumd{color:var(--mut);font-size:14px;margin:0 0 16px}
+form{display:grid;gap:10px}
+input{width:100%;padding:13px 14px;border-radius:4px;border:1px solid var(--line);background:#121213;color:var(--ink);font:inherit}
+.ok{display:none;border:1px solid var(--red);border-radius:4px;padding:16px;color:var(--ink);margin-top:10px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.r{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;font-size:15px}
+.r .st{color:var(--red2);letter-spacing:2px;margin-bottom:8px}.r p{margin:0;color:var(--mut)}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.mapbox{height:260px;border-radius:6px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,#18181a,#18181a 14px,#1d1d20 14px,#1d1d20 28px);position:relative}
+.mapbox:after{content:"";position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--red);box-shadow:0 0 0 10px rgba(200,49,43,.25)}
+footer{padding:30px 0 50px;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:860px){.svc,.book,.map{grid-template-columns:1fr}.team,.rev{grid-template-columns:1fr}.menu{display:none}.hero:before{width:300px;height:300px;right:-140px;top:20px;opacity:.5}.hero:after{font-size:190px;right:-10px;top:50px;opacity:.5}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="logo"><span class="sun"></span>SAMURAI</div>
+<nav class="menu"><a href="#svc">Услуги</a><a href="#team">Мастера</a><a href="#book">Запись</a><a href="#map">Контакты</a></nav>
+<a class="btn" href="#book">Записаться</a></div></header>
+
+<div class="wrap hero"><div class="hc">
+<div class="kicker">Барбершоп · Оренбург</div>
+<h1>Стрижка с характером</h1>
+<p class="lead">Мужские стрижки, борода и бритьё на Транспортной, 1/1. Выберите услугу, мастера и время за минуту, без звонков.</p>
+<div class="cta"><a class="btn" href="#book">Записаться онлайн</a><a class="btn line" href="#svc">Цены</a></div>
+<div class="facts"><div><b>4.6</b><span>рейтинг в 2ГИС</span></div><div><b>26</b><span>отзывов</span></div><div><b>1 мин</b><span>на запись</span></div></div>
+</div></div>
+
+<section id="svc" class="alt"><div class="wrap">
+<h2>Услуги <em>и цены</em></h2><p class="sub">Нажмите на услугу, и она сразу добавится в запись.</p>
+<div class="svc" id="svcl"></div>
+<p class="note">Цены для примера, в рабочей версии поставим ваш прайс.</p>
+</div></section>
+
+<section id="team"><div class="wrap">
+<h2>Мастера</h2><p class="sub">Здесь будут фото и работы ваших барберов.</p>
+<div class="team">
+<div class="m"><div class="mp"></div><div class="mb"><h3>Мастер 1</h3><p>Fade, классика, борода</p></div></div>
+<div class="m"><div class="mp"></div><div class="mb"><h3>Мастер 2</h3><p>Текстурные стрижки, бритьё</p></div></div>
+<div class="m"><div class="mp"></div><div class="mb"><h3>Мастер 3</h3><p>Детские стрижки, камуфляж седины</p></div></div>
+</div></div></section>
+
+<section id="book" class="alt"><div class="wrap book">
+<div class="panel">
+<div class="lbl">Мастер</div><div class="chips" id="ms"></div>
+<div class="lbl">День</div><div class="chips" id="ds"></div>
+<div class="lbl">Время</div><div class="chips" id="ts"></div>
+</div>
+<div class="panel">
+<div class="lbl">Ваша запись</div>
+<div class="sum" id="sum">0 ₽</div>
+<p class="sumd" id="sumd">Выберите услугу в списке выше</p>
+<form id="f"><input required placeholder="Ваше имя"><input required type="tel" placeholder="Телефон"><button class="btn" type="submit">Подтвердить запись</button></form>
+<div class="ok" id="ok">Готово! Мы напомним о записи за 2 часа.</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Отзывы</h2><p class="sub">4.6 по 26 отзывам в 2ГИС. В рабочей версии покажем ваши настоящие отзывы.</p>
+<div class="rev">
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв клиента о стрижке.</p></div>
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв о бороде и бритье.</p></div>
+<div class="r"><div class="st">★★★★★</div><p>Здесь будет отзыв об атмосфере.</p></div>
+</div></div></section>
+
+<section id="map" class="alt"><div class="wrap map">
+<div><h2>Как <em>найти</em></h2><p class="sub">Оренбург, Транспортная улица, 1/1<br><a href="tel:+79018899197">+7 901 889-91-97</a></p>
+<div class="cta"><a class="btn" href="#book">Записаться</a><a class="btn line" href="https://2gis.ru/firm/70000001111066367" target="_blank" rel="noopener">Открыть в 2ГИС</a></div></div>
+<div class="mapbox"></div>
+</div></section>
+
+<footer>Samurai · барбершоп · Оренбург · демо-версия сайта</footer>
+<script>
+const S=[["Мужская стрижка","машинка + ножницы",900],["Стрижка + борода","комплекс",1500],["Fade","плавный переход",1000],["Моделирование бороды","форма + контур",700],["Королевское бритьё","горячее полотенце",900],["Детская стрижка","до 12 лет",700],["Камуфляж седины","тонирование",800],["Стрижка машинкой","одна насадка",500]];
+const pick=new Set();const el=document.getElementById('svcl');
+S.forEach((s,i)=>{const r=document.createElement('div');r.className='row';r.innerHTML='<div class="nm">'+s[0]+'<small>'+s[1]+'</small></div><div class="pr">'+s[2]+' ₽</div>';r.onclick=()=>{if(pick.has(i)){pick.delete(i);r.style.background=''}else{pick.add(i);r.style.background='rgba(200,49,43,.12)'}upd()};el.appendChild(r)});
+const st={m:null,d:null,t:null};
+function chips(id,arr,key,off){const c=document.getElementById(id);c.innerHTML='';arr.forEach((a,i)=>{const b=document.createElement('button');b.className='ch'+((off||[]).includes(i)?' off':'');b.textContent=a;if(!(off||[]).includes(i))b.onclick=()=>{st[key]=a;[...c.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');if(key==='d')times();upd()};c.appendChild(b)})}
+const days=[];const now=new Date();const wd=['вс','пн','вт','ср','чт','пт','сб'];for(let i=0;i<6;i++){const d=new Date(now.getTime()+i*86400000);days.push((i===0?'Сегодня':i===1?'Завтра':wd[d.getDay()]+' '+d.getDate()))}
+function times(){const n=(st.d||'x').length;chips('ts',['10:00','11:30','13:00','14:30','16:00','17:30','19:00','20:30'],'t',[n%3,(n+4)%8])}
+chips('ms',['Любой мастер','Мастер 1','Мастер 2','Мастер 3'],'m');chips('ds',days,'d');times();
+function upd(){let s=0;const n=[];pick.forEach(i=>{s+=S[i][2];n.push(S[i][0])});document.getElementById('sum').textContent=s.toLocaleString('ru-RU')+' ₽';document.getElementById('sumd').textContent=(n.length?n.join(', '):'Выберите услугу в списке выше')+(st.m?' · '+st.m:'')+(st.d?' · '+st.d:'')+(st.t?' в '+st.t:'')}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
