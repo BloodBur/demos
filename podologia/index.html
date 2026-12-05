@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Центр семейной подологии - Новая Москва</title>
+<meta name="description" content="Центр семейной подологии, Нововатутинский проспект, 11. Вросший ноготь, мозоли, грибок, подологический педикюр для взрослых и детей. Онлайн-запись.">
+<style>
+:root{--bg:#f6f9f8;--bg2:#eaf2f0;--card:#fff;--ink:#1f2d2b;--mut:#64736f;--acc:#2f8f83;--acc2:#1f6f65;--soft:#d7ebe7;--line:#dbe6e3;--warm:#f3b98c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:rgba(246,249,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;line-height:1.15}
+.logo i{width:34px;height:34px;border-radius:50% 50% 50% 8px;background:var(--acc);display:block;flex:none}
+.logo small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.menu{display:flex;gap:24px;font-size:15px;color:var(--mut)}.menu a{text-decoration:none}.menu a:hover{color:var(--acc2)}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--acc);color:#fff;font-weight:600;padding:13px 26px;border-radius:12px;text-decoration:none;font-size:15px;transition:.2s}
+.btn:hover{background:var(--acc2);transform:translateY(-1px)}
+.btn.line{background:var(--card);color:var(--acc2);border:1px solid var(--line)}
+.hero{padding:60px 0 50px}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-block;background:var(--soft);color:var(--acc2);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+h1{font:700 clamp(34px,5vw,54px)/1.08 "Segoe UI",Arial,sans-serif;margin:16px 0 16px;letter-spacing:-.5px}
+h1 span{color:var(--acc)}
+.lead{font-size:18px;color:var(--mut);margin:0 0 26px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.trust b{display:block;font-size:24px;color:var(--ink)}
+.visual{position:relative;height:400px;border-radius:28px;background:linear-gradient(160deg,var(--soft),#bfe0d9);overflow:hidden}
+.visual:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.55);left:-40px;bottom:-60px}
+.visual:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(243,185,140,.45);right:-30px;top:-30px}
+.vc{position:absolute;left:24px;right:24px;bottom:24px;background:var(--card);border-radius:18px;padding:18px 20px;box-shadow:0 18px 40px rgba(31,45,43,.12);z-index:1}
+.vc b{display:block;font-size:17px}.vc span{color:var(--mut);font-size:14px}
+.vt{position:absolute;left:24px;top:24px;background:var(--card);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;z-index:1;box-shadow:0 10px 24px rgba(31,45,43,.08)}
+section{padding:60px 0}.alt{background:var(--bg2)}
+h2{font:700 clamp(28px,4vw,38px)/1.15 "Segoe UI",Arial,sans-serif;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 28px;max-width:640px}
+.prob{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pb{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;cursor:pointer;transition:.2s}
+.pb:hover,.pb.on{border-color:var(--acc);box-shadow:0 10px 26px rgba(47,143,131,.12)}
+.pb h3{margin:0 0 4px;font-size:16px}.pb p{margin:0;font-size:14px;color:var(--mut)}
+.ans{margin-top:16px;background:var(--card);border-radius:16px;border-left:4px solid var(--acc);padding:18px 20px;display:none}
+.ans b{color:var(--acc2)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.c h3{margin:0 0 6px;font-size:18px}.c p{margin:0 0 12px;color:var(--mut);font-size:14px}.c b{color:var(--acc2);font-size:18px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.kb{background:linear-gradient(140deg,#fde6d3,#f3b98c);border-radius:24px;height:240px;position:relative}
+.kb:after{content:"Детский приём";position:absolute;left:22px;bottom:20px;background:#fff;border-radius:12px;padding:8px 14px;font-weight:600;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:s}
+.st{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;counter-increment:s}
+.st:before{content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--acc2);font-weight:700;margin-bottom:10px}
+.st p{margin:0;font-size:14px;color:var(--mut)}.st b{display:block;margin-bottom:4px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.lbl{font-size:13px;color:var(--mut);margin:0 0 8px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ch{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px}
+.ch.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.ch.off{opacity:.35;cursor:default;text-decoration:line-through}
+form{display:grid;gap:10px}
+input,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.ok{display:none;background:var(--soft);border-radius:12px;padding:16px;color:var(--acc2);font-weight:600}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.r{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;font-size:15px}
+.r .s{color:#e0a35a;letter-spacing:2px;margin-bottom:8px}.r p{margin:0;color:var(--mut)}
+footer{padding:30px 0 50px;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+@media(max-width:880px){.hg,.kids,.book{grid-template-columns:1fr}.prob,.steps{grid-template-columns:1fr 1fr}.svc,.rev{grid-template-columns:1fr}.menu{display:none}.visual{height:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="logo"><i></i><div>Центр семейной подологии<small>Нововатутинский пр-т, 11</small></div></div>
+<nav class="menu"><a href="#prob">Проблемы</a><a href="#svc">Услуги</a><a href="#kids">Детям</a><a href="#book">Запись</a></nav>
+<a class="btn" href="#book">Записаться</a></div></header>
+
+<div class="wrap hero"><div class="hg">
+<div>
+<span class="pill">★ 4.7 в 2ГИС · взрослые и дети</span>
+<h1>Здоровые стопы <span>для всей семьи</span></h1>
+<p class="lead">Вросший ноготь, мозоли, трещины, грибок и подологический педикюр. Бережно, стерильно и без боли. Запись онлайн в пару кликов.</p>
+<div class="cta"><a class="btn" href="#book">Записаться на приём</a><a class="btn line" href="#prob">Что вас беспокоит?</a></div>
+<div class="trust"><div><b>4.7</b>рейтинг в 2ГИС</div><div><b>Детям</b>отдельный приём</div><div><b>100%</b>стерильные инструменты</div></div>
+</div>
+<div class="visual"><div class="vt">Стерильные инструменты</div><div class="vc"><b>Первичный приём</b><span>Осмотр стоп, диагностика и план ухода</span></div></div>
+</div></div>
+
+<section id="prob" class="alt"><div class="wrap">
+<h2>Что вас беспокоит?</h2><p class="sub">Нажмите на проблему, и вы увидите, как мы с ней работаем.</p>
+<div class="prob" id="prob1"></div>
+<div class="ans" id="ans"></div>
+</div></section>
+
+<section id="svc"><div class="wrap">
+<h2>Услуги и цены</h2><p class="sub">Понятный прайс, чтобы клиент сразу знал, сколько стоит приём.</p>
+<div class="svc">
+<div class="c"><h3>Подологический педикюр</h3><p>Обработка стоп и ногтей аппаратом, без замачивания.</p><b>от 2 500 ₽</b></div>
+<div class="c"><h3>Вросший ноготь</h3><p>Обработка и коррекция пластиной или скобой.</p><b>от 2 000 ₽</b></div>
+<div class="c"><h3>Мозоли и натоптыши</h3><p>Удаление стержневых мозолей, гиперкератоза.</p><b>от 1 200 ₽</b></div>
+<div class="c"><h3>Трещины на пятках</h3><p>Обработка, тейпирование, план домашнего ухода.</p><b>от 1 500 ₽</b></div>
+<div class="c"><h3>Грибок ногтей</h3><p>Санация ногтевых пластин, рекомендации.</p><b>от 1 800 ₽</b></div>
+<div class="c"><h3>Детский приём</h3><p>Мягкий подход, родители рядом.</p><b>от 1 500 ₽</b></div>
+</div>
+<p class="note">Цены для примера, в рабочей версии поставим ваш прайс.</p>
+</div></section>
+
+<section id="kids" class="alt"><div class="wrap kids">
+<div><h2>Принимаем детей</h2><p class="sub">Вросшие ногти и бородавки у детей встречаются часто. Объясняем всё ребёнку, работаем без боли и спешки, мама или папа рядом.</p><a class="btn" href="#book">Записать ребёнка</a></div>
+<div class="kb"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Как проходит приём</h2><p class="sub">Чтобы клиент не волновался перед первым визитом.</p>
+<div class="steps">
+<div class="st"><b>Запись</b><p>Онлайн или по телефону, напомним за день.</p></div>
+<div class="st"><b>Осмотр</b><p>Смотрим стопы и ногти, объясняем причину.</p></div>
+<div class="st"><b>Процедура</b><p>Стерильно и без боли, 40-60 минут.</p></div>
+<div class="st"><b>Уход дома</b><p>Даём понятные рекомендации и план.</p></div>
+</div></div></section>
+
+<section id="book" class="alt"><div class="wrap book">
+<div class="panel">
+<div class="lbl">Услуга</div><div class="chips" id="sv"></div>
+<div class="lbl">День</div><div class="chips" id="ds"></div>
+<div class="lbl">Время</div><div class="chips" id="ts"></div>
+</div>
+<div><h2>Запись на приём</h2><p class="sub" id="sum">Выберите услугу, день и время.</p>
+<form id="f"><input required placeholder="Ваше имя"><input required type="tel" placeholder="Телефон"><button class="btn" type="submit">Записаться</button></form>
+<div class="ok" id="ok">Спасибо! Вы записаны, мы перезвоним для подтверждения.</div>
+<p class="note">Новая Москва, Нововатутинский проспект, 11<br><a href="tel:+79687731078">+7 968 773-10-78</a> · <a href="tel:+79774829641">+7 977 482-96-41</a> · <a href="https://wa.me/79687731078" target="_blank" rel="noopener">WhatsApp</a></p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Отзывы</h2><p class="sub">4.7 по отзывам в 2ГИС. В рабочей версии покажем ваши настоящие отзывы.</p>
+<div class="rev">
+<div class="r"><div class="s">★★★★★</div><p>Здесь будет отзыв о вросшем ногте.</p></div>
+<div class="r"><div class="s">★★★★★</div><p>Здесь будет отзыв о подологическом педикюре.</p></div>
+<div class="r"><div class="s">★★★★★</div><p>Здесь будет отзыв о детском приёме.</p></div>
+</div></div></section>
+
+<footer>Центр семейной подологии · Нововатутинский проспект, 11 · демо-версия сайта</footer>
+<script>
+const P=[["Вросший ноготь","боль, покраснение","Не удаляем ноготь. Аккуратно освобождаем край и ставим корректирующую пластину или скобу, ноготь растёт правильно. Обычно облегчение уже после первого визита."],["Мозоли","стержневые, сухие","Удаляем мозоль вместе со стержнем аппаратом, без боли. Подбираем разгрузку, чтобы она не вернулась."],["Трещины","пятки, сухость","Обрабатываем загрубевшую кожу, при глубоких трещинах ставим тейп и даём схему домашнего ухода."],["Грибок","изменение ногтя","Санируем поражённые участки ногтя, это ускоряет лечение. Подскажем, к какому врачу обратиться за назначением."]];
+const pe=document.getElementById('prob1'),ans=document.getElementById('ans');
+P.forEach(p=>{const d=document.createElement('div');d.className='pb';d.innerHTML='<h3>'+p[0]+'</h3><p>'+p[1]+'</p>';d.onclick=()=>{[...pe.children].forEach(x=>x.classList.remove('on'));d.classList.add('on');ans.style.display='block';ans.innerHTML='<b>'+p[0]+'.</b> '+p[2]+' <a href="#book">Записаться</a>'};pe.appendChild(d)});
+const st={s:null,d:null,t:null};
+function chips(id,arr,key,off){const c=document.getElementById(id);c.innerHTML='';arr.forEach((a,i)=>{const b=document.createElement('button');b.className='ch'+((off||[]).includes(i)?' off':'');b.textContent=a;if(!(off||[]).includes(i))b.onclick=()=>{st[key]=a;[...c.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');if(key==='d')times();upd()};c.appendChild(b)})}
+const days=[];const now=new Date();const wd=['вс','пн','вт','ср','чт','пт','сб'];for(let i=1;i<7;i++){const d=new Date(now.getTime()+i*86400000);days.push(i===1?'Завтра':wd[d.getDay()]+' '+d.getDate())}
+function times(){const n=(st.d||'x').length;chips('ts',['10:00','11:00','12:30','14:00','15:30','17:00','18:30'],'t',[n%3,(n+3)%7])}
+chips('sv',['Педикюр','Вросший ноготь','Мозоли','Трещины','Грибок','Детский приём'],'s');chips('ds',days,'d');times();
+function upd(){document.getElementById('sum').textContent=(st.s||'Услуга не выбрана')+(st.d?', '+st.d:'')+(st.t?' в '+st.t:'')+'. Оставьте имя и телефон.'}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
