@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Основа Кухни — кухни на заказ в Уфе</title>
+<meta name="description" content="Кухни и корпусная мебель на заказ в Уфе. Бесплатный замер и 3D-проект. Менделеева, 141.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ec;--ink:#1f1d1a;--mut:#6f675d;--card:#fffdf9;--line:#e4dcd0;--oak:#b98b5e;--oak2:#8a6440;--gr:#2b2b2d;--sage:#8d9a86;--acc:#c8763f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.1}
+h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:14px}
+.lead{color:var(--mut);font-size:17px;max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:40px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:.2s}
+.btn-p{background:var(--gr);color:#fff}.btn-p:hover{background:#000}
+.btn-o{border:1.5px solid var(--gr);color:var(--gr);background:transparent}.btn-o:hover{background:var(--gr);color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;letter-spacing:.5px}
+.logo span{color:var(--oak)}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:14px;font-weight:500}
+.nav .tel{font-weight:700;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}}
+.hero{padding:70px 0 80px;display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,72px);margin:14px 0 20px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--oak2);background:#efe3d4;padding:7px 14px;border-radius:30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.facts{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px}
+.facts span{font-size:13px;color:var(--mut)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:40px 0 60px}}
+/* CSS kitchen illustration */
+.kitchen{position:relative;aspect-ratio:1/0.92;border-radius:26px;overflow:hidden;background:linear-gradient(180deg,#e9e1d5 0 62%,#d8ccbb 62%);box-shadow:0 30px 60px -30px rgba(60,40,20,.45)}
+.k-win{position:absolute;left:58%;top:8%;width:30%;height:30%;background:linear-gradient(160deg,#fdfbf6,#dfe7ea);border:8px solid #f7f3ec;border-radius:4px}
+.k-up{position:absolute;left:6%;top:10%;width:48%;height:24%;display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.k-up i,.k-low i{background:linear-gradient(180deg,var(--gr),#3a3a3d);border-radius:3px;position:relative}
+.k-up i::after,.k-low i::after{content:"";position:absolute;bottom:10%;left:50%;width:24%;height:3px;margin-left:-12%;background:#c9a77d;border-radius:2px}
+.k-top{position:absolute;left:4%;right:4%;top:58%;height:4.5%;background:linear-gradient(90deg,#c69a6c,#a97c50);border-radius:3px;box-shadow:0 4px 8px rgba(0,0,0,.15)}
+.k-low{position:absolute;left:4%;right:4%;top:62.5%;height:26%;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.k-low i::after{top:12%;bottom:auto}
+.k-hood{position:absolute;left:22%;top:36%;width:14%;height:12%;background:#cfc6ba;clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+.k-plant{position:absolute;right:9%;top:47%;width:9%;height:11%;background:#efe7dc;border-radius:0 0 8px 8px}
+.k-plant::before{content:"";position:absolute;left:-30%;right:-30%;bottom:90%;height:120%;background:radial-gradient(circle at 50% 80%,var(--sage) 0 45%,transparent 46%),radial-gradient(circle at 25% 50%,#7c8a75 0 30%,transparent 31%),radial-gradient(circle at 75% 45%,#9aa893 0 30%,transparent 31%)}
+.k-badge{position:absolute;left:18px;bottom:18px;background:#fffdf9;border-radius:16px;padding:12px 16px;font-size:13px;box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.k-badge b{display:block;font-size:15px}
+section{padding:80px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.card .ic{width:46px;height:46px;border-radius:14px;background:#efe3d4;display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.card h3{font-size:25px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+/* styles */
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+@media(max-width:960px){.styles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.styles{grid-template-columns:1fr}}
+.st{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;transition:.25s}
+.st:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(60,40,20,.5)}
+.st .pic{height:170px;position:relative}
+.st .pic::before,.st .pic::after{content:"";position:absolute;left:8%;right:8%}
+.st .pic::before{top:14%;height:30%}
+.st .pic::after{bottom:10%;height:34%}
+.s1 .pic{background:#ece8e2}.s1 .pic::before{background:repeating-linear-gradient(90deg,#fff 0 31%,#ece8e2 31% 33%)}.s1 .pic::after{background:repeating-linear-gradient(90deg,#2c2c2e 0 19%,#ece8e2 19% 20%);border-top:7px solid #b88a5a}
+.s2 .pic{background:#efe6d6}.s2 .pic::before{background:repeating-linear-gradient(90deg,#d9c7a7 0 23%,#efe6d6 23% 25%);border:3px double #bfa57d}.s2 .pic::after{background:repeating-linear-gradient(90deg,#cdb790 0 19%,#efe6d6 19% 20%);border-top:7px solid #6d5a44}
+.s3 .pic{background:linear-gradient(#a7695a,#93594b)}.s3 .pic::before{background:repeating-linear-gradient(90deg,#1b1b1c 0 2%,transparent 2% 33%);border-top:3px solid #1b1b1c;border-bottom:3px solid #1b1b1c;height:4%;top:30%}.s3 .pic::after{background:repeating-linear-gradient(90deg,#3d3328 0 19%,#93594b 19% 20%);border-top:7px solid #222}
+.s4 .pic{background:#f3f1ec}.s4 .pic::before{background:repeating-linear-gradient(90deg,#c8d1c3 0 31%,#f3f1ec 31% 33%)}.s4 .pic::after{background:repeating-linear-gradient(90deg,#dcc8ac 0 19%,#f3f1ec 19% 20%);border-top:7px solid #fff}
+.st .tx{padding:18px 20px 22px}
+.st h3{font-size:24px}
+.st p{font-size:14px;color:var(--mut)}
+.st .pr{margin-top:10px;font-weight:700;font-size:15px}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;margin-top:36px}
+@media(max-width:900px){.calc{grid-template-columns:1fr}}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
+.row{margin-bottom:24px}
+.row label.t{display:block;font-weight:600;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{display:none}
+.chips label{padding:10px 16px;border:1.5px solid var(--line);border-radius:30px;cursor:pointer;font-size:14px;transition:.15s;background:#fff}
+.chips input:checked+label{background:var(--gr);border-color:var(--gr);color:#fff}
+input[type=range]{width:100%;accent-color:var(--oak2)}
+.rv{font-weight:700;color:var(--oak2)}
+.res{background:var(--gr);color:#fff;border-radius:26px;padding:32px;display:flex;flex-direction:column;justify-content:space-between}
+.res small{opacity:.7}
+.res .sum{font-family:'Cormorant Garamond',serif;font-size:56px;margin:8px 0}
+.res ul{list-style:none;font-size:14px;opacity:.85;margin:14px 0 24px}
+.res ul li{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.res .btn{background:#fff;color:var(--gr);justify-content:center}
+.note{font-size:12px;opacity:.6;margin-top:12px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px;counter-reset:s}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;counter-increment:s}
+.step::before{content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:36px;color:var(--oak)}
+.step h3{font-size:21px;margin:4px 0 6px}.step p{font-size:14px;color:var(--mut)}
+/* also */
+.also{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media(max-width:860px){.also{grid-template-columns:1fr 1fr}}
+.al{background:#efe3d4;border-radius:18px;padding:22px;font-weight:600}
+.al span{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:4px}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:860px){.revs{grid-template-columns:1fr}}
+.rv2{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.stars{color:#e0a23b;letter-spacing:2px}
+.rv2 p{margin:10px 0 14px;font-size:15px}
+.rv2 b{font-size:14px}
+.score{display:flex;align-items:center;gap:18px;margin-top:10px}
+.score .big{font-family:'Cormorant Garamond',serif;font-size:64px}
+/* form */
+.final{background:var(--gr);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:860px){.final{grid-template-columns:1fr;padding:32px}}
+.final .lead{color:#cfcac2}
+.f input,.f select{width:100%;padding:15px 18px;border-radius:14px;border:0;margin-bottom:12px;font:inherit;font-size:15px}
+.f .btn{width:100%;justify-content:center;background:var(--acc);color:#fff}
+.ok{display:none;background:#fff;color:var(--gr);border-radius:14px;padding:16px;margin-top:10px;font-weight:600}
+footer{padding:50px 0 90px;font-size:14px;color:var(--mut)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:30}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;box-shadow:0 10px 20px rgba(0,0,0,.2)}
+.fab .wa{background:#25d366}.fab .tg{background:#2aabee}
+.demo{background:#1f1d1a;color:#e9e3da;font-size:12.5px;text-align:center;padding:8px 14px}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версия сайта для «Основа Кухни». Тексты и цены примерные, заменим на ваши</div>
+<header><div class="wrap nav">
+<a href="#" class="logo">Основа<span>.</span>Кухни</a>
+<ul><li><a href="#styles">Стили</a></li><li><a href="#calc">Расчёт</a></li><li><a href="#steps">Как работаем</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#contact">Контакты</a></li></ul>
+<a class="tel" href="tel:+79375003999">+7 937 500-39-99</a>
+</div></header>
+
+<div class="wrap hero">
+<div>
+<span class="tag">Кухни на заказ в Уфе · 5.0 в 2ГИС</span>
+<h1>Кухня, которая сделана под вашу жизнь</h1>
+<p class="lead">Проектируем, производим и устанавливаем кухни и корпусную мебель по вашим размерам. Бесплатный замер и 3D-проект до оплаты, чтобы вы увидели кухню заранее.</p>
+<div class="cta"><a href="#calc" class="btn btn-p">Рассчитать кухню</a><a href="#contact" class="btn btn-o">Вызвать замерщика</a></div>
+<div class="facts"><div><b>0 ₽</b><span>замер и 3D-проект</span></div><div><b>от 30 дней</b><span>срок изготовления</span></div><div><b>5.0</b><span>рейтинг в 2ГИС</span></div></div>
+</div>
+<div class="kitchen" aria-label="Иллюстрация кухни">
+<div class="k-win"></div><div class="k-up"><i></i><i></i><i></i></div><div class="k-hood"></div><div class="k-plant"></div>
+<div class="k-top"></div><div class="k-low"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="k-badge"><b>3D-проект бесплатно</b>увидите кухню до оплаты</div>
+</div>
+</div>
+
+<section style="padding-top:20px"><div class="wrap">
+<h2>Почему выбирают нас</h2>
+<p class="lead">Мы небольшое производство в Уфе, поэтому каждую кухню ведём от замера до последней ручки.</p>
+<div class="grid3">
+<div class="card"><div class="ic">📐</div><h3>Точно по размерам</h3><p>Учитываем трубы, выступы и розетки. Кухня встаёт в помещение без зазоров и «заглушек».</p></div>
+<div class="card"><div class="ic">🪵</div><h3>Надёжная фурнитура</h3><p>Петли и ящики с доводчиками, влагостойкие материалы. На мебель даём гарантию.</p></div>
+<div class="card"><div class="ic">🧩</div><h3>Всё в одном месте</h3><p>Кухня, шкафы, детская мебель и встроенная техника. Один проект, одна команда, одна доставка.</p></div>
+</div></div></section>
+
+<section id="styles" style="background:#efe8de"><div class="wrap">
+<h2>Выберите стиль</h2>
+<p class="lead">Нажмите на стиль, и он подставится в расчёт стоимости.</p>
+<div class="styles">
+<div class="st s1" data-f="1"><div class="pic"></div><div class="tx"><h3>Современная</h3><p>Матовые фасады, без ручек, графит и дерево</p><div class="pr">от 95 000 ₽</div></div></div>
+<div class="st s2" data-f="2"><div class="pic"></div><div class="tx"><h3>Классика</h3><p>Фрезерованные фасады, тёплые тона</p><div class="pr">от 120 000 ₽</div></div></div>
+<div class="st s3" data-f="3"><div class="pic"></div><div class="tx"><h3>Лофт</h3><p>Чёрный металл, дерево, открытые полки</p><div class="pr">от 105 000 ₽</div></div></div>
+<div class="st s4" data-f="0"><div class="pic"></div><div class="tx"><h3>Скандинавская</h3><p>Светлые фасады, шалфей, много света</p><div class="pr">от 85 000 ₽</div></div></div>
+</div></div></section>
+
+<section id="calc"><div class="wrap">
+<h2>Сколько будет стоить кухня</h2>
+<p class="lead">Ориентировочный расчёт за минуту. Точную цену назовём после бесплатного замера.</p>
+<div class="calc">
+<div class="cbox">
+<div class="row"><label class="t">Форма кухни</label><div class="chips">
+<input type="radio" name="sh" id="sh1" value="1" checked><label for="sh1">Прямая</label>
+<input type="radio" name="sh" id="sh2" value="1.25"><label for="sh2">Угловая</label>
+<input type="radio" name="sh" id="sh3" value="1.45"><label for="sh3">П-образная</label>
+<input type="radio" name="sh" id="sh4" value="1.6"><label for="sh4">С островом</label></div></div>
+<div class="row"><label class="t">Длина гарнитура: <span class="rv" id="lenv">3.0</span> м</label><input type="range" id="len" min="1.8" max="7" step="0.2" value="3"></div>
+<div class="row"><label class="t">Фасады</label><div class="chips">
+<input type="radio" name="fa" id="fa0" value="0" checked><label for="fa0">ЛДСП</label>
+<input type="radio" name="fa" id="fa1" value="1"><label for="fa1">Пластик / акрил</label>
+<input type="radio" name="fa" id="fa2" value="2"><label for="fa2">Эмаль</label>
+<input type="radio" name="fa" id="fa3" value="3"><label for="fa3">Шпон</label></div></div>
+<div class="row"><label class="t">Столешница</label><div class="chips">
+<input type="radio" name="to" id="to0" value="0" checked><label for="to0">ЛДСП</label>
+<input type="radio" name="to" id="to1" value="1"><label for="to1">Компакт-плита</label>
+<input type="radio" name="to" id="to2" value="2"><label for="to2">Искусственный камень</label></div></div>
+<div class="row" style="margin-bottom:0"><label class="t">Дополнительно</label><div class="chips">
+<input type="checkbox" id="x1"><label for="x1">Встроенная техника</label>
+<input type="checkbox" id="x2"><label for="x2">Подсветка</label>
+<input type="checkbox" id="x3"><label for="x3">Шкаф-пенал</label></div></div>
+</div>
+<div class="res">
+<div><small>Ориентировочно</small><div class="sum" id="sum">—</div>
+<ul id="sumlist"></ul></div>
+<div><a href="#contact" class="btn">Получить точный расчёт</a><div class="note">Цены примерные, для демо-версии. Подставим ваши.</div></div>
+</div>
+</div></div></section>
+
+<section id="steps" style="background:#efe8de"><div class="wrap">
+<h2>Как мы работаем</h2>
+<div class="steps">
+<div class="step"><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в WhatsApp</p></div>
+<div class="step"><h3>Замер</h3><p>Бесплатно приезжаем в удобное время</p></div>
+<div class="step"><h3>3D-проект</h3><p>Показываем кухню и согласуем детали</p></div>
+<div class="step"><h3>Производство</h3><p>Изготавливаем на своём оборудовании</p></div>
+<div class="step"><h3>Установка</h3><p>Собираем, подключаем, убираем за собой</p></div>
+</div>
+<h2 style="margin-top:60px;font-size:34px">Ещё делаем на заказ</h2>
+<div class="also">
+<div class="al">Шкафы-купе<span>в прихожую и спальню</span></div>
+<div class="al">Детская мебель<span>кровати, столы, стеллажи</span></div>
+<div class="al">Гардеробные<span>системы хранения</span></div>
+<div class="al">Бытовая техника<span>подбор и встройка</span></div>
+</div></div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>Отзывы клиентов</h2>
+<div class="score"><span class="big">5.0</span><div><div class="stars">★★★★★</div><span style="color:var(--mut);font-size:14px">16 отзывов в 2ГИС</span></div></div>
+<div class="revs">
+<div class="rv2"><div class="stars">★★★★★</div><p>Здесь будут реальные отзывы ваших клиентов из 2ГИС. Подтянем самые подробные.</p><b>Клиент из 2ГИС</b></div>
+<div class="rv2"><div class="stars">★★★★★</div><p>Отзыв про замер, проект и сроки. Такие отзывы лучше всего убеждают новых клиентов.</p><b>Клиент из 2ГИС</b></div>
+<div class="rv2"><div class="stars">★★★★★</div><p>Отзыв с фото готовой кухни. Добавим ваши фотографии работ в галерею.</p><b>Клиент из 2ГИС</b></div>
+</div></div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap">
+<div class="final">
+<div><h2>Бесплатный замер и 3D-проект</h2><p class="lead">Оставьте номер, перезвоним в течение рабочего дня и договоримся о времени замера.</p>
+<p style="margin-top:26px;font-size:15px;line-height:1.9">📍 Уфа, улица Менделеева, 141<br>📞 <a href="tel:+79375003999">+7 937 500-39-99</a><br>💬 <a href="https://wa.me/79867037001">WhatsApp</a> · <a href="https://t.me/osnovaufa">Telegram</a> · <a href="https://vk.ru/osnovakuhni">ВКонтакте</a></p></div>
+<form class="f" onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.querySelector('button').style.display='none'">
+<input placeholder="Ваше имя" required><input placeholder="+7 (___) ___-__-__" type="tel" required>
+<select><option>Что нужно сделать?</option><option>Кухня</option><option>Шкаф-купе</option><option>Детская мебель</option><option>Другое</option></select>
+<button class="btn">Вызвать замерщика</button>
+<div class="ok" id="ok">Спасибо! Заявка придёт вам в Telegram или WhatsApp (в демо-версии не отправляется).</div>
+</form>
+</div></div></section>
+
+<footer><div class="wrap foot"><div><b class="logo" style="font-size:22px">Основа<span>.</span>Кухни</b><br>Кухни и корпусная мебель на заказ в Уфе</div><div>Уфа, ул. Менделеева, 141<br>+7 937 500-39-99</div></div></footer>
+<div class="fab"><a class="wa" href="https://wa.me/79867037001">WA</a><a class="tg" href="https://t.me/osnovaufa">TG</a></div>
+
+<script>
+const base=[14000,17500,22000,25000], tops=[0,6000,15000];
+function calc(){
+ const L=+document.getElementById('len').value; document.getElementById('lenv').textContent=L.toFixed(1);
+ const sh=+document.querySelector('[name=sh]:checked').value, fa=+document.querySelector('[name=fa]:checked').value, to=+document.querySelector('[name=to]:checked').value;
+ let s=L*(base[fa]*2+tops[to])*sh; const l=[];
+ l.push('Гарнитур '+L.toFixed(1)+' м: '+document.querySelector('[name=sh]:checked+label').textContent.toLowerCase());
+ l.push('Фасады: '+document.querySelector('[name=fa]:checked+label').textContent);
+ l.push('Столешница: '+document.querySelector('[name=to]:checked+label').textContent);
+ if(x1.checked){s+=15000;l.push('Встройка техники')} if(x2.checked){s+=7000;l.push('Подсветка')} if(x3.checked){s+=22000;l.push('Шкаф-пенал')}
+ s=Math.round(s/1000)*1000;
+ document.getElementById('sum').textContent='от '+s.toLocaleString('ru-RU')+' ₽';
+ document.getElementById('sumlist').innerHTML=l.map(x=>'<li>'+x+'</li>').join('');
+}
+document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',calc));
+document.querySelectorAll('.st').forEach(c=>c.addEventListener('click',()=>{document.getElementById('fa'+c.dataset.f).checked=true;calc();document.getElementById('calc').scrollIntoView({behavior:'smooth'})}));
+calc();
+</script>
+</body>
+</html>
