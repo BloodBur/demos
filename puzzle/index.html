@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puzzle School, образовательный центр в Красноярске</title>
+<meta name="description" content="Puzzle School в Красноярске: английский язык, художественные курсы и помощь в обучении. Улица Петра Ломако, 12. Запись по телефону и в мессенджерах.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--sun:#ffb703;--sky:#2ec4b6;--coral:#ff595e;--paper:#fff8ec;--soft:#e9efe8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Onest',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,236,.9);backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:'Unbounded',sans-serif;font-weight:700;font-size:19px;display:flex;align-items:center;gap:10px}
+.logo span.pz{width:26px;height:26px;background:var(--sun);border:2px solid var(--ink);border-radius:8px 8px 8px 2px;position:relative}
+.logo span.pz:after{content:'';position:absolute;right:-8px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--sun);border:2px solid var(--ink);border-left:0}
+nav a{margin-left:22px;font-size:14px;font-weight:500}
+nav a:hover{color:var(--coral)}
+.btn{display:inline-block;padding:14px 26px;border-radius:14px;font-weight:700;font-size:15px;border:2px solid var(--ink);transition:.2s;cursor:pointer;font-family:inherit}
+.btn.sun{background:var(--sun);box-shadow:4px 4px 0 var(--ink)}
+.btn.sun:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.line{background:#fff}
+.btn.line:hover{background:var(--soft)}
+.hero{padding:80px 0 90px;position:relative;overflow:hidden}
+.hero h1{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(34px,6.2vw,64px);line-height:1.08;max-width:780px}
+.hero h1 mark{background:var(--sun);padding:0 .15em;border-radius:10px}
+.hero p.lead{margin:24px 0 32px;max-width:540px;font-size:18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:flex;gap:16px;flex-wrap:wrap;margin-top:50px}
+.fact{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 20px}
+.fact b{display:block;font-family:'Unbounded',sans-serif;font-size:24px}
+.pieces{position:absolute;right:-30px;top:40px;width:340px;max-width:44%;opacity:.95}
+@media(max-width:760px){nav{display:none}.pieces{opacity:.25}}
+section{padding:78px 0}
+h2{font-family:'Unbounded',sans-serif;font-size:clamp(26px,4vw,40px);line-height:1.15;margin-bottom:14px}
+.sub{max-width:600px;margin-bottom:40px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:28px;box-shadow:6px 6px 0 var(--ink);transition:.2s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.card .dot{width:44px;height:44px;border-radius:12px;border:2px solid var(--ink);margin-bottom:16px}
+.card:nth-child(1) .dot{background:var(--sky)}
+.card:nth-child(2) .dot{background:var(--coral)}
+.card:nth-child(3) .dot{background:var(--sun)}
+.card h3{font-family:'Unbounded',sans-serif;font-size:19px;margin-bottom:10px}
+.card p{font-size:15px}
+.band{background:var(--ink);color:var(--paper)}
+.band h2 mark{background:var(--sky);color:var(--ink);padding:0 .15em;border-radius:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
+.step{border:2px solid var(--paper);border-radius:20px;padding:24px;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--ink);font-family:'Unbounded',sans-serif;font-weight:700;margin-bottom:12px}
+.step h4{font-size:18px;margin-bottom:6px}
+.step p{font-size:15px;opacity:.85}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.rate{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.rate .big{font-family:'Unbounded',sans-serif;font-size:68px;line-height:1;color:var(--coral)}
+.li{margin:10px 0;padding-left:30px;position:relative}
+.li:before{content:'';position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:5px;background:var(--sky);border:2px solid var(--ink)}
+details{border-bottom:2px solid var(--ink);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+summary:after{content:'+';float:right;font-size:24px;color:var(--coral)}
+details[open] summary:after{content:'–'}
+details p{margin-top:10px}
+.contacts{background:var(--soft);border-top:2px solid var(--ink)}
+.row{margin:10px 0}
+.row b{display:inline-block;min-width:92px}
+form{display:grid;gap:12px;background:#fff;border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:6px 6px 0 var(--ink)}
+input,select{width:100%;padding:14px 16px;border-radius:12px;border:2px solid var(--ink);background:var(--paper);font:inherit;color:var(--ink)}
+footer{padding:30px 0;font-size:13px;border-top:2px solid var(--ink)}
+.ok{display:none;font-weight:700;color:var(--coral)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span class="pz"></span>Puzzle School</a>
+<nav><a href="#courses">Направления</a><a href="#how">Как проходит</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+<a class="btn sun" href="#contacts" style="padding:10px 18px;font-size:14px">Записаться</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<h1>Знания <mark>складываются</mark> как пазл</h1>
+<p class="lead">Образовательный центр в Красноярске: английский язык, художественные курсы и помощь в обучении. Подберём формат под ребёнка или взрослого.</p>
+<div class="cta"><a class="btn sun" href="#contacts">Записаться на занятие</a><a class="btn line" href="tel:+79915003140">+7 991 500-31-40</a></div>
+<div class="facts"><div class="fact"><b>5,0</b>рейтинг в 2ГИС</div><div class="fact"><b>92</b>отзыва</div><div class="fact"><b>Ломако, 12</b>Красноярск</div></div>
+</div>
+<svg class="pieces" viewBox="0 0 300 260" aria-hidden="true">
+<rect x="20" y="20" width="110" height="110" rx="16" fill="#2ec4b6" stroke="#14213d" stroke-width="4"/><circle cx="130" cy="75" r="16" fill="#2ec4b6" stroke="#14213d" stroke-width="4"/>
+<rect x="150" y="20" width="110" height="110" rx="16" fill="#ffb703" stroke="#14213d" stroke-width="4"/><circle cx="205" cy="130" r="16" fill="#ffb703" stroke="#14213d" stroke-width="4"/>
+<rect x="85" y="140" width="110" height="100" rx="16" fill="#ff595e" stroke="#14213d" stroke-width="4"/><circle cx="85" cy="190" r="16" fill="#fff8ec" stroke="#14213d" stroke-width="4"/>
+</svg>
+</div>
+
+<section id="courses"><div class="wrap">
+<h2>Направления <span style="color:var(--coral)">центра</span></h2>
+<p class="sub">Три основных профиля, остальное уточним при записи.</p>
+<div class="cards">
+<div class="card"><div class="dot"></div><h3>Английский язык</h3><p>Занятия для школьников и взрослых. Цель подскажем на первой встрече: учёба, поездки, работа.</p></div>
+<div class="card"><div class="dot"></div><h3>Художественные курсы</h3><p>Творческие занятия, где можно попробовать рисование и найти своё направление.</p></div>
+<div class="card"><div class="dot"></div><h3>Помощь в обучении</h3><p>Поддержка по школьным предметам: разберём темы, которые даются тяжело.</p></div>
+</div></div></section>
+
+<section class="band" id="how"><div class="wrap">
+<h2>Как <mark>всё проходит</mark></h2>
+<p class="sub">Простой путь от первого сообщения до занятий.</p>
+<div class="steps">
+<div class="step"><h4>Пишете или звоните</h4><p>Телефон или мессенджер. Расскажите, кто будет учиться и что нужно.</p></div>
+<div class="step"><h4>Подбираем формат</h4><p>Обсудим направление, возраст и удобные дни.</p></div>
+<div class="step"><h4>Приходите</h4><p>Красноярск, улица Петра Ломако, 12.</p></div>
+<div class="step"><h4>Учимся</h4><p>Занятия идут в спокойном темпе, с вниманием к каждому.</p></div>
+</div></div></section>
+
+<section><div class="wrap grid2">
+<div>
+<h2>Нас <span style="color:var(--coral)">выбирают</span></h2>
+<div class="rate"><div class="big">5,0</div><div><b>в 2ГИС</b><br>92 отзыва, данные актуальны</div></div>
+<p>Сюда добавим живые отзывы учеников и родителей, фото занятий и работ.</p>
+</div>
+<div>
+<h2 style="font-size:26px">Что получите</h2>
+<div class="li">английский, творчество и помощь в учёбе в одном центре</div>
+<div class="li">подбор занятий под возраст и цель</div>
+<div class="li">удобный адрес в Красноярске</div>
+<div class="li">запись по телефону и в мессенджерах</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Частые <span style="color:var(--coral)">вопросы</span></h2>
+<div style="margin-top:24px">
+<details><summary>С какого возраста можно заниматься?</summary><p>Напишите нам возраст ученика, и подскажем подходящее направление.</p></details>
+<details><summary>Можно ли прийти на пробное занятие?</summary><p>Уточните при записи по телефону, расскажем о формате знакомства.</p></details>
+<details><summary>Где находится центр?</summary><p>Красноярск, улица Петра Ломако, 12.</p></details>
+<details><summary>Как записаться?</summary><p>Позвоните +7 991 500-31-40 или +7 999 440-94-22, либо оставьте заявку в форме ниже.</p></details>
+</div></div></section>
+
+<section class="contacts" id="contacts"><div class="wrap grid2">
+<div>
+<h2>Запишитесь <span style="color:var(--coral)">на занятие</span></h2>
+<p class="sub">Оставьте имя и телефон, мы перезвоним.</p>
+<div class="row"><b>Адрес:</b> Красноярск, улица Петра Ломако, 12</div>
+<div class="row"><b>Телефоны:</b> <a href="tel:+79915003140">+7 991 500-31-40</a>, <a href="tel:+79994409422">+7 999 440-94-22</a></div>
+<div class="row"><b>Соцсети:</b> <a href="https://vk.com/puzzle_krsk" style="color:var(--coral);font-weight:700">ВКонтакте</a></div>
+</div>
+<div>
+<form onsubmit="event.preventDefault();this.style.display='none';document.getElementById('ok').style.display='block'">
+<input required placeholder="Ваше имя">
+<input required type="tel" placeholder="Телефон">
+<select><option>Что интересует</option><option>Английский язык</option><option>Художественные курсы</option><option>Помощь в обучении</option></select>
+<button class="btn sun">Записаться</button>
+</form>
+<div class="ok" id="ok">Спасибо! Мы свяжемся с вами.</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">© Puzzle School, образовательный центр, Красноярск. Демо-версия сайта, тексты и фото заменим на ваши.</div></footer>
+</body>
+</html>
