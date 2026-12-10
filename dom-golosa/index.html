@@ -3,122 +3,350 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Дом Голоса Стэллы Романовны: курсы вокала в Казани</title>
-<meta name="description" content="Курсы вокала для детей и взрослых в Казани. Пробный урок, индивидуальные занятия, Проточная улица, 8а.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex,nofollow">
+<title>Дом Голоса Стэллы Романовны · вокал в Казани</title>
+<meta name="description" content="Вокал для детей и взрослых в Казани. Пространство полного цикла: от обучения до написания и выпуска своей песни. Проточная улица, 8а.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ivory:#f6efe2;--paper:#efe5d1;--teal:#0f3b3a;--teal2:#16504d;--brass:#b8893a;--wine:#7a2433;--ink:#1c1a17}
+:root{--ink:#0d0c0b;--ink2:#171513;--ink3:#211e1b;--ivory:#f4ede2;--mute:#b9ada0;--mute2:#8c8277;--amber:#d6a55c;--amber2:#f0c47e;--wine:#a3202f;--line:rgba(244,237,226,.12)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Jost,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.05}
+body{background:var(--ink);color:var(--ivory);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:10;background:rgba(246,239,226,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(15,59,58,.12)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-family:'Cormorant Garamond';font-size:22px;font-weight:700;color:var(--teal)}
-.logo i{color:var(--wine)}
-nav a{margin-left:26px;font-size:14px;color:var(--teal2)}
-nav a:hover{color:var(--wine)}
-.hero{background:var(--teal);color:var(--ivory);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding-top:80px;padding-bottom:90px}
-.hero small{letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-size:12px;font-weight:600}
-.hero h1{font-size:clamp(44px,7vw,84px);margin:16px 0 20px}
-.hero h1 i{color:var(--brass);font-weight:500}
-.hero p{max-width:470px;color:#cfe0da;font-size:18px;margin-bottom:30px}
-.btn{display:inline-block;padding:15px 30px;background:var(--brass);color:#23190a;font-weight:600;border-radius:2px;transition:.2s;border:0;cursor:pointer;font:inherit;font-weight:600}
-.btn:hover{background:#d0a04c;transform:translateY(-2px)}
-.btn.line{background:transparent;border:1px solid rgba(246,239,226,.45);color:var(--ivory);margin-left:10px}
-.mic{justify-self:center;width:260px;height:340px;position:relative}
-.mic .ring{position:absolute;inset:0;border:1px solid rgba(184,137,58,.5);border-radius:50%;animation:p 4s ease-out infinite}
-.mic .ring:nth-child(2){animation-delay:1.3s}.mic .ring:nth-child(3){animation-delay:2.6s}
-@keyframes p{0%{transform:scale(.35);opacity:1}100%{transform:scale(1.15);opacity:0}}
-.mic .core{position:absolute;left:50%;top:50%;width:92px;height:92px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0b25a,var(--brass) 55%,#7b5518);display:grid;place-items:center;font-family:'Cormorant Garamond';font-size:46px;color:#2b1d07}
-.strip{background:var(--brass);color:#23190a}
-.strip .wrap{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-weight:600;font-size:15px}
-section{padding:88px 0}
-.kick{color:var(--wine);letter-spacing:.2em;text-transform:uppercase;font-size:12px;font-weight:600;margin-bottom:10px}
-h2{font-size:clamp(34px,5vw,54px);color:var(--teal);margin-bottom:40px;max-width:640px}
-.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border:1px solid rgba(15,59,58,.2)}
-.room{padding:34px 28px;border-right:1px solid rgba(15,59,58,.2);background:var(--ivory);transition:.3s}
-.room:last-child{border-right:0}
-.room:hover{background:var(--teal);color:var(--ivory)}
-.room:hover p{color:#cfe0da}.room:hover .n{color:var(--brass)}
-.room .n{font-family:'Cormorant Garamond';font-size:46px;color:var(--wine);font-style:italic}
-.room h3{font-size:28px;margin:4px 0 10px}
-.room p{color:#5b5547;font-size:15px}
-.paper{background:var(--paper)}
-.path{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
-.path div{border-top:2px solid var(--teal);padding-top:18px}
-.path h3{font-size:26px;margin-bottom:8px}
-.path p{color:#5b5547;font-size:15px}
-.quote{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-.quote blockquote{background:var(--ivory);padding:28px;border-left:3px solid var(--brass);font-family:'Cormorant Garamond';font-size:22px;line-height:1.3}
-.quote cite{display:block;font-family:Jost;font-style:normal;font-size:13px;color:#7a7360;margin-top:14px}
-.note{font-size:12px;color:#7a7360;margin-top:16px}
-.contact{background:var(--teal);color:var(--ivory)}
-.contact h2{color:var(--ivory)}.contact .kick{color:var(--brass)}
-.cbox{display:grid;grid-template-columns:1fr 1fr;gap:50px}
-.cbox p{margin-bottom:12px;color:#cfe0da}.cbox b{color:var(--ivory)}
-form{display:grid;gap:12px}
-input,select{padding:15px 16px;border:1px solid rgba(246,239,226,.35);background:rgba(246,239,226,.06);color:var(--ivory);font:inherit;border-radius:2px}
-select option{color:#111}
-input::placeholder{color:#a9c1ba}
-.ok{display:none;color:var(--brass);font-weight:600}
-footer{padding:26px 0;font-size:13px;color:#7a7360;text-align:center}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.mic{display:none}nav{display:none}.cbox{grid-template-columns:1fr}.btn.line{margin:10px 0 0}}
+.serif{font-family:'Cormorant Garamond',serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.kick{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber);font-weight:600;display:flex;align-items:center;gap:12px}
+.kick:before{content:"";width:34px;height:1px;background:var(--amber)}
+h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(38px,5.4vw,66px);line-height:1.02;letter-spacing:-.01em;margin:18px 0 22px}
+h2 em{font-style:italic;color:var(--amber2);font-weight:500}
+.lead{color:var(--mute);font-size:18px;max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 30px;border-radius:999px;background:var(--amber);color:#1b1206;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .25s,box-shadow .25s,background .25s;box-shadow:0 10px 40px -10px rgba(214,165,92,.6)}
+.btn:hover{transform:translateY(-3px);background:var(--amber2);box-shadow:0 18px 50px -12px rgba(214,165,92,.8)}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid rgba(244,237,226,.3);box-shadow:none}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber2)}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,backdrop-filter .4s}
+header.s{background:rgba(13,12,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:'Cormorant Garamond';font-size:25px;font-weight:600;letter-spacing:.01em}
+.logo i{color:var(--amber2)}
+nav{display:flex;gap:30px;font-size:14px;color:var(--mute)}
+nav a{position:relative}
+nav a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--amber);transition:width .3s}
+nav a:hover{color:var(--ivory)}nav a:hover:after{width:100%}
+.hd .btn{padding:11px 20px;font-size:14px}
+/* hero */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-200px;background:radial-gradient(circle,rgba(214,165,92,.16),transparent 60%);pointer-events:none}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;position:relative}
+.hg>*{min-width:0}
+.hero h1{font-family:'Cormorant Garamond';font-weight:600;font-size:clamp(50px,7.4vw,104px);line-height:.95;letter-spacing:-.02em;margin:22px 0 26px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--amber2);display:inline-block}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(60%) rotate(3deg);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.hero .lead{margin-bottom:36px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.rate{display:flex;align-items:center;gap:14px;margin-top:40px;color:var(--mute);font-size:14px}
+.rate b{font-family:'Cormorant Garamond';font-size:40px;color:var(--ivory);font-weight:600;line-height:1}
+.stars{color:var(--amber);letter-spacing:3px}
+.photo{position:relative;justify-self:end;width:min(470px,100%)}
+.arch{position:relative;border-radius:260px 260px 18px 18px;overflow:hidden;aspect-ratio:3/4.15;box-shadow:0 50px 120px -30px rgba(0,0,0,.9)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.12);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,12,11,.55))}
+.ring{position:absolute;inset:-22px;border:1px solid rgba(214,165,92,.35);border-radius:280px 280px 30px 30px;pointer-events:none}
+.eq{position:absolute;left:-46px;bottom:60px;display:flex;align-items:flex-end;gap:5px;height:70px;padding:16px 18px;background:rgba(23,21,19,.82);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px}
+.eq span{width:4px;background:var(--amber);border-radius:2px;animation:eq 1.2s ease-in-out infinite}
+.eq span:nth-child(2){animation-delay:.15s}.eq span:nth-child(3){animation-delay:.3s}.eq span:nth-child(4){animation-delay:.45s}.eq span:nth-child(5){animation-delay:.6s}.eq span:nth-child(6){animation-delay:.75s}.eq span:nth-child(7){animation-delay:.9s}
+@keyframes eq{0%,100%{height:8px}50%{height:38px}}
+.eq small{align-self:center;margin-left:10px;font-size:12px;color:var(--mute);line-height:1.3}
+.eq small b{display:block;color:var(--ivory);font-size:13px}
+.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute2);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll i{width:1px;height:46px;background:linear-gradient(var(--amber),transparent);animation:sc 2s ease-in-out infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* marquee */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:22px 0;background:var(--ink2)}
+.mq div{display:inline-block;animation:mq 34s linear infinite;font-family:'Cormorant Garamond';font-size:30px;font-style:italic;color:var(--mute)}
+.mq span{margin:0 26px}.mq b{color:var(--amber);font-style:normal;font-weight:500}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:130px 0;position:relative}
+/* doors */
+.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
+.door{position:relative;aspect-ratio:3/5;border-radius:200px 200px 10px 10px;overflow:hidden;perspective:1400px;cursor:pointer;background:var(--ink3);border:1px solid var(--line)}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.2s cubic-bezier(.2,.7,.2,1);filter:brightness(.75)}
+.door .leaf{position:absolute;inset:0;background:linear-gradient(160deg,#2a2622,#151311);transform-origin:left center;transition:transform 1.1s cubic-bezier(.6,.05,.25,1);display:flex;flex-direction:column;justify-content:space-between;padding:56px 26px 28px;border-radius:200px 200px 10px 10px;box-shadow:inset 0 0 0 1px rgba(214,165,92,.18),inset 0 0 0 10px #1b1916,inset 0 0 0 11px rgba(214,165,92,.22)}
+.leaf .n{font-family:'Cormorant Garamond';font-size:66px;font-style:italic;color:var(--amber);line-height:1;text-align:center}
+.leaf h3{font-family:'Cormorant Garamond';font-size:30px;font-weight:600;line-height:1.05;text-align:center}
+.leaf .knob{position:absolute;right:20px;top:58%;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--amber2),#7b5518)}
+.leaf .hint{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute2);text-align:center}
+.door .in{position:absolute;inset:auto 0 0;padding:26px 24px;background:linear-gradient(transparent,rgba(13,12,11,.95) 40%);opacity:0;transform:translateY(20px);transition:.6s .35s}
+.door .in h3{font-family:'Cormorant Garamond';font-size:28px;font-weight:600;line-height:1.05;margin-bottom:8px}
+.door .in p{font-size:14px;color:var(--mute);line-height:1.5}
+.door .in .pr{margin-top:12px;color:var(--amber2);font-weight:700;font-size:14px}
+.door:hover .leaf,.door.open .leaf{transform:rotateY(-105deg)}
+.door:hover img,.door.open img{transform:scale(1);filter:brightness(.95)}
+.door:hover .in,.door.open .in{opacity:1;transform:none}
+/* teacher */
+.teacher{background:var(--ink2)}
+.tg{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.tg>*{min-width:0}
+.pics{position:relative;height:640px}
+.pics .a{position:absolute;left:0;top:0;width:68%;height:86%;border-radius:14px;overflow:hidden}
+.pics .b{position:absolute;right:0;bottom:0;width:48%;height:58%;border-radius:14px;overflow:hidden;border:8px solid var(--ink2);box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}
+.pics img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform 1.4s}
+.pics div:hover img{transform:scale(1.05)}
+.sig{font-family:'Cormorant Garamond';font-style:italic;font-size:30px;color:var(--amber2);margin-top:30px}
+.qt{margin-top:34px;display:grid;gap:14px}
+.qt div{padding:18px 22px;border-left:2px solid var(--amber);background:rgba(244,237,226,.03);font-size:15px;color:var(--mute)}
+.qt b{color:var(--ivory);font-weight:600}
+/* path */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;position:relative}
+.steps:before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
+.steps .line{position:absolute;left:0;top:27px;height:1px;background:var(--amber);width:0;transition:width 2.4s cubic-bezier(.2,.7,.2,1)}
+.steps.in .line{width:100%}
+.st{padding-right:30px;position:relative}
+.st .dot{width:56px;height:56px;border-radius:50%;border:1px solid var(--amber);background:var(--ink);display:grid;place-items:center;font-family:'Cormorant Garamond';font-size:24px;font-style:italic;color:var(--amber2);margin-bottom:26px;position:relative;z-index:1}
+.st h3{font-family:'Cormorant Garamond';font-size:30px;font-weight:600;margin-bottom:8px}
+.st p{color:var(--mute);font-size:15px}
+/* space */
+.space{padding-bottom:110px}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:16px;margin-top:56px}
+.gal figure{position:relative;overflow:hidden;border-radius:12px;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(.92)}
+.gal figure:hover img{transform:scale(1.06);filter:saturate(1.08)}
+.gal figcaption{position:absolute;left:16px;bottom:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;background:rgba(13,12,11,.7);backdrop-filter:blur(6px);padding:7px 12px;border-radius:99px;opacity:0;transform:translateY(8px);transition:.4s}
+.gal figure:hover figcaption{opacity:1;transform:none}
+.g1{grid-column:1/6;grid-row:span 4}.g2{grid-column:6/9;grid-row:span 2}.g3{grid-column:9/13;grid-row:span 3}.g4{grid-column:6/9;grid-row:span 2}.g5{grid-column:1/4;grid-row:span 3}.g6{grid-column:4/9;grid-row:span 3}.g7{grid-column:9/13;grid-row:span 2}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.facts span{border:1px solid var(--line);border-radius:99px;padding:10px 18px;font-size:14px;color:var(--mute)}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,7,6,.94);display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
+.lb.on{display:flex;animation:fd .3s}
+.lb img{max-height:90vh;max-width:92vw;border-radius:10px}
+@keyframes fd{from{opacity:0}}
+/* prices */
+.prices{background:var(--ink2)}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.pc{border:1px solid var(--line);border-radius:18px;padding:30px 26px;background:var(--ink);transition:transform .4s,border-color .4s;position:relative;overflow:hidden}
+.pc:hover{transform:translateY(-8px);border-color:rgba(214,165,92,.5)}
+.pc.hl{background:linear-gradient(160deg,#2b2117,#120f0c);border-color:rgba(214,165,92,.55)}
+.pc .tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:22px}
+.pc h3{font-family:'Cormorant Garamond';font-size:27px;font-weight:600;line-height:1.05;min-height:58px}
+.pc .p{font-family:'Cormorant Garamond';font-size:46px;font-weight:600;margin:20px 0 8px;color:var(--ivory)}
+.pc .p small{font-size:20px;color:var(--mute);font-style:italic;margin-right:6px}
+.pc p{color:var(--mute2);font-size:14px}
+/* reviews */
+.rh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.score{text-align:right}
+.score b{font-family:'Cormorant Garamond';font-size:96px;line-height:.9;font-weight:600;color:var(--amber2)}
+.score div{color:var(--mute);font-size:14px}
+.rv-track{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.rc{border:1px solid var(--line);border-radius:18px;padding:30px;background:var(--ink2);display:flex;flex-direction:column;gap:18px;transition:border-color .4s}
+.rc:hover{border-color:rgba(214,165,92,.45)}
+.rc .stars{font-size:14px}
+.rc q{font-family:'Cormorant Garamond';font-size:22px;line-height:1.3;quotes:"«" "»";flex:1}
+.rc .who{display:flex;align-items:center;gap:12px;font-size:14px}
+.rc .av{width:40px;height:40px;border-radius:50%;background:var(--ink3);border:1px solid rgba(214,165,92,.4);display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--amber2)}
+.rc .who small{display:block;color:var(--mute2);font-size:12px}
+.src{margin-top:22px;font-size:13px;color:var(--mute2)}
+/* contact */
+.contact{padding:0;position:relative;overflow:hidden}
+.cbg{position:absolute;inset:0}
+.cbg img{width:100%;height:100%;object-fit:cover;filter:brightness(.32) saturate(.8)}
+.cbg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,12,11,.96) 35%,rgba(13,12,11,.55))}
+.cg{position:relative;display:grid;grid-template-columns:1fr .9fr;gap:70px;padding:130px 0;align-items:center}
+.cg>*{min-width:0}
+.info{margin-top:30px;display:grid;gap:14px;font-size:16px;color:var(--mute)}
+.info b{color:var(--ivory);font-weight:600;display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:2px}
+form{background:rgba(23,21,19,.86);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;padding:38px;display:grid;gap:14px}
+form h3{font-family:'Cormorant Garamond';font-size:34px;font-weight:600;line-height:1}
+form p{color:var(--mute);font-size:14px;margin-bottom:6px}
+input,select{width:100%;padding:16px 18px;border-radius:12px;border:1px solid rgba(244,237,226,.16);background:rgba(244,237,226,.04);color:var(--ivory);font:15px Manrope;outline:none;transition:border-color .3s}
+input:focus,select:focus{border-color:var(--amber)}
+select option{background:#171513}
+form .btn{justify-content:center;margin-top:6px}
+.ok{display:none;text-align:center;padding:30px 10px}
+.ok b{font-family:'Cormorant Garamond';font-size:32px;display:block;color:var(--amber2)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute2);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:980px){
+.hg,.tg,.cg{grid-template-columns:1fr;gap:50px}
+.photo{justify-self:center}.eq{left:-10px}
+.doors{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:1fr 1fr;gap:40px 0}.steps:before,.steps .line{display:none}
+.pg{grid-template-columns:1fr 1fr}
+.rv-track{grid-template-columns:1fr}
+nav{display:none}
+.pics{height:520px}
+.gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:110px}
+.g1{grid-column:1/7;grid-row:span 4}.g2,.g4{grid-column:span 3;grid-row:span 2}.g3,.g5,.g6,.g7{grid-column:span 3;grid-row:span 3}
+}
+@media(max-width:560px){
+section{padding:90px 0}
+.doors{grid-template-columns:1fr 1fr;gap:12px}
+.leaf{padding:40px 14px 20px!important}.leaf .n{font-size:46px}.leaf h3{font-size:19px}
+.door .in{padding:16px 14px}.door .in h3{font-size:21px}.door .in p{font-size:12px}
+.pg{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}
+.hd .btn{display:none}
+.pics{height:440px}
+form{padding:26px}
+.score{text-align:left}
+}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="#top">Дом <i>Голоса</i></a>
-<nav><a href="#rooms">Занятия</a><a href="#path">Путь</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></nav></div></header>
+<header id="hd"><div class="wrap hd">
+<a class="logo" href="#top">Дом <i>Голоса</i></a>
+<nav><a href="#doors">Двери</a><a href="#teacher">Педагог</a><a href="#space">Пространство</a><a href="#prices">Цены</a><a href="#reviews">Отзывы</a></nav>
+<a class="btn" href="#contact">Пробный урок</a>
+</div></header>
 
-<section class="hero" id="top" style="padding:0"><div class="wrap">
-<div><small>Курсы вокала · Казань</small>
-<h1>В этом доме <i>учат петь</i></h1>
-<p>Дом Голоса Стэллы Романовны: уроки для детей и взрослых. Поставим дыхание, найдём ваш тембр и поможем выйти на сцену без страха.</p>
-<a class="btn" href="#contact">Записаться на пробный урок</a><a class="btn line" href="#rooms">Что у нас</a></div>
-<div class="mic" aria-hidden="true"><span class="ring"></span><span class="ring"></span><span class="ring"></span><div class="core">♪</div></div>
+<section class="hero" id="top"><div class="wrap hg">
+<div>
+<div class="kick rv in">Вокал · Казань · Проточная, 8а</div>
+<h1><span class="w" style="animation-delay:.1s">Дом,</span> <span class="w" style="animation-delay:.22s">где</span> <span class="w" style="animation-delay:.34s">голос</span><br><span class="w" style="animation-delay:.5s"><em>становится</em></span> <span class="w" style="animation-delay:.66s"><em>песней</em></span></h1>
+<p class="lead rv d2">Вокал для детей и взрослых. Пространство полного цикла: от первого урока до написания и выпуска своей песни.</p>
+<div class="cta rv d3"><a class="btn" href="#contact">Записаться на пробный урок →</a><a class="btn ghost" href="#doors">Выбрать свою дверь</a></div>
+<div class="rate rv d3"><b>5,0</b><div><div class="stars">★★★★★</div>19 оценок в 2ГИС</div></div>
+</div>
+<div class="photo rv d1">
+<div class="ring"></div>
+<div class="arch"><img src="img/hero.jpg" alt="Стэлла Романовна на сцене"></div>
+<div class="eq"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><small><b>Стэлла Романовна</b>педагог по вокалу</small></div>
+</div>
+</div>
+<div class="scroll">Листайте<i></i></div>
+</section>
+
+<div class="mq"><div>
+<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b>
+<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b>
+</div></div>
+
+<section id="doors"><div class="wrap">
+<div class="kick rv">Комнаты дома</div>
+<h2 class="rv d1">Выберите <em>свою дверь</em></h2>
+<p class="lead rv d2">Наведите на дверь или нажмите, чтобы заглянуть внутрь.</p>
+<div class="doors">
+<div class="door rv"><img src="img/door-adult.jpg" alt="" loading="lazy"><div class="in"><h3>Взрослым</h3><p>Вокал с нуля или для роста. Индивидуально или в группе.</p><div class="pr">от 2 000 ₽</div></div><div class="leaf"><div class="n">I</div><h3>Взрослым</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+<div class="door rv d1"><img src="img/door-kids.jpg" alt="" loading="lazy"><div class="in"><h3>Детям</h3><p>Голос, слух и уверенность в себе в уютной атмосфере.</p><div class="pr">пробный урок 2 550 ₽</div></div><div class="leaf"><div class="n">II</div><h3>Детям</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+<div class="door rv d2"><img src="img/door-song.jpg" alt="" loading="lazy"><div class="in"><h3>Своя песня</h3><p>От обучения до написания, записи и выпуска собственного трека.</p><div class="pr">полный цикл</div></div><div class="leaf"><div class="n">III</div><h3>Своя песня</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+<div class="door rv d3"><img src="img/door-base.jpg" alt="" loading="lazy"><div class="in"><h3>Репетиционная база</h3><p>Аренда зала с оборудованием для репетиций.</p><div class="pr">600 ₽</div></div><div class="leaf"><div class="n">IV</div><h3>Репетиционная база</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+</div>
 </div></section>
 
-<div class="strip"><div class="wrap"><span>★ 5,0 в 2ГИС</span><span>19 отзывов</span><span>Проточная улица, 8а</span><span>Пробный урок без обязательств</span></div></div>
+<section class="teacher" id="teacher"><div class="wrap tg">
+<div class="pics rv"><div class="a"><img src="img/stella.jpg" alt="Стэлла Романовна" loading="lazy"></div><div class="b"><img src="img/stella-bw.jpg" alt="" loading="lazy"></div></div>
+<div>
+<div class="kick rv">Педагог</div>
+<h2 class="rv d1">Стэлла <em>Романовна</em></h2>
+<p class="lead rv d2">В Доме Голоса один педагог, и каждое занятие ведёт сама Стэлла. Поэтому подход здесь личный: под ваш голос, ваши цели и вашу песню.</p>
+<div class="qt rv d3">
+<div>«Стэлла прям подобрала ключик!» <b>Иван Шатров</b></div>
+<div>«Преподаватель поддерживает и помогает побороть страхи!» <b>Хадис Исхаков</b></div>
+</div>
+<div class="sig rv d3">Стэлла</div>
+</div>
+</div></section>
 
-<section id="rooms"><div class="wrap">
-<div class="kick">Комнаты дома</div><h2>Выберите свою дверь</h2>
-<div class="rooms">
-<div class="room"><div class="n">I</div><h3>Взрослым</h3><p>Вокал с нуля или для роста. Дыхание, опора, репертуар, уверенность перед людьми.</p></div>
-<div class="room"><div class="n">II</div><h3>Детям</h3><p>Игровой формат: песни, слух, ритм, первые выступления на концертах дома.</p></div>
-<div class="room"><div class="n">III</div><h3>Эстрада</h3><p>Работа над образом и подачей, подбор песен под ваш голос.</p></div>
-<div class="room"><div class="n">IV</div><h3>К выступлению</h3><p>Подготовка к конкурсу, поступлению или первому сольному выходу.</p></div>
-</div></div></section>
+<section id="path"><div class="wrap">
+<div class="kick rv">Путь ученика</div>
+<h2 class="rv d1">От первой ноты <em>до своей песни</em></h2>
+<div class="steps rv d2" id="steps"><div class="line"></div>
+<div class="st"><div class="dot">1</div><h3>Пробный урок</h3><p>Знакомство с голосом и разговор о ваших целях.</p></div>
+<div class="st"><div class="dot">2</div><h3>Занятия</h3><p>Индивидуально или в группе, в своём темпе.</p></div>
+<div class="st"><div class="dot">3</div><h3>Своя песня</h3><p>Пишем и записываем трек прямо в доме.</p></div>
+<div class="st"><div class="dot">4</div><h3>Выпуск</h3><p>Ваша песня выходит в свет.</p></div>
+</div>
+</div></section>
 
-<section class="paper" id="path"><div class="wrap">
-<div class="kick">Путь ученика</div><h2>От первой ноты до сцены</h2>
-<div class="path">
-<div><h3>Знакомство</h3><p>Пробный урок: слушаем голос, говорим о ваших целях.</p></div>
-<div><h3>Занятия</h3><p>Индивидуальный план, домашние упражнения, заметный прогресс.</p></div>
-<div><h3>Концерт</h3><p>Выступление для своих или на сцене, запись трека на память.</p></div>
-</div></div></section>
+<section class="space" id="space"><div class="wrap">
+<div class="kick rv">Пространство</div>
+<h2 class="rv d1">Здесь <em>хочется петь</em></h2>
+<p class="lead rv d2">Живой звук, тёплый свет, фортепиано, микрофоны и мягкие кресла. Учебный класс, студия и гостиная в одном доме.</p>
+<div class="gal">
+<figure class="g1 rv"><img src="img/space-1.jpg" alt="" loading="lazy"><figcaption>Зал</figcaption></figure>
+<figure class="g2 rv d1"><img src="img/space-6.jpg" alt="" loading="lazy" style="object-position:50% 60%"><figcaption>Детали</figcaption></figure>
+<figure class="g3 rv d2"><img src="img/space-2.jpg" alt="" loading="lazy"><figcaption>Гостиная</figcaption></figure>
+<figure class="g4 rv d1"><img src="img/space-5.jpg" alt="" loading="lazy"><figcaption>Акустика</figcaption></figure>
+<figure class="g5 rv"><img src="img/space-3.jpg" alt="" loading="lazy"><figcaption>У окна</figcaption></figure>
+<figure class="g6 rv d1"><img src="img/space-4.jpg" alt="" loading="lazy"><figcaption>Класс</figcaption></figure>
+<figure class="g7 rv d2"><img src="img/door-base.jpg" alt="" loading="lazy" style="object-position:50% 35%"><figcaption>Микрофон</figcaption></figure>
+</div>
+<div class="facts rv"><span>Есть парковка</span><span>Наличный расчёт и перевод</span><span>Проточная улица, 8а</span></div>
+</div></section>
+
+<section class="prices" id="prices"><div class="wrap">
+<div class="kick rv">Стоимость</div>
+<h2 class="rv d1">Начните <em>с пробного</em></h2>
+<div class="pg">
+<div class="pc hl rv"><div class="tag">С чего начать</div><h3>Пробная сессия по вокалу</h3><div class="p">2 550 ₽</div><p>Знакомство, голос и план занятий</p></div>
+<div class="pc rv d1"><div class="tag">Лично</div><h3>Индивидуальная сессия</h3><div class="p"><small>от</small>3 500 ₽</div><p>Занятие один на один с педагогом</p></div>
+<div class="pc rv d2"><div class="tag">Вместе</div><h3>Групповая сессия</h3><div class="p"><small>от</small>2 000 ₽</div><p>Поём вместе, учимся друг у друга</p></div>
+<div class="pc rv d3"><div class="tag">Для музыкантов</div><h3>Аренда репетиционной базы</h3><div class="p">600 ₽</div><p>Зал с оборудованием</p></div>
+</div>
+</div></section>
 
 <section id="reviews"><div class="wrap">
-<div class="kick">Отзывы</div><h2>Голоса учеников</h2>
-<div class="quote">
-<blockquote>«Боялась собственного голоса. Теперь пою на семейных праздниках и не прячусь.»<cite>Ученица, взрослая группа</cite></blockquote>
-<blockquote>«Сын стал увереннее, сам просит повторить песню дома.»<cite>Мама ученика</cite></blockquote>
-<blockquote>«Атмосфера как у друзей в гостях, а результат профессиональный.»<cite>Ученик, эстрадный вокал</cite></blockquote>
+<div class="rh"><div><div class="kick rv">Отзывы</div><h2 class="rv d1">Голоса <em>учеников</em></h2></div>
+<div class="score rv"><b>5,0</b><div><span class="stars">★★★★★</span><br>19 оценок в 2ГИС</div></div></div>
+<div class="rv-track">
+<div class="rc rv"><div class="stars">★★★★★</div><q>Пришёл на пробный урок и сразу купил подписку на занятия. Педагог дала очень много информации на пробном занятии, есть над чем подумать и куда стремиться.</q><div class="who"><div class="av">АВ</div><div>Алексей Владимирович<small>30 апреля 2026</small></div></div></div>
+<div class="rc rv d1"><div class="stars">★★★★★</div><q>Недавно сменил школу на эту. Не пожалел. Наконец нравится, как я звучу. Стэлла прям подобрала ключик!</q><div class="who"><div class="av">ИШ</div><div>Иван Шатров<small>30 апреля 2026</small></div></div></div>
+<div class="rc rv d2"><div class="stars">★★★★★</div><q>Уже месяц занимаюсь в этой школе, всё очень нравится! Всегда ухожу с позитивом. Освоила уже пару приёмов. Стэлла, спасибо!</q><div class="who"><div class="av">АЖ</div><div>Альбина Железнякова<small>5 мая 2026</small></div></div></div>
+<div class="rc rv"><div class="stars">★★★★★</div><q>Стэлла очень сильно помогает в освоении вокала. В школе уютно и царит приятная атмосфера. Хочется приходить снова и снова.</q><div class="who"><div class="av">ГА</div><div>Гараева Алия<small>5 мая 2026</small></div></div></div>
+<div class="rc rv d1"><div class="stars">★★★★★</div><q>Давно мечтал начать петь. В школе очень красиво, преподаватель поддерживает и помогает побороть страхи!</q><div class="who"><div class="av">ХИ</div><div>Хадис Исхаков<small>5 мая 2026</small></div></div></div>
+<div class="rc rv d2"><div class="stars">★★★★★</div><q>Очень понравился подход преподавателя Стэллы к процессу обучения. Появилось желание постоянно ходить и совершенствовать свои вокальные навыки.</q><div class="who"><div class="av">ИА</div><div>Исакова Айгуль<small>6 мая 2026</small></div></div></div>
 </div>
-<p class="note">Демо-версия: тексты отзывов примерные, на сайте будут настоящие из 2ГИС.</p>
+<p class="src rv">Отзывы взяты из 2ГИС</p>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap cbox">
-<div><div class="kick">Контакты</div><h2>Загляните на пробный урок</h2>
-<p><b>Адрес:</b> Казань, Проточная улица, 8а</p>
-<p><b>Телефон:</b> <a href="tel:+79961227446">+7 996 122-74-46</a></p>
-<p>Заявка с сайта приходит владельцу сразу в Telegram.</p></div>
-<form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').style.display='none'">
-<input placeholder="Ваше имя" required><input placeholder="Телефон" type="tel" required>
-<select><option>Взрослый, вокал</option><option>Ребёнок, вокал</option><option>Эстрада</option><option>Подготовка к выступлению</option></select>
-<button class="btn" type="submit">Отправить заявку</button><div class="ok">Спасибо! Мы свяжемся с вами.</div></form>
-</div></section>
-<footer>© Дом Голоса Стэллы Романовны · Казань · Демо-версия сайта</footer>
+<section class="contact" id="contact">
+<div class="cbg"><img src="img/space-2.jpg" alt="" loading="lazy"></div>
+<div class="wrap cg">
+<div>
+<div class="kick rv">Запись</div>
+<h2 class="rv d1">Откройте <em>первую дверь</em></h2>
+<p class="lead rv d2">Оставьте заявку на пробный урок. Стэлла получит её сразу в Telegram и напишет вам, чтобы подобрать время.</p>
+<div class="info rv d3">
+<div><b>Адрес</b>Казань, Проточная улица, 8а</div>
+<div><b>Телефон</b><a href="tel:+79961227446">+7 996 122-74-46</a></div>
+</div>
+</div>
+<form id="f" class="rv d1" onsubmit="event.preventDefault();this.querySelector('.fields').style.display='none';this.querySelector('.ok').style.display='block'">
+<div class="fields" style="display:grid;gap:14px">
+<h3>Пробный урок</h3><p>Заявка придёт Стэлле в Telegram</p>
+<input placeholder="Ваше имя" required>
+<input placeholder="Телефон или ник в Telegram" required>
+<select><option>Вокал для взрослых</option><option>Вокал для ребёнка</option><option>Своя песня</option><option>Репетиционная база</option></select>
+<button class="btn" type="submit">Записаться →</button>
+</div>
+<div class="ok"><b>Заявка у Стэллы</b>Скоро напишем вам, чтобы выбрать время</div>
+</form>
+</div>
+</section>
+
+<footer><div class="wrap"><span>© Дом Голоса Стэллы Романовны · Казань</span><span>Демо-версия сайта</span></div></footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv:not(.in),#steps').forEach(el=>io.observe(el));
+document.querySelectorAll('.door').forEach(d=>d.addEventListener('click',()=>d.classList.toggle('open')));
+const lb=document.getElementById('lb');
+document.querySelectorAll('.gal figure').forEach(f=>f.addEventListener('click',()=>{lb.querySelector('img').src=f.querySelector('img').src;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+const ph=document.querySelector('.arch img');
+addEventListener('scroll',()=>{if(scrollY<900)ph.parentElement.style.transform='translateY('+scrollY*.08+'px)'},{passive:true});
+</script>
 </body></html>
