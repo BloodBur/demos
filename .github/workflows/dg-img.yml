@@ -1,0 +1,48 @@
+name: dg-img
+on:
+  push:
+    paths: ['.github/workflows/dg-img.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow pillow-heif
+      - name: Convert raw photos to web JPGs
+        run: |
+          python3 - <<'PY'
+          import os
+          from PIL import Image, ImageOps
+          from pillow_heif import register_heif_opener
+          register_heif_opener()
+          src = 'dom-golosa/raw'
+          dst = 'dom-golosa/img'
+          os.makedirs(dst, exist_ok=True)
+          # target name: (source file, width)
+          plan = {
+            'hero': ('img_5779.jpg', 1200), 'stella': ('img_5761.jpg', 1100),
+            'stella-bw': ('img_5762.jpg', 900), 'door-adult': ('img_2228.heic', 1000),
+            'door-kids': ('img_2580.heic', 1000), 'door-song': ('img_2584.heic', 1000),
+            'door-base': ('img_2572.heic', 1000), 'space-1': ('img_3049.heic', 1350),
+            'space-2': ('img_2606.heic', 1100), 'space-3': ('img_2579.heic', 1100),
+            'space-4': ('img_2216.heic', 1100), 'space-5': ('img_2217.heic', 1100),
+            'space-6': ('img_2582.heic', 900),
+          }
+          for name, (f, w) in plan.items():
+              im = ImageOps.exif_transpose(Image.open(os.path.join(src, f))).convert('RGB')
+              if im.width > w:
+                  im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+              im.save(os.path.join(dst, name + '.jpg'), 'JPEG', quality=82, optimize=True, progressive=True)
+              print(name, im.size)
+          PY
+      - name: Commit images, drop raw originals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q dom-golosa/raw
+          git add dom-golosa/img
+          git commit -m "dom-golosa: web images"
+          git push
