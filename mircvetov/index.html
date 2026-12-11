@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Мир цветов · цветы и букеты в Елабуге</title>
+<meta name="description" content="Салон «Мир цветов» в Елабуге: свежие букеты, композиции, свадебная флористика, доставка. Проспект Нефтяников, 5. Ежедневно 7:30-22:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf6ef;--paper:#f3ebe0;--ink:#1f2a24;--green:#2f4a3a;--green2:#456b54;--rose:#d9637a;--rose2:#f2a7b5;--mute:#6f746e;--line:rgba(31,42,36,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.pf{font-family:'Playfair Display',serif}
+.kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:700}
+h2{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(34px,4.6vw,58px);line-height:1.05;margin:12px 0 16px;letter-spacing:-.01em}
+h2 em{color:var(--rose);font-style:italic;font-weight:500}
+.sub{color:var(--mute);max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;font-weight:700;padding:16px 28px;border-radius:99px;font-size:15px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--rose);transform:translateY(-2px);box-shadow:0 16px 40px -14px rgba(217,99,122,.7)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--rose);color:var(--rose);box-shadow:none}
+section{padding:90px 0}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(251,246,239,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-family:'Playfair Display';font-size:24px;font-weight:700;display:flex;align-items:center;gap:8px}
+.logo i{font-style:italic;color:var(--rose);font-weight:500}
+.logo svg{width:28px;height:28px}
+nav{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.st{font-size:12px;background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:99px;color:var(--mute);white-space:nowrap}
+.st i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3aa665;margin-right:7px;vertical-align:1px}
+.st.off i{background:#bbb}
+/* hero */
+.hero{padding:60px 0 70px}
+.hg{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center}
+h1{font-family:'Playfair Display';font-weight:600;font-size:clamp(46px,6.6vw,88px);line-height:1;letter-spacing:-.02em;margin:18px 0 22px}
+h1 em{font-style:italic;color:var(--rose);font-weight:500}
+.lead{font-size:18px;color:var(--mute);max-width:500px;margin-bottom:32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;align-items:center;gap:16px;margin-top:36px;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:20px;width:fit-content}
+.proof b{font-family:'Playfair Display';font-size:38px;line-height:1}
+.proof .s{color:#e3a43b;letter-spacing:2px}
+.proof span{font-size:13px;color:var(--mute)}
+.col{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:14px;position:relative}
+.col figure{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(31,42,36,.35)}
+.col figure:first-child{grid-row:span 2;border-radius:200px 200px 24px 24px}
+.col img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.col figure:hover img{transform:scale(1.06)}
+.petal{position:absolute;width:64px;height:64px;right:-14px;top:-18px;animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(14deg) translateY(6px)}}
+/* NY */
+.ny{background:var(--green);color:#fff;border-radius:36px;margin:0 14px;overflow:hidden}
+.nyg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.ny h2 em{color:var(--rose2)}
+.ny .sub{color:rgba(255,255,255,.75)}
+.ny ul{list-style:none;margin:24px 0 30px;display:grid;gap:10px}
+.ny li:before{content:"✦";color:var(--rose2);margin-right:10px}
+.ny .btn{background:#fff;color:var(--green)}
+.ny .btn:hover{background:var(--rose2);color:var(--ink)}
+.ny figure{border-radius:28px;overflow:hidden;transform:rotate(2deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.days{display:inline-block;background:var(--rose);color:#fff;font-weight:700;font-size:13px;padding:6px 14px;border-radius:99px;margin-bottom:6px}
+/* catalog */
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.flt button{background:#fff;border:1px solid var(--line);padding:10px 18px;border-radius:99px;cursor:pointer;font-weight:600;font-size:14px;color:var(--mute);transition:.2s}
+.flt button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 50px -30px rgba(31,42,36,.45)}
+.card .ph{aspect-ratio:4/5;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.card:hover img{transform:scale(1.05)}
+.card .bd{padding:16px 18px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.card h3{font-family:'Playfair Display';font-size:19px;font-weight:600;line-height:1.2}
+.card small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.card button{background:var(--paper);border:0;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px;flex:none;transition:.2s}
+.card button:hover{background:var(--rose);color:#fff}
+/* builder */
+.bld{background:var(--paper)}
+.bg2{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;margin-top:30px;align-items:start}
+.fl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.fi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fi b{font-weight:600;font-size:15px}
+.fi small{display:block;color:var(--mute);font-size:12px}
+.q{display:flex;align-items:center;gap:8px;font-weight:700}
+.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--cream);cursor:pointer;font-weight:700}
+.q button:hover{background:var(--green);color:#fff}
+.sum{background:#fff;border-radius:28px;padding:28px;border:1px solid var(--line);position:sticky;top:96px}
+.vase{height:180px;display:flex;align-items:flex-end;justify-content:center;gap:2px;margin-bottom:14px;position:relative}
+.vase:after{content:"";position:absolute;bottom:0;width:120px;height:46px;background:linear-gradient(180deg,#e9dfd2,#d8cab8);border-radius:6px 6px 30px 30px}
+.vase i{width:14px;border-radius:50% 50% 0 0;position:relative;bottom:30px;transition:.4s;transform-origin:bottom}
+.sum h3{font-family:'Playfair Display';font-size:24px}
+.sum .tot{font-family:'Playfair Display';font-size:40px;color:var(--rose);margin:4px 0}
+.sum p{font-size:13px;color:var(--mute)}
+.sum .lst{font-size:14px;margin:14px 0;min-height:22px}
+.sum label{display:flex;gap:8px;align-items:center;font-size:14px;margin:10px 0}
+/* services */
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px}
+.sv .ic{font-size:30px}
+.sv h3{font-size:17px;margin:12px 0 4px}
+.sv p{font-size:14px;color:var(--mute)}
+.sv b{display:block;margin-top:10px;color:var(--green2);font-size:14px}
+/* reviews */
+.rh{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+.big{display:flex;align-items:center;gap:14px}
+.big b{font-family:'Playfair Display';font-size:64px;line-height:1}
+.big span{color:var(--mute);font-size:14px}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.rv{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.rv .s{color:#e3a43b;letter-spacing:2px}
+.rv p{font-size:15px}
+.rv .w{margin-top:auto;font-size:13px;color:var(--mute)}
+.rv .w b{color:var(--ink);margin-right:8px}
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;display:grid;gap:12px}
+.form h3{font-family:'Playfair Display';font-size:26px}
+.form input,.form select,.form textarea{border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:14px;width:100%}
+.form .r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info{background:var(--green);color:#fff;border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:16px}
+.info .li span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose2)}
+.info .li b{font-size:18px}
+.map{border-radius:20px;overflow:hidden;flex:1;min-height:220px}
+.map iframe{width:100%;height:100%;min-height:220px;border:0}
+footer{padding:30px 0;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:14px 22px;border-radius:14px;font-weight:600;font-size:14px;opacity:0;visibility:hidden;transition:.3s;z-index:70;max-width:90vw;text-align:center}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.rvl{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rvl.in{opacity:1;transform:none}
+@media(max-width:980px){.hg,.nyg,.bg2,.cg{grid-template-columns:1fr}.sg{grid-template-columns:1fr 1fr}.rg{grid-template-columns:1fr}nav{display:none}.sum{position:static}}
+@media(max-width:560px){.col{grid-template-rows:160px 160px}.sg{grid-template-columns:1fr}.st{display:none}.form .r2{grid-template-columns:1fr}section{padding:64px 0}.ny{margin:0 8px;border-radius:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="logo" href="#top"><svg viewBox="0 0 40 40"><g fill="#d9637a"><ellipse cx="20" cy="10" rx="6" ry="9"/><ellipse cx="20" cy="30" rx="6" ry="9"/><ellipse cx="10" cy="20" rx="9" ry="6"/><ellipse cx="30" cy="20" rx="9" ry="6"/></g><circle cx="20" cy="20" r="5" fill="#2f4a3a"/></svg>Мир <i>цветов</i></a>
+<nav><a href="#catalog">Букеты</a><a href="#builder">Собрать букет</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></nav>
+<div class="st" id="st"><i></i><span>Елабуга</span></div>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap hg">
+<div>
+<div class="kick">Цветочный салон · Елабуга</div>
+<h1>Цветы, которые <em>стоят долго</em></h1>
+<p class="lead">Свежие букеты и композиции под ваш повод. Флорист поможет выбрать, красиво упакует и доставит вовремя. Открыты каждый день с 7:30 до 22:00.</p>
+<div class="cta"><a class="btn" href="#catalog">Выбрать букет</a><a class="btn ghost" href="#builder">Собрать свой</a></div>
+<div class="proof"><b>5,0</b><div><div class="s">★★★★★</div><span>549 оценок и 550 отзывов в 2ГИС</span></div></div>
+</div>
+<div class="col rvl">
+<svg class="petal" viewBox="0 0 40 40"><g fill="#f2a7b5"><ellipse cx="20" cy="10" rx="6" ry="9"/><ellipse cx="20" cy="30" rx="6" ry="9"/><ellipse cx="10" cy="20" rx="9" ry="6"/><ellipse cx="30" cy="20" rx="9" ry="6"/></g><circle cx="20" cy="20" r="5" fill="#d9637a"/></svg>
+<figure><img src="img/f2.webp" alt="Букет пионов"></figure>
+<figure><img src="img/f8.webp" alt="Розы"></figure>
+<figure><img src="img/f6.webp" alt="Букет"></figure>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="ny"><div class="wrap nyg" style="padding-top:60px;padding-bottom:60px">
+<div>
+<span class="days" id="days">До Нового года</span>
+<h2>Новогодние <em>подарочные наборы</em></h2>
+<p class="sub">Соберём коробку с еловыми ветками, ёлочными шарами и сладостями. Подарок, который не стыдно вручить коллегам, учителям и близким.</p>
+<ul><li>Наборы под ваш бюджет</li><li>Упаковка подарков, ленты, открытки</li><li>Можно заказать заранее и забрать в нужный день</li></ul>
+<a class="btn" href="#contact" data-pick="Новогодний подарочный набор">Заказать набор</a>
+</div>
+<figure class="rvl"><img src="img/f11.webp" alt="Новогодний набор" loading="lazy"></figure>
+</div></div></section>
+
+<section id="catalog"><div class="wrap">
+<div class="kick">Работы наших флористов</div>
+<h2>Букеты <em>и композиции</em></h2>
+<p class="sub">Нажмите на понравившийся, и флорист соберёт похожий под ваш бюджет.</p>
+<div class="flt" id="flt"><button class="on" data-f="all">Все</button><button data-f="b">Букеты</button><button data-f="c">Композиции</button><button data-f="r">С розами</button></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="bld" id="builder"><div class="wrap">
+<div class="kick">Конструктор</div>
+<h2>Соберите <em>свой букет</em></h2>
+<p class="sub">Добавьте цветы, и мы сразу покажем ориентировочную стоимость. Цены из нашего прайса, точную подтвердит флорист.</p>
+<div class="bg2">
+<div class="fl" id="fl"></div>
+<div class="sum">
+<div class="vase" id="vase"></div>
+<h3>Ваш букет</h3>
+<div class="tot" id="tot">0 ₽</div>
+<p>ориентировочно, по минимальным ценам за стебель</p>
+<div class="lst" id="lst">Пока пусто. Начните с роз 🌹</div>
+<label><input type="checkbox" id="pack" checked> Красивая упаковка</label>
+<a class="btn" href="#contact" id="toOrder" style="width:100%;justify-content:center">Заказать этот букет</a>
+</div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="kick">Что ещё делаем</div>
+<h2>Для любого <em>повода</em></h2>
+<div class="sg">
+<div class="sv rvl"><div class="ic">💐</div><h3>Композиции</h3><p>Корзины, шляпные коробки, композиции на стол.</p><b>от 1 000 ₽</b></div>
+<div class="sv rvl"><div class="ic">💍</div><h3>Свадебная флористика</h3><p>Букет невесты и бутоньерка для жениха.</p><b>от 2 000 ₽</b></div>
+<div class="sv rvl"><div class="ic">🚚</div><h3>Доставка</h3><p>Привезём букет по Елабуге точно ко времени.</p><b>по городу</b></div>
+<div class="sv rvl"><div class="ic">🎁</div><h3>К букету</h3><p>Мягкие игрушки, упаковка подарков, открытки.</p><b>от 200 ₽</b></div>
+</div>
+</div></section>
+
+<section id="reviews" style="padding-top:0"><div class="wrap">
+<div class="rh"><div><div class="kick">Отзывы из 2ГИС</div><h2>Нас <em>рекомендуют</em></h2></div><div class="big"><b>5,0</b><span>★★★★★<br>550 отзывов</span></div></div>
+<div class="rg">
+<div class="rv rvl"><div class="s">★★★★★</div><p>Самый лучший магазин с живыми цветами. Берём не первый год, и что самое важное, цветы стоят долго. Спасибо, Алевтина, за красоту, которую ты делаешь!</p><div class="w"><b>Екатерина</b>октябрь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Заказывал цветы для девушки. Девушка была в восторге, букет очень красивый, доставили быстро. Шикарный сервис и ассортимент.</p><div class="w"><b>Байтас</b>декабрь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Приобретаю букеты на все важнейшие мероприятия только у этих ребят! Великолепные композиции, самые свежие цветы и упаковка. Профессионализм.</p><div class="w"><b>Гость</b>декабрь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Помогли выбрать нужный и красивый букет по приятной цене. Остался очень доволен, цветы простояли долго. Буду покупать ещё!</p><div class="w"><b>Анна</b>декабрь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Заказывала букетик в знак благодарности, получателю очень понравилось 😍 Всё быстро и вовремя доставили.</p><div class="w"><b>Гость</b>декабрь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Очень красивый букет, обслуживание на высшем уровне. Быстро поняли и помогли разобраться с выбором.</p><div class="w"><b>Анастасия</b>декабрь 2026</div></div>
+</div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap cg">
+<form class="form" id="of">
+<h3>Заказать букет</h3>
+<select id="what"><option>Помогите выбрать</option><option>Букет из каталога</option><option>Мой собранный букет</option><option>Новогодний подарочный набор</option><option>Свадебный букет</option><option>Композиция</option></select>
+<div class="r2"><input required placeholder="Ваше имя"><input required type="tel" placeholder="Телефон"></div>
+<div class="r2"><input type="date" id="dd"><select><option>Самовывоз</option><option>Доставка</option></select></div>
+<textarea rows="3" id="note" placeholder="Повод, пожелания, текст открытки"></textarea>
+<button class="btn" style="justify-content:center">Отправить заказ</button>
+</form>
+<div class="info">
+<div class="li"><span>Адрес</span><b>Елабуга, проспект Нефтяников, 5</b></div>
+<div class="li"><span>Телефон</span><a href="tel:+79600785991"><b>+7 960 078-59-91</b></a></div>
+<div class="li"><span>Часы работы</span><b>ежедневно 7:30 – 22:00</b></div>
+<div class="map"><iframe loading="lazy" title="Карта" src="https://yandex.ru/map-widget/v1/?text=%D0%95%D0%BB%D0%B0%D0%B1%D1%83%D0%B3%D0%B0%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9D%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%2C%205&z=16"></iframe></div>
+</div>
+</div></section>
+
+<footer><div class="wrap"><span>© Мир цветов · Елабуга</span><span>Демо-версия сайта</span></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+function obs(){document.querySelectorAll('.rvl:not(.in)').forEach(function(el){io.observe(el)})}
+var C=[['f4','Яркий микс','Букет','b'],['f13','Розы в шляпной коробке','Композиция','c r'],['f12','Корзина с розами и лилиями','Композиция','c r'],['f7','Нежный букет','Букет','b r'],['f14','Розы и хризантемы','Букет','b r'],['f9','Композиция с орхидеей','Композиция','c'],['f10','Лилии в крафте','Букет','b'],['f5','Зелёный акцент','Букет','b'],['f3','Герберы в плёнке','Букет','b'],['f6','Розы и альстромерии','Букет','b r']];
+var g=document.getElementById('grid');
+function render(f){g.innerHTML='';C.forEach(function(c){if(f!=='all'&&c[3].indexOf(f)<0)return;var d=document.createElement('div');d.className='card rvl';d.innerHTML='<div class="ph"><img loading="lazy" src="img/'+c[0]+'.webp" alt="'+c[1]+'"></div><div class="bd"><div><h3>'+c[1]+'</h3><small>'+c[2]+' · цену подскажет флорист</small></div><button aria-label="Хочу такой" data-n="'+c[1]+'">♡</button></div>';g.appendChild(d)});obs()}
+render('all');
+document.getElementById('flt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.remove('on')});b.classList.add('on');render(b.dataset.f)});
+g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pick('Букет из каталога','Хочу похожий: '+b.dataset.n)});
+function pick(w,n){document.getElementById('what').value=w;if(n)document.getElementById('note').value=n;document.getElementById('contact').scrollIntoView({behavior:'smooth'})}
+document.querySelector('[data-pick]').addEventListener('click',function(e){e.preventDefault();pick('Новогодний подарочный набор','')});
+var F=[['Розы',100,'#d9405f'],['Кустовые розы',250,'#f08aa0'],['Тюльпаны',100,'#f2735b'],['Хризантемы',200,'#f5d76e'],['Альстромерии',200,'#f6a96b'],['Гвоздики',120,'#e86b8a'],['Герберы',150,'#ff9b54'],['Эустома',250,'#b79ad8'],['Гортензия',500,'#8fb3e8'],['Гениста',250,'#f7e17a']];
+var cnt={};var fl=document.getElementById('fl');
+F.forEach(function(f,i){var d=document.createElement('div');d.className='fi';d.innerHTML='<div><b>'+f[0]+'</b><small>от '+f[1]+' ₽ / шт</small></div><div class="q"><button data-m="'+i+'">−</button><span id="c'+i+'">0</span><button data-p="'+i+'">+</button></div>';fl.appendChild(d)});
+function fmt(x){return x.toLocaleString('ru-RU').replace(/ /g,' ')+' ₽'}
+function upd(){var s=0,parts=[],stems=[];for(var i in cnt){if(!cnt[i])continue;s+=F[i][1]*cnt[i];parts.push(F[i][0].toLowerCase()+' × '+cnt[i]);for(var k=0;k<Math.min(cnt[i],9);k++)stems.push(F[i][2])}
+if(s&&document.getElementById('pack').checked)s+=200;
+document.getElementById('tot').textContent=fmt(s);document.getElementById('lst').textContent=parts.length?parts.join(', '):'Пока пусто. Начните с роз 🌹';
+var v=document.getElementById('vase');v.innerHTML='';stems.slice(0,24).forEach(function(c,k){var i=document.createElement('i');var hgt=60+((k*37)%50);i.style.background=c;i.style.height=hgt+'px';i.style.transform='rotate('+((k%2?1:-1)*(k%5)*4)+'deg)';v.appendChild(i)});
+F.forEach(function(f,i){document.getElementById('c'+i).textContent=cnt[i]||0})}
+fl.addEventListener('click',function(e){var d=e.target.dataset;if(d.p){cnt[d.p]=(cnt[d.p]||0)+1}else if(d.m){cnt[d.m]=Math.max(0,(cnt[d.m]||0)-1)}else return;upd()});
+document.getElementById('pack').addEventListener('change',upd);
+document.getElementById('toOrder').addEventListener('click',function(e){e.preventDefault();var l=document.getElementById('lst').textContent;pick('Мой собранный букет',l.indexOf('Пока')===0?'':'Собрал на сайте: '+l+' ('+document.getElementById('tot').textContent+')')});
+upd();
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},2800)}
+document.getElementById('of').addEventListener('submit',function(e){e.preventDefault();toast('Это демо-версия: на рабочем сайте заказ сразу придёт вам в Telegram');this.reset()});
+function now(){var d=new Date(Date.now()+3*3600e3),m=d.getUTCHours()*60+d.getUTCMinutes(),open=m>=450&&m<1320;var st=document.getElementById('st');st.classList.toggle('off',!open);st.querySelector('span').textContent=(open?'Открыто до 22:00':'Откроемся в 7:30')+' · Елабуга';
+var ny=Date.UTC(d.getUTCFullYear()+1,0,1),left=Math.ceil((ny-d.getTime())/864e5);document.getElementById('days').textContent='До Нового года '+left+' дн.'}
+now();setInterval(now,30000);
+document.getElementById('dd').value=new Date(Date.now()+3*3600e3).toISOString().slice(0,10);
+</script>
+</body></html>
