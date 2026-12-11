@@ -36,6 +36,8 @@ header.s{background:rgba(13,12,11,.82);backdrop-filter:blur(14px);border-bottom:
 .hd{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo{font-family:'Cormorant Garamond';font-size:25px;font-weight:600;letter-spacing:.01em}
 .logo i{color:var(--amber2)}
+.logo{display:flex;align-items:center;gap:10px}.logo img{width:46px;height:46px;mix-blend-mode:screen;margin:-6px 0}
+.brandlogo{padding:40px 0 10px;text-align:center}.brandlogo img{width:min(420px,80vw);margin:0 auto;mix-blend-mode:screen}
 nav{display:flex;gap:30px;font-size:14px;color:var(--mute)}
 nav a{position:relative}
 nav a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--amber);transition:width .3s}
@@ -203,7 +205,7 @@ form{padding:26px}
 </head>
 <body>
 <header id="hd"><div class="wrap hd">
-<a class="logo" href="#top">Дом <i>Голоса</i></a>
+<a class="logo" href="#top"><img src="img/logo-icon.webp" alt="">Дом <i>Голоса</i></a>
 <nav><a href="#doors">Двери</a><a href="#teacher">Педагог</a><a href="#space">Пространство</a><a href="#prices">Цены</a><a href="#reviews">Отзывы</a></nav>
 <a class="btn" href="#contact">Пробный урок</a>
 </div></header>
@@ -226,8 +228,8 @@ form{padding:26px}
 </section>
 
 <div class="mq"><div>
-<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b>
-<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b>
+<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b><span>Караоке-вечера</span><b>✦</b>
+<span>Вокал</span><b>✦</b><span>Своя песня</span><b>✦</b><span>Детям</span><b>✦</b><span>Взрослым</span><b>✦</b><span>Репетиционная база</span><b>✦</b><span>Сцена без страха</span><b>✦</b><span>Караоке-вечера</span><b>✦</b>
 </div></div>
 
 <section id="doors"><div class="wrap">
@@ -235,10 +237,10 @@ form{padding:26px}
 <h2 class="rv d1">Выберите <em>свою дверь</em></h2>
 <p class="lead rv d2">Наведите на дверь или нажмите, чтобы заглянуть внутрь.</p>
 <div class="doors">
-<div class="door rv"><img src="img/door-adult.jpg" alt="" loading="lazy"><div class="in"><h3>Взрослым</h3><p>Вокал с нуля или для роста. Индивидуально или в группе.</p><div class="pr">от 2 000 ₽</div></div><div class="leaf"><div class="n">I</div><h3>Взрослым</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+<div class="door rv"><img src="img/door-adult.jpg" alt="" loading="lazy"><div class="in"><h3>Взрослым</h3><p>Вокал с нуля или для роста. Индивидуальные занятия по 1,5 часа.</p><div class="pr">от 5 000 ₽</div></div><div class="leaf"><div class="n">I</div><h3>Взрослым</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
 <div class="door rv d1"><img src="img/door-kids.jpg" alt="" loading="lazy"><div class="in"><h3>Детям</h3><p>Голос, слух и уверенность в себе в уютной атмосфере.</p><div class="pr">пробный урок 2 550 ₽</div></div><div class="leaf"><div class="n">II</div><h3>Детям</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
 <div class="door rv d2"><img src="img/door-song.jpg" alt="" loading="lazy"><div class="in"><h3>Своя песня</h3><p>От обучения до написания, записи и выпуска собственного трека.</p><div class="pr">полный цикл</div></div><div class="leaf"><div class="n">III</div><h3>Своя песня</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
-<div class="door rv d3"><img src="img/door-base.jpg" alt="" loading="lazy"><div class="in"><h3>Репетиционная база</h3><p>Аренда зала с оборудованием для репетиций.</p><div class="pr">600 ₽</div></div><div class="leaf"><div class="n">IV</div><h3>Репетиционная база</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
+<div class="door rv d3"><img src="img/door-base.jpg" alt="" loading="lazy"><div class="in"><h3>Репетиционная база</h3><p>Аренда зала с оборудованием для репетиций.</p><div class="pr">от 1 000 ₽</div></div><div class="leaf"><div class="n">IV</div><h3>Репетиционная база</h3><div class="hint">открыть</div><i class="knob"></i></div></div>
 </div>
 </div></section>
 
@@ -261,7 +263,7 @@ form{padding:26px}
 <h2 class="rv d1">От первой ноты <em>до своей песни</em></h2>
 <div class="steps rv d2" id="steps"><div class="line"></div>
 <div class="st"><div class="dot">1</div><h3>Пробный урок</h3><p>Знакомство с голосом и разговор о ваших целях.</p></div>
-<div class="st"><div class="dot">2</div><h3>Занятия</h3><p>Индивидуально или в группе, в своём темпе.</p></div>
+<div class="st"><div class="dot">2</div><h3>Занятия</h3><p>Индивидуально, один на один с педагогом, в своём темпе.</p></div>
 <div class="st"><div class="dot">3</div><h3>Своя песня</h3><p>Пишем и записываем трек прямо в доме.</p></div>
 <div class="st"><div class="dot">4</div><h3>Выпуск</h3><p>Ваша песня выходит в свет.</p></div>
 </div>
@@ -288,9 +290,9 @@ form{padding:26px}
 <h2 class="rv d1">Начните <em>с пробного</em></h2>
 <div class="pg">
 <div class="pc hl rv"><div class="tag">С чего начать</div><h3>Пробная сессия по вокалу</h3><div class="p">2 550 ₽</div><p>Знакомство, голос и план занятий</p></div>
-<div class="pc rv d1"><div class="tag">Лично</div><h3>Индивидуальная сессия</h3><div class="p"><small>от</small>3 500 ₽</div><p>Занятие один на один с педагогом</p></div>
-<div class="pc rv d2"><div class="tag">Вместе</div><h3>Групповая сессия</h3><div class="p"><small>от</small>2 000 ₽</div><p>Поём вместе, учимся друг у друга</p></div>
-<div class="pc rv d3"><div class="tag">Для музыкантов</div><h3>Аренда репетиционной базы</h3><div class="p">600 ₽</div><p>Зал с оборудованием</p></div>
+<div class="pc rv d1"><div class="tag">Лично</div><h3>Индивидуальное занятие</h3><div class="p"><small>от</small>5 000 ₽</div><p>1,5 часа один на один с педагогом</p></div>
+<div class="pc rv d2"><div class="tag">Атмосфера</div><h3>Караоке-вечера</h3><div class="p" style="font-size:30px">по записи</div><p>Поём для души в тёплой компании</p></div>
+<div class="pc rv d3"><div class="tag">Для музыкантов</div><h3>Аренда репетиционной базы</h3><div class="p"><small>от</small>1 000 ₽</div><p>Зал с оборудованием</p></div>
 </div>
 </div></section>
 
@@ -325,7 +327,7 @@ form{padding:26px}
 <h3>Пробный урок</h3><p>Заявка придёт Стэлле в Telegram</p>
 <input placeholder="Ваше имя" required>
 <input placeholder="Телефон или ник в Telegram" required>
-<select><option>Вокал для взрослых</option><option>Вокал для ребёнка</option><option>Своя песня</option><option>Репетиционная база</option></select>
+<select><option>Вокал для взрослых</option><option>Вокал для ребёнка</option><option>Своя песня</option><option>Репетиционная база</option><option>Караоке-вечер</option></select>
 <button class="btn" type="submit">Записаться →</button>
 </div>
 <div class="ok"><b>Заявка у Стэллы</b>Скоро напишем вам, чтобы выбрать время</div>
@@ -333,6 +335,7 @@ form{padding:26px}
 </div>
 </section>
 
+<div class="brandlogo rv"><img src="img/logo-full.webp" alt="Дом Голоса Стэллы Романовны" loading="lazy"></div>
 <footer><div class="wrap"><span>© Дом Голоса Стэллы Романовны · Казань</span><span>Демо-версия сайта</span></div></footer>
 
 <div class="lb" id="lb"><img alt=""></div>
