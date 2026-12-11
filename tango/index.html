@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Свободное танго — студия аргентинского танго в Рязани</title>
+<meta name="description" content="Студия «Свободное танго», Рязань, Соборная улица, 52. Аргентинское танго для начинающих и продолжающих, милонги, семинары, свадебный танец.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120809;--bg2:#1b0d0f;--wine:#5e0f1c;--red:#c3203a;--cream:#f2e6d6;--mut:#b7a593;--gold:#d8b27a;--line:rgba(242,230,214,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.02}
+.k{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:18px}
+nav{position:fixed;inset:0 0 auto;z-index:30;transition:.3s}
+nav.s{background:rgba(18,8,9,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:"Cormorant Garamond";font-size:26px;font-style:italic;font-weight:600}
+.logo span{color:var(--red)}
+.links{display:flex;gap:30px;font-size:14.5px;color:var(--mut)}
+.links a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s;font-family:Inter}
+.btn:hover{background:#d92c48;transform:translateY(-2px);box-shadow:0 14px 34px rgba(195,32,58,.35)}
+.btn.line{background:transparent;border:1px solid var(--line);color:var(--cream)}
+.btn.line:hover{border-color:var(--gold);box-shadow:none}
+/* hero */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 75% 45%,rgba(195,32,58,.32),transparent 70%),radial-gradient(ellipse 50% 60% at 10% 100%,rgba(94,15,28,.6),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;width:100%}
+h1{font-size:clamp(58px,10vw,138px);font-weight:500;letter-spacing:-.01em}
+h1 i{color:var(--red);font-weight:500}
+.sub{font-size:20px;color:var(--mut);max-width:520px;margin:28px 0 38px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.meta{display:flex;gap:40px;margin-top:54px;flex-wrap:wrap}
+.meta div{font-size:14px;color:var(--mut)}
+.meta b{display:block;font-family:"Cormorant Garamond";font-size:38px;color:var(--cream);font-weight:600;line-height:1.1}
+/* dancers svg */
+.art{position:relative;height:560px}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.ring{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border:1px solid rgba(216,178,122,.25);border-radius:50%;animation:spin 40s linear infinite}
+.ring:after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sway{transform-origin:50% 90%;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2.5deg)}}
+.now{position:absolute;right:0;bottom:30px;background:rgba(27,13,15,.85);border:1px solid var(--line);border-radius:18px;padding:16px 20px;font-size:14px;backdrop-filter:blur(8px);max-width:240px}
+.now b{display:block;font-family:"Cormorant Garamond";font-size:22px;font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+/* quote band */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:70px 0;text-align:center;background:var(--bg2)}
+.band p{font-family:"Cormorant Garamond";font-style:italic;font-size:clamp(26px,3.6vw,42px);max-width:900px;margin:0 auto;line-height:1.25}
+.band small{display:block;margin-top:18px;color:var(--mut);font-size:14px;letter-spacing:.05em}
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.sh h2{font-size:clamp(40px,5.6vw,72px);max-width:700px}
+.sh h2 i{color:var(--red)}
+.sh p{color:var(--mut);max-width:380px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.duo{position:relative;aspect-ratio:4/5;border-radius:220px 220px 24px 24px;background:linear-gradient(180deg,#3a0c14,#160709);border:1px solid var(--line);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.duo svg{width:80%;height:auto}
+.duo .cap{position:absolute;top:36px;left:0;right:0;text-align:center;font-family:"Cormorant Garamond";font-size:26px;font-style:italic;color:var(--gold)}
+.about h2{font-size:clamp(38px,4.6vw,60px);margin-bottom:24px}
+.about p{color:#dccdbb;margin-bottom:18px}
+.ticks{display:grid;gap:14px;margin-top:28px}
+.ticks div{display:flex;gap:14px;align-items:flex-start}
+.ticks div:before{content:"";flex:none;width:22px;height:1px;background:var(--red);margin-top:13px}
+/* directions */
+.dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.d{background:var(--bg);padding:38px 32px;min-height:270px;position:relative;transition:.3s}
+.d:hover{background:#1f0c10}
+.d .n{font-family:"Cormorant Garamond";font-size:15px;color:var(--gold);letter-spacing:.1em}
+.d h3{font-size:34px;margin:16px 0 12px}
+.d p{color:var(--mut);font-size:15.5px}
+.d.main{grid-column:span 2;background:linear-gradient(135deg,var(--wine),#2a0a10)}
+.d.main h3{font-size:46px}
+.d.main p{color:#ead9c6;max-width:520px}
+/* schedule */
+.sched{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.day{border:1px solid var(--line);border-radius:20px;padding:20px 16px;min-height:170px;display:flex;flex-direction:column;gap:8px;transition:.3s}
+.day .dn{font-family:"Cormorant Garamond";font-size:24px;font-weight:600}
+.day .t{font-size:15px;color:var(--cream)}
+.day .l{font-size:13px;color:var(--mut)}
+.day.off{opacity:.38}
+.day.today{border-color:var(--red);background:rgba(195,32,58,.12)}
+.day.today .dn:after{content:" · сегодня";font-family:Inter;font-size:12px;color:var(--red);font-weight:600}
+.note{color:var(--mut);font-size:14px;margin-top:20px}
+/* trial */
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:38px}
+.card label{display:block;font-size:14px;color:var(--mut);margin:0 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.o{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;user-select:none;transition:.2s}
+.o.on{background:var(--cream);color:var(--bg);border-color:var(--cream);font-weight:600}
+.card input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--cream);font:inherit;padding:12px 0;margin-bottom:22px}
+.card input:focus{outline:none;border-color:var(--gold)}
+.steps{display:grid;gap:22px;margin-top:34px}
+.steps>div{display:grid;grid-template-columns:56px 1fr;gap:10px}
+.steps b{font-family:"Cormorant Garamond";font-size:40px;color:var(--red);line-height:1;font-weight:600}
+.steps h4{font-size:18px;font-weight:600;margin-bottom:4px}
+.steps p{color:var(--mut);font-size:15.5px}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{border:1px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent)}
+.r p{font-family:"Cormorant Garamond";font-size:22px;line-height:1.35}
+.r .w{margin-top:24px;font-size:14px;color:var(--mut)}
+.r .w b{color:var(--cream);font-weight:600}
+.r.wide{grid-column:span 2}
+.stars{color:var(--gold);letter-spacing:4px;font-size:14px;margin-bottom:16px}
+/* contacts */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cbox{border:1px solid var(--line);border-radius:28px;padding:40px;background:var(--bg2)}
+.cbox .row{padding:18px 0;border-bottom:1px solid var(--line)}
+.cbox .row:last-of-type{border:0}
+.cbox small{display:block;color:var(--mut);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.cbox .v{font-family:"Cormorant Garamond";font-size:28px;font-weight:600}
+.msg{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.msg a{flex:1;min-width:110px;text-align:center;border:1px solid var(--line);border-radius:999px;padding:13px;font-size:15px;transition:.2s}
+.msg a:hover{background:var(--cream);color:var(--bg)}
+.mapbox{border-radius:28px;border:1px solid var(--line);overflow:hidden;position:relative;min-height:420px;background:radial-gradient(circle at 55% 45%,rgba(195,32,58,.25),transparent 40%),repeating-linear-gradient(35deg,transparent 0 46px,rgba(242,230,214,.05) 46px 48px),repeating-linear-gradient(-55deg,transparent 0 70px,rgba(242,230,214,.05) 70px 72px),#160a0c}
+.mapbox .pin{position:absolute;left:55%;top:45%;transform:translate(-50%,-50%);text-align:center}
+.mapbox .pin i{display:block;width:18px;height:18px;border-radius:50%;background:var(--red);margin:0 auto 12px;box-shadow:0 0 0 12px rgba(195,32,58,.2),0 0 0 26px rgba(195,32,58,.08)}
+.mapbox .pin span{font-family:"Cormorant Garamond";font-size:24px;font-style:italic}
+.mapbox .btn{position:absolute;left:24px;bottom:24px}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,150px);background:var(--cream);color:var(--bg);padding:16px 26px;border-radius:16px;font-weight:600;transition:.35s;z-index:60;visibility:hidden;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.rev{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+@media(max-width:980px){
+.hero .wrap,.about,.trial,.ct{grid-template-columns:1fr}
+.art{height:420px}.ring{width:320px;height:320px;margin:-160px 0 0 -160px}
+.dirs{grid-template-columns:1fr 1fr}.d.main{grid-column:span 2}
+.week{grid-template-columns:repeat(4,1fr)}
+.rv{grid-template-columns:1fr}.r.wide{grid-column:span 1}
+.links{display:none}section{padding:80px 0}
+}
+@media(max-width:560px){.dirs{grid-template-columns:1fr}.d.main{grid-column:span 1}.week{grid-template-columns:repeat(2,1fr)}.meta{gap:26px}.now{left:50%;right:auto;bottom:0;transform:translateX(-50%);width:max-content}.logo{font-size:21px;white-space:nowrap}nav .btn{padding:10px 16px;font-size:13px}.art{margin-top:10px}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+<a href="#" class="logo">Свободное <span>танго</span></a>
+<div class="links"><a href="#studio">Студия</a><a href="#dirs">Направления</a><a href="#sched">Расписание</a><a href="#otzyvy">Отзывы</a><a href="#kontakty">Контакты</a></div>
+<a href="#trial" class="btn">Пробное занятие</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<span class="k">Студия аргентинского танго · Рязань</span>
+<h1>Свободное<br><i>танго</i></h1>
+<p class="sub">Танец, который не требует «правильности». Учимся слушать музыку, партнёра и себя. Группы для разных уровней, милонги и семинары.</p>
+<div class="cta"><a href="#trial" class="btn">Записаться на пробное →</a><a href="#sched" class="btn line">Расписание</a></div>
+<div class="meta"><div><b>5,0</b>рейтинг в 2ГИС</div><div><b>6 дней</b>в неделю занятия</div><div><b>с 2015</b>отзывы учеников</div></div>
+</div>
+<div class="art">
+<div class="ring"></div>
+<svg viewBox="0 0 400 560" fill="none" aria-hidden="true">
+<g class="sway">
+<!-- abstract tango couple silhouette -->
+<path d="M175 120c14 0 24-12 24-26s-10-26-24-26-24 12-24 26 10 26 24 26z" fill="#f2e6d6"/>
+<path d="M238 132c12 0 21-10 21-23s-9-23-21-23-21 10-21 23 9 23 21 23z" fill="#c3203a"/>
+<path d="M150 135c-18 30-22 78-18 120 3 34 10 70 6 110l-14 150h22l30-150 16-90 14 90-8 150h22l14-160c4-46 0-100-12-140-6-22-30-60-72-80z" fill="#f2e6d6"/>
+<path d="M226 140c-24 10-40 36-40 62l-6 58 36 10c-10 40-30 90-70 150l-26 40c40-10 74-40 104-80 10 40 40 70 90 100l10-14c-40-30-62-70-70-120l12-60c6-34 2-66-14-90-6-30-26-56-26-56z" fill="#c3203a"/>
+<path d="M190 175c30-10 56-6 76 10" stroke="#f2e6d6" stroke-width="10" stroke-linecap="round"/>
+</g>
+</svg>
+<div class="now" id="now"></div>
+</div>
+</div></header>
+
+<div class="band"><div class="wrap rev">
+<p>«В танго можно и нужно отбросить лишние заботы. Оно построено на свободе и предлагает слушать себя, не забывая про музыку.»</p>
+<small>Андрей К., ученик студии · отзыв в 2ГИС</small>
+</div></div>
+
+<section id="studio"><div class="wrap about">
+<div class="duo rev"><div class="cap">Татьяна и Владимир</div>
+<svg viewBox="0 0 300 300" fill="none"><circle cx="110" cy="70" r="26" fill="#f2e6d6" opacity=".9"/><circle cx="185" cy="78" r="23" fill="#c3203a"/><path d="M70 300c4-80 10-150 40-200 30 10 46 60 50 200z" fill="#f2e6d6" opacity=".9"/><path d="M150 300c0-70 6-130 34-190 30 40 40 110 46 190z" fill="#c3203a"/></svg>
+</div>
+<div class="rev">
+<span class="k">О студии</span>
+<h2>Учим танго с вниманием к каждому</h2>
+<p>Студией руководят преподаватели Татьяна и Владимир. Ученики отмечают тактичный подход: даже на групповых занятиях с каждым работают индивидуально.</p>
+<p>Многие приходят, ничего не зная о танго, «методом тыка» и по совету друзей, а остаются надолго. Здесь находят не только танец, но и тёплое сообщество.</p>
+<div class="ticks"><div>Группы для начинающих и продолжающих</div><div>Регулярные милонги, практики и флешмобы</div><div>Семинары с преподавателями из Москвы и Аргентины</div><div>Уютный зал в центре, Соборная улица, 52</div></div>
+</div>
+</div></section>
+
+<section id="dirs" style="padding-top:20px"><div class="wrap">
+<div class="sh rev"><div><span class="k">Направления</span><h2>Танго и не <i>только</i></h2></div><p>Основа студии — аргентинское танго. Плюс постановка свадебного танца, вальс и ирландские танцы.</p></div>
+<div class="dirs rev">
+<div class="d main"><span class="n">01</span><h3>Аргентинское танго</h3><p>Шаги, объятие, ведение и следование, музыкальность. Группы по уровням: можно начать с нуля и расти вместе с группой.</p></div>
+<div class="d"><span class="n">02</span><h3>Милонги и практики</h3><p>Танцевальные вечера, где можно применить всё, что выучили, и познакомиться с танго-сообществом.</p></div>
+<div class="d"><span class="n">03</span><h3>Семинары</h3><p>Регулярно приезжают приглашённые преподаватели из Москвы и Аргентины.</p></div>
+<div class="d"><span class="n">04</span><h3>Свадебный танец</h3><p>Красивая постановка первого танца пары: в стиле танго или вальса.</p></div>
+<div class="d"><span class="n">05</span><h3>Вальс и ирландские</h3><p>Ещё два направления для тех, кто любит разные ритмы.</p></div>
+</div>
+</div></section>
+
+<section id="sched" class="sched"><div class="wrap">
+<div class="sh rev"><div><span class="k">Расписание</span><h2>Когда мы танцуем</h2></div><p>Время по данным 2ГИС. Точную группу под ваш уровень подскажем при записи.</p></div>
+<div class="week rev" id="week"></div>
+<p class="note rev">Состав групп и программа вечеров меняются, актуальное расписание уточняйте у преподавателей.</p>
+</div></section>
+
+<section id="trial"><div class="wrap trial">
+<div class="rev">
+<span class="k">Первый шаг</span>
+<h2 style="font-size:clamp(40px,5vw,64px)">Приходите на пробное занятие</h2>
+<div class="steps">
+<div><b>1</b><div><h4>Оставьте заявку</h4><p>Выберите удобный день и свой уровень, мы ответим и подберём группу.</p></div></div>
+<div><b>2</b><div><h4>Удобная обувь и хорошее настроение</h4><p>Специальная обувь на первом занятии не обязательна, всё подскажем.</p></div></div>
+<div><b>3</b><div><h4>Первый шаг в танго</h4><p>Объятие, базовые шаги и музыка. После занятия решите, остаться ли с нами.</p></div></div>
+</div>
+</div>
+<div class="card rev">
+<label>Ваш опыт в танго</label>
+<div class="opts" data-g="lvl"><span class="o on">Никогда не танцевал(а)</span><span class="o">Немного занимался(ась)</span><span class="o">Танцую</span></div>
+<label>Приду</label>
+<div class="opts" data-g="who"><span class="o on">Один / одна</span><span class="o">С партнёром</span></div>
+<label>Удобный день</label>
+<div class="opts" data-g="day"><span class="o on">Пн</span><span class="o">Вт</span><span class="o">Ср</span><span class="o">Пт</span><span class="o">Сб</span><span class="o">Вс</span></div>
+<input id="nm" placeholder="Ваше имя">
+<input id="tel" placeholder="Телефон" inputmode="tel">
+<button class="btn" style="width:100%;justify-content:center" onclick="send()">Записаться на пробное</button>
+</div>
+</div></section>
+
+<section id="otzyvy" style="padding-top:20px"><div class="wrap">
+<div class="sh rev"><div><span class="k">Отзывы учеников</span><h2>5,0 <i>в 2ГИС</i></h2></div><p>Пишут об атмосфере, преподавателях и о том, как танго меняет жизнь.</p></div>
+<div class="rv">
+<div class="r wide rev"><div><div class="stars">★★★★★</div><p>Искал новое активное хобби и попал на танго совершенно методом тыка. Скептическое мнение было, но Татьяна и Владимир развеяли все сомнения и подарили мне новое хобби.</p></div><div class="w"><b>Андрей А.</b> · 2ГИС</div></div>
+<div class="r rev"><div><div class="stars">★★★★★</div><p>Даже на групповых занятиях индивидуальный подход к каждому. И отличные милонги.</p></div><div class="w"><b>Meliora</b> · 2ГИС</div></div>
+<div class="r rev"><div><div class="stars">★★★★★</div><p>Атмосфера отличная, преподаватели прекрасно друг друга дополняют. Есть место и для юмора.</p></div><div class="w"><b>Evelien K.</b> · 2ГИС</div></div>
+<div class="r wide rev"><div><div class="stars">★★★★★</div><p>Отличное место, где не только можно научиться танцевать танго, но и познакомиться с прекрасными людьми!</p></div><div class="w"><b>Иван Р.</b> · 2ГИС</div></div>
+</div>
+</div></section>
+
+<section id="kontakty" style="padding-top:20px"><div class="wrap">
+<div class="sh rev"><div><span class="k">Контакты</span><h2>Ждём вас <i>на танго</i></h2></div></div>
+<div class="ct">
+<div class="cbox rev">
+<div class="row"><small>Адрес</small><div class="v">Рязань, Соборная улица, 52</div></div>
+<div class="row"><small>Телефоны</small><div class="v"><a href="tel:+79109035633">+7 910 903-56-33</a><br><a href="tel:+79155907113">+7 915 590-71-13</a></div></div>
+<div class="row"><small>Занятия</small><div class="v" style="font-size:22px">По расписанию, вечером в будни и в выходные</div></div>
+<div class="msg"><a href="https://t.me/tangoryazan" target="_blank" rel="noopener">Telegram</a><a href="https://wa.me/79155907113" target="_blank" rel="noopener">WhatsApp</a><a href="https://vk.ru/tangorzn" target="_blank" rel="noopener">ВКонтакте</a></div>
+</div>
+<div class="mapbox rev"><div class="pin"><i></i><span>Соборная, 52</span></div><a class="btn" href="https://2gis.ru/ryazan/firm/70000001021171144" target="_blank" rel="noopener">Открыть в 2ГИС →</a></div>
+</div>
+</div></section>
+
+<footer><div class="wrap"><span>© Свободное танго, Рязань</span><span>Демо-версия сайта. Данные из открытого профиля в 2ГИС.</span></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+// Schedule from 2GIS (Moscow time)
+const S={1:['19:30–21:00','Занятия'],2:['19:00–21:30','Занятия'],3:['19:30–21:00','Занятия'],4:null,5:['19:00–20:30','Занятия'],6:['18:00–23:00','Субботний вечер'],0:['15:00–16:00','Занятие']};
+const N=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+const msk=new Date(Date.now()+new Date().getTimezoneOffset()*60000+3*3600000);
+const today=msk.getDay();
+document.getElementById('week').innerHTML=[1,2,3,4,5,6,0].map(d=>{const s=S[d];return '<div class="day'+(s?'':' off')+(d===today?' today':'')+'"><div class="dn">'+N[d]+'</div>'+(s?'<div class="t">'+s[0]+'</div><div class="l">'+s[1]+'</div>':'<div class="l">Нет занятий</div>')+'</div>'}).join('');
+// "Now" badge: next class
+(function(){const el=document.getElementById('now');let txt='';for(let i=0;i<7;i++){const d=(today+i)%7,s=S[d];if(!s)continue;const st=s[0].split('–')[0].split(':');const mins=+st[0]*60+ +st[1],cur=msk.getHours()*60+msk.getMinutes();const end=s[0].split('–')[1].split(':');const em=+end[0]*60+ +end[1];
+if(i===0&&cur>=mins&&cur<em){txt='<span class="dot"></span>Сейчас идёт занятие<b>до '+s[0].split('–')[1]+'</b>';break}
+if(i===0&&cur>=em)continue;txt='Ближайшее занятие<b>'+(i===0?'Сегодня':i===1?'Завтра':N[d])+', '+s[0].split('–')[0]+'</b>';break}el.innerHTML=txt})();
+// Option chips
+document.querySelectorAll('.opts').forEach(g=>g.querySelectorAll('.o').forEach(o=>o.onclick=()=>{g.querySelectorAll('.o').forEach(x=>x.classList.remove('on'));o.classList.add('on')}));
+function send(){const t=document.getElementById('tel').value.replace(/\D/g,'');const el=document.getElementById('toast');el.textContent=t.length<10?'Укажите телефон, чтобы мы могли связаться':'Спасибо! Заявка на пробное принята (демо-версия)';el.classList.add('on');setTimeout(()=>el.classList.remove('on'),3200)}
+// Nav background on scroll, reveal
+addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('s',scrollY>40));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
