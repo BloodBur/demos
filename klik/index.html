@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Клик — смартфоны, выкуп и сервис в Кемерово</title>
+<meta name="description" content="Клик, проспект Ленина 33а, Кемерово. Смартфоны, выкуп и обмен телефонов, ремонт, стёкла и аксессуары. Ежедневно 10:00–21:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f12;--bg2:#16181d;--card:#1c1f26;--ink:#f3f4f1;--mut:#9aa0a8;--line:#2a2e37;--acid:#c6ff3d;--acid2:#9be000;--pink:#ff4f8b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.u{font-family:Unbounded,sans-serif;letter-spacing:-.02em;line-height:1.05}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(14,15,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:Unbounded;font-weight:900;font-size:26px;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--acid);box-shadow:0 0 18px var(--acid);animation:blink 2.4s infinite}
+@keyframes blink{0%,90%,100%{opacity:1}95%{opacity:.25}}
+.links{display:flex;gap:26px;font-size:15px;color:var(--mut)}
+.links a:hover{color:var(--acid)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acid);color:#0e0f12;font-weight:700;padding:14px 24px;border-radius:999px;font-size:15px;transition:.2s;border:0;cursor:pointer;font-family:Manrope}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(198,255,61,.28)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--acid);box-shadow:none}
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:720px;height:720px;right:-200px;top:-180px;background:radial-gradient(circle,rgba(198,255,61,.16),transparent 62%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
+.tag{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--mut);margin-bottom:26px}
+.tag b{color:var(--acid)}
+h1{font-size:clamp(44px,7.2vw,92px);font-weight:900}
+h1 em{font-style:normal;color:var(--acid)}
+.lead{font-size:20px;color:#c9ccd1;max-width:560px;margin:26px 0 34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:flex;gap:34px;margin-top:46px;flex-wrap:wrap}
+.facts div{font-size:14px;color:var(--mut)}
+.facts b{display:block;font-family:Unbounded;font-size:28px;color:var(--ink);margin-bottom:2px}
+/* phones */
+.stage{position:relative;height:520px}
+.ph{position:absolute;width:210px;height:430px;border-radius:38px;background:#050507;border:2px solid #2f333c;box-shadow:0 40px 80px rgba(0,0,0,.6),inset 0 0 0 6px #111;overflow:hidden}
+.ph:after{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:70px;height:20px;border-radius:12px;background:#000}
+.ph .scr{position:absolute;inset:8px;border-radius:31px;overflow:hidden}
+.ph1{left:10px;top:60px;transform:rotate(-9deg);animation:fl1 6s ease-in-out infinite}
+.ph2{right:10px;top:10px;transform:rotate(7deg);animation:fl2 7s ease-in-out infinite}
+@keyframes fl1{50%{transform:rotate(-7deg) translateY(-14px)}}
+@keyframes fl2{50%{transform:rotate(9deg) translateY(12px)}}
+.ph1 .scr{background:linear-gradient(160deg,#c6ff3d 0%,#2a6b2f 55%,#0b1d10 100%)}
+.ph2 .scr{background:linear-gradient(200deg,#ff4f8b,#5a2bff 60%,#0d0b2a)}
+.scr .clock{position:absolute;top:70px;width:100%;text-align:center;font-family:Unbounded;font-size:46px;font-weight:700;color:#fff}
+.scr .date{position:absolute;top:128px;width:100%;text-align:center;font-size:13px;color:rgba(255,255,255,.8)}
+.scr .note{position:absolute;left:12px;right:12px;bottom:28px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border-radius:18px;padding:12px;font-size:12px;color:#fff;line-height:1.35}
+.scr .note b{display:block;font-size:13px}
+.sticker{position:absolute;left:150px;bottom:20px;background:var(--acid);color:#0e0f12;font-family:Unbounded;font-weight:900;font-size:15px;padding:16px 18px;border-radius:20px;transform:rotate(-6deg);box-shadow:0 20px 40px rgba(0,0,0,.4);line-height:1.15}
+/* marquee */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
+.mq div{display:inline-block;animation:mq 30s linear infinite;font-family:Unbounded;font-size:22px;color:var(--mut)}
+.mq span{margin:0 22px}.mq span.a{color:var(--acid)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:100px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.sh h2{font-size:clamp(32px,4.6vw,56px);font-weight:700;max-width:720px}
+.sh p{color:var(--mut);max-width:380px}
+.k{color:var(--acid);font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px;display:block}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px;position:relative;overflow:hidden;transition:.25s}
+.c:hover{border-color:#3d4350;transform:translateY(-4px)}
+.c h3{font-size:22px;margin:18px 0 10px;font-weight:700}
+.c p{color:var(--mut);font-size:15.5px}
+.c .ic{width:52px;height:52px;border-radius:16px;background:#262a33;display:grid;place-items:center;font-size:24px}
+.c.big{grid-column:span 3;min-height:300px}
+.c.mid{grid-column:span 2}
+.c.acid{background:var(--acid);color:#0e0f12;border:0}
+.c.acid p{color:#2b3a0a}.c.acid .ic{background:rgba(0,0,0,.1)}
+.c .num{position:absolute;right:24px;top:20px;font-family:Unbounded;font-size:13px;color:var(--mut)}
+.c.acid .num{color:#2b3a0a}
+.c .more{margin-top:20px;display:inline-flex;font-weight:700;font-size:14px;gap:8px;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+/* picker */
+.pick{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px}
+.panel label{display:block;font-weight:700;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-size:15px;cursor:pointer;user-select:none;transition:.15s;background:transparent;color:var(--ink);font-family:Manrope}
+.chip.on{background:var(--acid);border-color:var(--acid);color:#0e0f12;font-weight:700}
+input[type=range]{width:100%;accent-color:var(--acid);margin:6px 0 4px}
+.budget{font-family:Unbounded;font-size:38px;margin-bottom:6px}
+.res{margin-top:26px;padding:22px;border-radius:20px;background:#12141a;border:1px dashed #3a4150}
+.res b{color:var(--acid)}
+.res small{display:block;color:var(--mut);margin-top:8px;font-size:13.5px}
+/* tradein */
+.ti{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+.steps{counter-reset:s;display:grid;gap:14px}
+.st{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.st:before{counter-increment:s;content:counter(s);font-family:Unbounded;font-weight:900;font-size:20px;width:46px;height:46px;flex:none;border-radius:14px;background:var(--acid);color:#0e0f12;display:grid;place-items:center}
+.st b{display:block;font-size:18px;margin-bottom:4px}
+.st span{color:var(--mut);font-size:15px}
+.quote{background:linear-gradient(140deg,#1d2410,#12140f);border:1px solid #39461c;border-radius:28px;padding:36px;display:flex;flex-direction:column;justify-content:space-between}
+.quote p{font-size:22px;line-height:1.4}
+.quote .who{color:var(--mut);font-size:14px;margin-top:20px}
+.form{display:grid;gap:12px;margin-top:26px}
+.form input,.form select{width:100%;background:#0f1115;border:1.5px solid var(--line);color:var(--ink);border-radius:16px;padding:15px 16px;font:inherit;font-size:15.5px}
+.form input:focus,.form select:focus{outline:none;border-color:var(--acid)}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px}
+.r .stars{color:var(--acid);letter-spacing:3px;margin-bottom:14px}
+.r p{font-size:16px;color:#d6d8dc}
+.r .n{margin-top:18px;font-weight:700;font-size:14.5px}
+.r .n span{color:var(--mut);font-weight:400}
+.score{display:flex;align-items:center;gap:20px}
+.score b{font-family:Unbounded;font-size:64px;color:var(--acid);line-height:1}
+.score span{color:var(--mut);font-size:15px}
+.chipsline{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chipsline span{font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:#c9ccd1}
+/* contacts */
+.ct{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.map{border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:400px;position:relative;background:
+linear-gradient(90deg,transparent 49.6%,#2a2e37 49.6%,#2a2e37 50.4%,transparent 50.4%) 0 0/80px 80px,
+linear-gradient(0deg,transparent 49.6%,#2a2e37 49.6%,#2a2e37 50.4%,transparent 50.4%) 0 0/80px 80px,#14161b}
+.map .road{position:absolute;left:-10%;right:-10%;top:52%;height:26px;background:#232731;transform:rotate(-4deg)}
+.map .road2{position:absolute;top:-10%;bottom:-10%;left:38%;width:20px;background:#232731;transform:rotate(8deg)}
+.pin{position:absolute;left:46%;top:40%;transform:translate(-50%,-100%);text-align:center}
+.pin i{display:block;width:26px;height:26px;margin:8px auto 0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--acid);box-shadow:0 0 0 10px rgba(198,255,61,.15),0 0 0 22px rgba(198,255,61,.07)}
+.pin b{display:inline-block;background:var(--ink);color:#0e0f12;padding:8px 14px;border-radius:12px;font-size:14px}
+.map .open{position:absolute;left:22px;bottom:22px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;display:flex;flex-direction:column;gap:22px}
+.info .row small{display:block;color:var(--mut);font-size:13.5px;margin-bottom:3px}
+.info .row b{font-size:20px}
+.msg{display:flex;gap:10px;flex-wrap:wrap}
+.msg a{flex:1;min-width:110px;text-align:center;padding:14px;border-radius:16px;background:#262a33;font-weight:700;font-size:15px;transition:.2s}
+.msg a:hover{background:var(--acid);color:#0e0f12}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--acid)}
+.live.off i{background:var(--pink)}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140px);background:var(--acid);color:#0e0f12;font-weight:700;padding:16px 24px;border-radius:16px;transition:.35s;z-index:50;max-width:90vw;text-align:center;visibility:hidden}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.rev{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+@media(max-width:960px){
+.hero .wrap,.pk,.ti,.ct{grid-template-columns:1fr}
+.stage{height:440px;max-width:420px;margin:0 auto;width:100%}
+.grid{grid-template-columns:1fr 1fr}.c.big,.c.mid{grid-column:span 2}
+.rv{grid-template-columns:1fr}.links{display:none}
+section{padding:70px 0}
+}
+@media(max-width:520px){.ph{width:170px;height:350px}.sticker{left:110px}.facts{gap:22px}.grid{grid-template-columns:1fr}.c.big,.c.mid{grid-column:span 1}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#" class="logo"><i></i>Клик</a>
+<div class="links"><a href="#uslugi">Что делаем</a><a href="#podbor">Подбор</a><a href="#vykup">Выкуп</a><a href="#otzyvy">Отзывы</a><a href="#kontakty">Контакты</a></div>
+<a href="tel:+79515928135" class="btn">Позвонить</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<div class="tag"><b>●</b> Кемерово, проспект Ленина, 33а <span id="st1"></span></div>
+<h1>Новый телефон <em>в один клик.</em></h1>
+<p class="lead">Смартфоны, выкуп и обмен старого телефона, ремонт, стёкла и аксессуары. Подберём под ваш бюджет, перенесём данные и всё настроим прямо в магазине.</p>
+<div class="cta"><a href="#podbor" class="btn">Подобрать смартфон →</a><a href="#vykup" class="btn ghost">Оценить мой телефон</a></div>
+<div class="facts"><div><b>4.6★</b>208 оценок в 2ГИС</div><div><b>146</b>отзывов покупателей</div><div><b>10–21</b>каждый день</div></div>
+</div>
+<div class="stage">
+<div class="ph ph1"><div class="scr"><div class="clock" id="clk">10:00</div><div class="date" id="dt">Кемерово</div><div class="note"><b>Клик</b>Ваш новый телефон готов. Данные перенесены ✓</div></div></div>
+<div class="ph ph2"><div class="scr"><div class="clock">−₽</div><div class="date">старый телефон в зачёт</div><div class="note"><b>Оценка</b>Сдайте старый телефон и доплатите разницу</div></div></div>
+<div class="sticker">Перенос<br>данных<br>и настройка ✓</div>
+</div>
+</div></header>
+
+<div class="mq"><div>
+<span>Смартфоны</span><span class="a">✦</span><span>Выкуп телефонов</span><span class="a">✦</span><span>Обмен с доплатой</span><span class="a">✦</span><span>Ремонт</span><span class="a">✦</span><span>Защитные стёкла</span><span class="a">✦</span><span>Аксессуары</span><span class="a">✦</span><span>Аудиотехника</span><span class="a">✦</span>
+<span>Смартфоны</span><span class="a">✦</span><span>Выкуп телефонов</span><span class="a">✦</span><span>Обмен с доплатой</span><span class="a">✦</span><span>Ремонт</span><span class="a">✦</span><span>Защитные стёкла</span><span class="a">✦</span><span>Аксессуары</span><span class="a">✦</span><span>Аудиотехника</span><span class="a">✦</span>
+</div></div>
+
+<section id="uslugi"><div class="wrap">
+<div class="sh rev"><div><span class="k">Что делаем</span><h2>Всё про телефон в одном месте</h2></div><p>Пришли с одним вопросом, ушли с готовым решением: выбрали, оценили старый, поклеили стекло, перенесли контакты и фото.</p></div>
+<div class="grid">
+<div class="c big acid rev"><span class="num">01</span><div class="ic">📱</div><h3>Смартфоны</h3><p>iPhone, Samsung, Xiaomi и другие. Подскажем модель под задачи и бюджет, покажем вживую, сравним камеры и экраны.</p><a href="#podbor" class="more">Подобрать →</a></div>
+<div class="c big rev"><span class="num">02</span><div class="ic">💸</div><h3>Выкуп и обмен</h3><p>Принесите старый телефон, оценим при вас. Можно получить деньги сразу или зачесть сумму в новый.</p><a href="#vykup" class="more">Оценить →</a></div>
+<div class="c mid rev"><span class="num">03</span><div class="ic">🛠</div><h3>Ремонт</h3><p>Диагностика и ремонт телефонов: дисплей, аккумулятор, разъёмы, камера.</p></div>
+<div class="c mid rev"><span class="num">04</span><div class="ic">🛡</div><h3>Стёкла и плёнки</h3><p>Поклейка защитного стекла при вас, ровно и без пузырей.</p></div>
+<div class="c mid rev"><span class="num">05</span><div class="ic">🎧</div><h3>Аксессуары</h3><p>Чехлы, зарядки, кабели, наушники и аудиотехника в наличии.</p></div>
+</div>
+</div></section>
+
+<section id="podbor" class="pick"><div class="wrap pk">
+<div class="rev"><span class="k">Подбор за минуту</span><h2 class="u" style="font-size:clamp(30px,4.2vw,50px);font-weight:700">Скажите, что важно, а мы подберём телефон</h2><p style="color:var(--mut);margin-top:20px;max-width:460px">Выберите бюджет и что для вас главное. Заявка придёт консультанту, он подготовит 2–3 варианта к вашему приходу.</p>
+<div class="quote" style="margin-top:34px"><p>«Сотрудник мне помог подобрать телефон под мой бюджет.»</p><div class="who">Альберт Л., отзыв в 2ГИС</div></div>
+</div>
+<div class="panel rev">
+<label>Бюджет</label>
+<div class="budget" id="bv">до 30 000 ₽</div>
+<input type="range" id="bud" min="10000" max="150000" step="5000" value="30000">
+<div style="display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-bottom:26px"><span>10 000</span><span>150 000+</span></div>
+<label>Что важнее всего</label>
+<div class="chips" id="need"><span class="chip on">Камера</span><span class="chip">Батарея</span><span class="chip">Для игр</span><span class="chip">Большой экран</span><span class="chip">Компактный</span><span class="chip">Для ребёнка</span><span class="chip">Для родителей</span></div>
+<label>Платформа</label>
+<div class="chips" id="os"><span class="chip on">Без разницы</span><span class="chip">iPhone</span><span class="chip">Android</span></div>
+<div class="res" id="res"></div>
+<div class="form"><input id="ph1" placeholder="Ваш телефон для связи" inputmode="tel"><button class="btn" style="justify-content:center" onclick="send('ph1','Заявка на подбор отправлена. Консультант свяжется с вами.')">Отправить заявку на подбор</button></div>
+</div>
+</div></section>
+
+<section id="vykup"><div class="wrap">
+<div class="sh rev"><div><span class="k">Выкуп и обмен</span><h2>Старый телефон превращается в скидку</h2></div><p>Оцениваем честно и при вас. Покупатели пишут, что у нас выходит больше, чем в ломбарде.</p></div>
+<div class="ti">
+<div class="steps rev">
+<div class="st"><div><b>Опишите телефон</b><span>Модель, память и состояние в форме справа или в мессенджере.</span></div></div>
+<div class="st"><div><b>Получите предварительную оценку</b><span>Консультант ответит в рабочее время, 10:00–21:00.</span></div></div>
+<div class="st"><div><b>Приходите на Ленина, 33а</b><span>Проверим телефон, подтвердим сумму и сразу выплатим или зачтём в новый.</span></div></div>
+<div class="quote"><p>«Оценили телефон за хорошую сумму… берут телефоны за сумму больше, чем ломбард.»</p><div class="who">Вероника П., отзыв в 2ГИС</div></div>
+</div>
+<div class="panel rev">
+<label>Какой телефон хотите сдать</label>
+<div class="form" style="margin-top:0">
+<input id="model" placeholder="Например, iPhone 13, 128 ГБ">
+<select id="cond"><option>Состояние: как новый</option><option>Небольшие потёртости</option><option>Есть сколы или трещины</option><option>Не включается</option></select>
+<label style="margin:10px 0 0">Что хотите</label>
+<div class="chips" id="want" style="margin-bottom:6px"><span class="chip on">Обменять на новый</span><span class="chip">Продать за деньги</span></div>
+<input id="ph2" placeholder="Ваш телефон для связи" inputmode="tel">
+<button class="btn" style="justify-content:center" onclick="send('ph2','Заявка на оценку отправлена. Ответим в рабочее время.')">Узнать оценку</button>
+</div>
+<p style="color:var(--mut);font-size:13.5px;margin-top:16px">Точную сумму называем после осмотра в магазине.</p>
+</div>
+</div>
+</div></section>
+
+<section id="otzyvy" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap">
+<div class="sh rev"><div><span class="k">Отзывы</span><h2>Что говорят покупатели</h2></div>
+<div class="score"><b>4.6</b><span>208 оценок<br>146 отзывов в 2ГИС</span></div></div>
+<div class="rv">
+<div class="r rev"><div class="stars">★★★★★</div><p>Покупали S24, сделали хорошую скидку и помогли с переносом, однозначно рекомендую.</p><div class="n">Владислав К. <span>· 2ГИС, отзыв подтверждён</span></div></div>
+<div class="r rev"><div class="stars">★★★★★</div><p>Обновил телефон и хочу сказать огромное спасибо консультанту: грамотный, вежливый, с отличным чувством юмора и глубоким знанием техники.</p><div class="n">Азиз Ф. <span>· 2ГИС</span></div></div>
+<div class="r rev"><div class="stars">★★★★★</div><p>Обращалась за поклейкой стекла, обслужили быстро и вежливо. Хорошая площадь магазина, широкий ассортимент.</p><div class="n">Ирина Р. <span>· 2ГИС</span></div></div>
+</div>
+<div class="chipsline rev"><span>Отличный магазин</span><span>Большой выбор</span><span>Вежливый персонал</span><span>Приятные цены</span><span>Сделали быстро</span><span>Хорошо проконсультировали</span></div>
+</div></section>
+
+<section id="kontakty"><div class="wrap">
+<div class="sh rev"><div><span class="k">Контакты</span><h2>Заходите, покажем вживую</h2></div><p>Удобнее сначала написать? Ответим в мессенджере и отложим нужную модель.</p></div>
+<div class="ct">
+<div class="map rev"><div class="road"></div><div class="road2"></div><div class="pin"><b>Клик · Ленина, 33а</b><i></i></div><a class="btn open" href="https://2gis.ru/kemerovo/firm/70000001069030325" target="_blank" rel="noopener">Открыть в 2ГИС →</a></div>
+<div class="info rev">
+<div class="row"><small>Адрес</small><b>Кемерово, проспект Ленина, 33а</b></div>
+<div class="row"><small>Режим работы</small><b>Ежедневно 10:00–21:00</b><div style="margin-top:6px"><span class="live" id="st2"><i></i><span></span></span></div></div>
+<div class="row"><small>Телефон</small><b><a href="tel:+79515928135">+7 951 592-81-35</a></b></div>
+<div class="msg"><a href="https://t.me/klik_tsum" target="_blank" rel="noopener">Telegram</a><a href="https://wa.me/79515928135" target="_blank" rel="noopener">WhatsApp</a><a href="https://vk.ru/proklik42" target="_blank" rel="noopener">ВКонтакте</a></div>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap"><span>© Клик, Кемерово</span><span>Демо-версия сайта. Данные из открытого профиля в 2ГИС.</span></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+// Live clock and open/closed status in Kemerovo time (UTC+7)
+function kem(){const d=new Date();return new Date(d.getTime()+d.getTimezoneOffset()*60000+7*3600000)}
+function tick(){const k=kem();const hh=String(k.getHours()).padStart(2,'0'),mm=String(k.getMinutes()).padStart(2,'0');document.getElementById('clk').textContent=hh+':'+mm;
+const m=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];document.getElementById('dt').textContent=k.getDate()+' '+m[k.getMonth()]+', Кемерово';
+const open=k.getHours()>=10&&k.getHours()<21;const s2=document.getElementById('st2');s2.classList.toggle('off',!open);s2.querySelector('span').textContent=open?'Сейчас открыто, до 21:00':'Сейчас закрыто, откроемся в 10:00';
+document.getElementById('st1').textContent=open?'· открыто':'· закрыто'}
+tick();setInterval(tick,20000);
+// Chip groups: single choice except needs (multi)
+function chips(id,multi){document.querySelectorAll('#'+id+' .chip').forEach(c=>c.onclick=()=>{if(!multi)document.querySelectorAll('#'+id+' .chip').forEach(x=>x.classList.remove('on'));c.classList.toggle('on');if(multi&&!document.querySelector('#'+id+' .on'))c.classList.add('on');upd()})}
+chips('need',true);chips('os',false);chips('want',false);
+const bud=document.getElementById('bud');bud.oninput=upd;
+function fmt(n){return n.toLocaleString('ru-RU')}
+function upd(){const v=+bud.value;document.getElementById('bv').textContent=(v>=150000?'от ':'до ')+fmt(v)+' ₽';
+const needs=[...document.querySelectorAll('#need .on')].map(x=>x.textContent.toLowerCase());const os=document.querySelector('#os .on').textContent;
+let cls=v<=20000?'надёжный смартфон на каждый день':v<=45000?'сильный середнячок с хорошей камерой и батареей':v<=90000?'флагман прошлого года или новый субфлагман':'актуальный флагман';
+document.getElementById('res').innerHTML='Подберём: <b>'+cls+'</b>'+(os!=='Без разницы'?' на '+os:'')+', упор на '+needs.join(', ')+'.<small>Можно доплатить меньше: сдайте старый телефон в зачёт.</small>'}
+upd();
+// Demo form handler
+function send(id,t){const v=document.getElementById(id).value.replace(/\D/g,'');const el=document.getElementById('toast');el.textContent=v.length<10?'Укажите номер телефона, чтобы мы могли связаться':t+' (демо-версия)';el.classList.add('on');setTimeout(()=>el.classList.remove('on'),3200)}
+// Reveal on scroll
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
