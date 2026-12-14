@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Сибирия топ · активные туры из Иркутска</title>
+<meta name="description" content="Сибирия топ: активные и эстетик-туры из Иркутска. Пик Черского, Мунку-Сардык, Шумак, Чарские пески, Соболиные озёра, Алтай.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1512;--ink2:#14201b;--ink3:#1c2b25;--snow:#f2f4ef;--mute:#9fb0a7;--amber:#ff8a2b;--amber2:#ffb36b;--moss:#7fbf8a;--line:rgba(242,244,239,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--snow);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.u{font-family:Unbounded,sans-serif}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#1a0d02;font-weight:700;padding:16px 28px;border-radius:99px;font-size:15px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 14px 40px -10px rgba(255,138,43,.6)}
+.btn.ghost{background:rgba(242,244,239,.08);color:var(--snow);border:1px solid rgba(242,244,239,.3);backdrop-filter:blur(6px)}
+.btn.ghost:hover{border-color:var(--amber);box-shadow:none}
+.kick{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);font-weight:700}
+h2{font-family:Unbounded;font-weight:800;font-size:clamp(30px,4.4vw,54px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 16px}
+h2 em{font-style:normal;color:var(--amber)}
+.sub{color:var(--mute);max-width:560px}
+section{padding:96px 0;position:relative}
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.35s}
+header.s{background:rgba(13,21,18,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Unbounded;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo svg{width:34px;height:24px}
+nav{display:flex;gap:28px;font-size:14px;color:rgba(242,244,239,.75)}
+nav a:hover{color:var(--snow)}
+.hdc{display:flex;gap:10px;align-items:center}
+.hdc a.ph{font-weight:700;font-size:14px}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:flex-end;padding:0 0 70px;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,18,.35) 0%,rgba(13,21,18,.1) 35%,rgba(13,21,18,.85) 80%,var(--ink) 100%)}
+.hc{position:relative;width:100%}
+.alt{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(13,21,18,.55);backdrop-filter:blur(8px);border:1px solid var(--line);padding:8px 14px;border-radius:99px;margin-bottom:22px}
+.alt i{width:8px;height:8px;border-radius:50%;background:var(--moss);box-shadow:0 0 10px var(--moss)}
+h1{font-family:Unbounded;font-weight:800;font-size:clamp(44px,8vw,112px);line-height:.95;letter-spacing:-.035em;max-width:1000px}
+h1 em{font-style:normal;color:var(--amber)}
+.lead{font-size:19px;color:rgba(242,244,239,.85);max-width:600px;margin:24px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:56px}
+.stats div{background:rgba(13,21,18,.7);backdrop-filter:blur(10px);padding:22px 24px}
+.stats b{font-family:Unbounded;font-size:30px;display:block;line-height:1.1}
+.stats span{font-size:13px;color:var(--mute)}
+/* tours */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 26px}
+.filters button{background:var(--ink3);color:var(--snow);border:1px solid var(--line);padding:10px 18px;border-radius:99px;cursor:pointer;font-size:14px;transition:.2s}
+.filters button.on{background:var(--snow);color:var(--ink);font-weight:700}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tour{background:var(--ink2);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:.35s}
+.tour:hover{transform:translateY(-6px);border-color:rgba(255,138,43,.45)}
+.tour .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.tour .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tour:hover .ph img{transform:scale(1.06)}
+.tag{position:absolute;left:14px;top:14px;background:rgba(13,21,18,.75);backdrop-filter:blur(6px);padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700}
+.lvl{position:absolute;right:14px;top:14px;display:flex;gap:3px;background:rgba(13,21,18,.75);padding:8px 10px;border-radius:99px}
+.lvl i{width:6px;height:14px;border-radius:2px;background:rgba(242,244,239,.25)}
+.lvl i.f{background:var(--amber)}
+.tour .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tour h3{font-size:18px;line-height:1.3}
+.tour p{font-size:14px;color:var(--mute)}
+.tour .ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:14px}
+.tour .pr{font-family:Unbounded;font-size:20px;font-weight:700}
+.tour .pr small{font-family:Manrope;font-size:12px;color:var(--mute);font-weight:500;display:block}
+.tour button{background:transparent;border:1px solid rgba(242,244,239,.3);color:var(--snow);padding:10px 16px;border-radius:99px;cursor:pointer;font-weight:600;font-size:13px;transition:.2s}
+.tour button:hover{background:var(--amber);border-color:var(--amber);color:#1a0d02}
+.tour.hide{display:none}
+/* picker */
+.pick{background:var(--ink2);border-block:1px solid var(--line)}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.q{background:var(--ink3);border:1px solid var(--line);border-radius:28px;padding:30px}
+.q h3{font-size:15px;color:var(--mute);font-weight:600;margin:0 0 12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.opts button{background:var(--ink);color:var(--snow);border:1px solid var(--line);padding:10px 16px;border-radius:14px;cursor:pointer;font-size:14px;transition:.2s}
+.opts button.on{background:var(--amber);border-color:var(--amber);color:#1a0d02;font-weight:700}
+.res{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:4/3;border:1px solid var(--line)}
+.res img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.res .rc{position:absolute;inset:auto 16px 16px 16px;background:rgba(13,21,18,.8);backdrop-filter:blur(10px);border-radius:20px;padding:18px 20px}
+.res .rc small{color:var(--amber);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.res .rc b{display:block;font-family:Unbounded;font-size:20px;margin:6px 0 2px}
+.res .rc span{color:var(--mute);font-size:14px}
+/* steps */
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.st{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:24px}
+.st .n{font-family:Unbounded;font-size:42px;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--amber);line-height:1}
+.st h3{font-size:17px;margin:14px 0 6px}
+.st p{color:var(--mute);font-size:14px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:34px}
+.gal figure{border-radius:20px;overflow:hidden;position:relative}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(4){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.gal figure:hover img{transform:scale(1.05)}
+/* reviews */
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.rv{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.rv .s{color:var(--amber);letter-spacing:3px}
+.rv p{font-size:15px}
+.rv .w{margin-top:auto;font-size:13px;color:var(--mute)}
+.rv .w b{color:var(--snow);margin-right:8px}
+/* book */
+.bk{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.form{background:var(--ink2);border:1px solid var(--line);border-radius:28px;padding:30px;display:grid;gap:12px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form input,.form select{background:var(--ink3);border:1px solid var(--line);color:var(--snow);border-radius:14px;padding:14px;width:100%}
+.sum{font-size:14px;color:var(--mute);min-height:20px}
+.sum b{color:var(--amber)}
+.ct{background:var(--ink2);border:1px solid var(--line);border-radius:28px;padding:30px;display:grid;gap:16px;align-content:start}
+.ct .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;font-size:15px}
+.ct .row span{color:var(--mute)}
+.msg{display:flex;gap:10px;flex-wrap:wrap}
+.msg a{flex:1;min-width:110px;text-align:center;background:var(--ink3);border:1px solid var(--line);padding:12px;border-radius:14px;font-weight:600;font-size:14px;transition:.2s}
+.msg a:hover{border-color:var(--amber)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--amber);color:#1a0d02;padding:14px 22px;border-radius:14px;font-weight:700;font-size:14px;opacity:0;visibility:hidden;transition:.3s;z-index:70;max-width:90vw;text-align:center}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.rvl{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rvl.in{opacity:1;transform:none}
+@media(max-width:980px){.tg,.rg{grid-template-columns:1fr 1fr}.pg,.bk{grid-template-columns:1fr}.sg{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}nav{display:none}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.tg,.rg,.sg{grid-template-columns:1fr}.hdc a.ph{display:none}.r2{grid-template-columns:1fr}section{padding:70px 0}.gal{grid-auto-rows:160px}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap hd">
+<a class="logo" href="#top"><svg viewBox="0 0 34 24" fill="none"><path d="M1 23 12 5l6 9 4-6 11 15z" fill="#ff8a2b"/><path d="M12 5l3 4.6-3 1.6-3-1.7z" fill="#f2f4ef"/></svg>СИБИРИЯ ТОП</a>
+<nav><a href="#tours">Туры</a><a href="#pick">Подбор</a><a href="#how">Как проходит</a><a href="#reviews">Отзывы</a><a href="#book">Запись</a></nav>
+<div class="hdc"><a class="ph" href="tel:+79994200444">+7 999 420-04-44</a><a class="btn" href="#book" style="padding:11px 18px;font-size:14px">Записаться</a></div>
+</div></header>
+
+<section class="hero" id="top">
+<div class="bg"><img src="img/hero.webp" alt="Восхождение"></div>
+<div class="wrap hc">
+<div class="alt"><i></i>Иркутск · туры по Сибири, Монголии и не только</div>
+<h1>Горы Сибири<br>с теми, кто <em>ходит туда годами</em></h1>
+<p class="lead">Активные и эстетик-туры из Иркутска: пик Черского, Мунку-Сардык, Шумак, Чарские пески. Заброска, снаряжение и инструкторы, которые помогут новичку дойти до вершины.</p>
+<div class="cta"><a class="btn" href="#tours">Выбрать тур</a><a class="btn ghost" href="#pick">Подобрать под мой уровень</a></div>
+<div class="stats">
+<div><b>4,5</b><span>87 оценок в 2ГИС</span></div>
+<div><b>13</b><span>маршрутов в сезоне</span></div>
+<div><b>3491 м</b><span>самая высокая точка, Мунку-Сардык</span></div>
+<div><b>от 12 500 ₽</b><span>стоимость тура</span></div>
+</div>
+</div>
+</section>
+
+<section id="tours"><div class="wrap">
+<div class="kick">Маршруты</div>
+<h2>Куда идём <em>в этом сезоне</em></h2>
+<p class="sub">Цены из нашего прайса. Точные даты выездов уточняйте при записи, группы собираются заранее.</p>
+<div class="filters" id="flt"><button class="on" data-f="all">Все туры</button><button data-f="act">Активные</button><button data-f="est">Эстетик</button><button data-f="win">Зимние</button><button data-f="far">Дальние</button></div>
+<div class="tg" id="tg">
+<article class="tour rvl" data-c="win act"><div class="ph"><img src="img/cherskiy.webp" alt="Черского" loading="lazy"><span class="tag">Новый год</span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span></div><div class="bd"><h3>Новый год на Черского</h3><p>Встречаем праздник у подножия хребта Хамар-Дабан, на метеостанции, в тепле и с видом на горы.</p><div class="ft"><div class="pr">25 000 ₽<small>за человека</small></div><button data-t="Новый год на Черского">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="win act"><div class="ph"><img src="img/trail.webp" alt="Рождество" loading="lazy"><span class="tag">Рождество</span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span></div><div class="bd"><h3>Рождество на Черского</h3><p>Зимний выезд на пик Черского: снежная тропа, горячий чай на метеостанции и рассвет на вершине.</p><div class="ft"><div class="pr">20 000 ₽<small>за человека</small></div><button data-t="Рождество на Черского">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act far"><div class="ph"><img src="img/munku.webp" alt="Мунку-Сардык" loading="lazy"><span class="tag">3491 м</span><span class="lvl"><i class="f"></i><i class="f"></i><i class="f"></i></span></div><div class="bd"><h3>Мунку-Сардык, восхождение со стороны России</h3><p>Классическая программа на высшую точку Восточного Саяна. Для тех, кто готов к настоящей горе.</p><div class="ft"><div class="pr">30 000 ₽<small>за человека</small></div><button data-t="Мунку-Сардык (Россия)">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act far"><div class="ph"><img src="img/group.webp" alt="Монголия" loading="lazy"><span class="tag">Монголия</span><span class="lvl"><i class="f"></i><i class="f"></i><i class="f"></i></span></div><div class="bd"><h3>Мунку-Сардык из Монголии</h3><p>Восхождение на 3491 м с монгольской стороны: другой маршрут, другие виды, тот же пик.</p><div class="ft"><div class="pr">27 500 ₽<small>за человека</small></div><button data-t="Мунку-Сардык (Монголия)">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act"><div class="ph"><img src="img/shumak.webp" alt="Шумак" loading="lazy"><span class="tag">Шумак</span><span class="lvl"><i class="f"></i><i class="f"></i><i class="f"></i></span></div><div class="bd"><h3>Активный тур на Шумак</h3><p>Долина минеральных источников в Восточных Саянах. Перевалы, горные реки и купание в горячих источниках.</p><div class="ft"><div class="pr">37 000 ₽<small>за человека</small></div><button data-t="Шумак">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act"><div class="ph"><img src="img/bosan.webp" alt="Босан" loading="lazy"><span class="tag">Хамар-Дабан</span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span></div><div class="bd"><h3>Пик Босан и Босанские столбы</h3><p>Скальные останцы над тайгой и вид на Байкал с вершины. Насыщенный маршрут без лишней техники.</p><div class="ft"><div class="pr">30 000 ₽<small>за человека</small></div><button data-t="Пик Босан">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act"><div class="ph"><img src="img/sobol.webp" alt="Соболиные озера" loading="lazy"><span class="tag">Озёра</span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span></div><div class="bd"><h3>Соболиные озёра</h3><p>Ночёвка в палатках у горного озера, лунная дорожка и тишина, ради которой сюда и едут.</p><div class="ft"><div class="pr">20 000 ₽<small>за человека</small></div><button data-t="Соболиные озёра">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="act"><div class="ph"><img src="img/granat.webp" alt="Гранатовый маршрут" loading="lazy"><span class="tag">Гранатовый</span><span class="lvl"><i class="f"></i><i></i><i></i></span></div><div class="bd"><h3>Гранатовый маршрут</h3><p>Осенняя тайга, золотые лиственницы и скальные площадки над водой. Хороший первый поход.</p><div class="ft"><div class="pr">18 000 ₽<small>за человека</small></div><button data-t="Гранатовый маршрут">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="est far"><div class="ph"><img src="img/chara.webp" alt="Чарские пески" loading="lazy"><span class="tag">Эстетик-тур</span><span class="lvl"><i class="f"></i><i></i><i></i></span></div><div class="bd"><h3>Чарские пески</h3><p>Настоящая пустыня посреди северной тайги. Красивые кадры гарантированы, нагрузка лёгкая.</p><div class="ft"><div class="pr">25 000 ₽<small>за человека</small></div><button data-t="Чарские пески">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="est"><div class="ph"><img src="img/ulyabor.webp" alt="Улябор" loading="lazy"><span class="tag">Эстетик-тур</span><span class="lvl"><i class="f"></i><i></i><i></i></span></div><div class="bd"><h3>Улябор и озеро Серебряное</h3><p>Озеро цвета серебра и мягкий маршрут: для тех, кто хочет красоты и фото, а не рекордов.</p><div class="ft"><div class="pr">15 500 ₽<small>за человека</small></div><button data-t="Улябор и Серебряное">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="est"><div class="ph"><img src="img/fall.webp" alt="Пик Улябор" loading="lazy"><span class="tag">Эстетик-тур</span><span class="lvl"><i class="f"></i><i></i><i></i></span></div><div class="bd"><h3>Эстетик-тур на пик Улябор</h3><p>Короткий красивый выезд на выходные: водопады, скалы и вершина без серьёзной подготовки.</p><div class="ft"><div class="pr">12 500 ₽<small>за человека</small></div><button data-t="Пик Улябор">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="far act"><div class="ph"><img src="img/altai.webp" alt="Алтай" loading="lazy"><span class="tag">Алтай</span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span></div><div class="bd"><h3>Алтай</h3><p>Большое путешествие: долины, бирюзовые реки и перевалы. Логистику и жильё берём на себя.</p><div class="ft"><div class="pr">55 000 ₽<small>за человека</small></div><button data-t="Алтай">Хочу</button></div></div></article>
+<article class="tour rvl" data-c="far est"><div class="ph"><img src="img/tent.webp" alt="Бали" loading="lazy"><span class="tag">Бали</span><span class="lvl"><i class="f"></i><i></i><i></i></span></div><div class="bd"><h3>Бали</h3><p>Вулканы, рассветы и океан. Тот же подход, что и в Сибири: маленькая группа и всё продумано.</p><div class="ft"><div class="pr">139 000 ₽<small>за человека</small></div><button data-t="Бали">Хочу</button></div></div></article>
+</div>
+</div></section>
+
+<section class="pick" id="pick"><div class="wrap pg">
+<div>
+<div class="kick">Подбор тура</div>
+<h2>Не знаете, <em>с чего начать?</em></h2>
+<p class="sub" style="margin-bottom:26px">Ответьте на два вопроса, подскажем маршрут под вашу подготовку. Новичкам здесь рады: инструкторы помогают со снаряжением и техникой.</p>
+<div class="q">
+<h3>Ваш опыт в горах</h3>
+<div class="opts" id="qa"><button data-v="0" class="on">Никогда не ходил(а)</button><button data-v="1">Пара походов</button><button data-v="2">Хожу регулярно</button></div>
+<h3>Что хочется</h3>
+<div class="opts" id="qb"><button data-v="e" class="on">Красивые виды и фото</button><button data-v="a">Вершина и нагрузка</button><button data-v="w">Зимнее приключение</button></div>
+</div>
+</div>
+<div class="res rvl"><img id="rimg" src="img/ulyabor.webp" alt=""><div class="rc"><small>Вам подойдёт</small><b id="rname">Улябор и озеро Серебряное</b><span id="rtxt">Мягкий маршрут, озеро и лучшие кадры. 15 500 ₽</span></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="kick">Как проходит тур</div>
+<h2>От заявки <em>до вершины</em></h2>
+<div class="sg">
+<div class="st rvl"><div class="n">01</div><h3>Заявка</h3><p>Выбираете маршрут, мы пишем в Telegram или WhatsApp, рассказываем детали и собираем группу.</p></div>
+<div class="st rvl"><div class="n">02</div><h3>Подготовка</h3><p>Присылаем список вещей. Чего нет, можно взять в нашем прокате снаряжения.</p></div>
+<div class="st rvl"><div class="n">03</div><h3>Заброска</h3><p>Встречаем в Иркутске и везём к началу маршрута. Инструктаж по безопасности на старте.</p></div>
+<div class="st rvl"><div class="n">04</div><h3>Маршрут</h3><p>Инструкторы рядом всю дорогу: помогут с палками, рюкзаком и темпом. Фото с тура в подарок.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="kick">Кадры с маршрутов</div>
+<h2>Так выглядит <em>наш выходной</em></h2>
+<div class="gal">
+<figure class="rvl"><img src="img/hero.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/sobol.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/munku.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/granat.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/tent.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/altai.webp" alt="" loading="lazy"></figure>
+<figure class="rvl"><img src="img/bosan.webp" alt="" loading="lazy"></figure>
+</div>
+</div></section>
+
+<section id="reviews" style="background:var(--ink2);border-block:1px solid var(--line)"><div class="wrap">
+<div class="kick">Отзывы из 2ГИС</div>
+<h2>Говорят <em>те, кто дошёл</em></h2>
+<div class="rg">
+<div class="rv rvl"><div class="s">★★★★★</div><p>Ходила с ребятами на пик Черского в августе и до сих пор вспоминаю этот двухдневный тур. Быстро доставили к месту, инструкторы провели технику безопасности и помогли новичкам со снаряжением.</p><div class="w"><b>Виолетта</b>январь 2026</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Хожу в горы больше 10 лет, три из них с гидом Сибирия Топ. Люблю эту команду за атмосферу и за то, как всё организовано.</p><div class="w"><b>Цвет</b>август 2025</div></div>
+<div class="rv rvl"><div class="s">★★★★★</div><p>Только вернулись из замечательной поездки в Териберку, получили массу впечатлений! Спасибо большое Екатерине за организацию и заботу.</p><div class="w"><b>Аюна</b>ноябрь 2026</div></div>
+</div>
+</div></section>
+
+<section id="book"><div class="wrap">
+<div class="kick">Запись</div>
+<h2>Забронировать <em>место в группе</em></h2>
+<div class="bk">
+<form class="form rvl" id="bf">
+<select id="bt"></select>
+<div class="r2"><select id="bp"><option value="1">1 человек</option><option value="2" selected>2 человека</option><option value="3">3 человека</option><option value="4">4 человека</option><option value="5">5+ человек</option></select><select><option>Нужен прокат снаряжения</option><option>Своё снаряжение</option><option>Пока не знаю</option></select></div>
+<div class="r2"><input required placeholder="Ваше имя"><input required type="tel" placeholder="Телефон или ник в Telegram"></div>
+<div class="sum" id="sum"></div>
+<button class="btn" style="justify-content:center">Отправить заявку</button>
+</form>
+<div class="ct rvl">
+<div class="row"><span>Адрес</span><b>Иркутск, Литвинова, 20 ст10<br><small style="font-weight:500;color:var(--mute)">офис 4.1, 2 этаж</small></b></div>
+<div class="row"><span>Часы работы</span><b>ежедневно 9:00 – 17:00</b></div>
+<div class="row"><span>Телефон</span><a href="tel:+79994200444"><b>+7 999 420-04-44</b></a></div>
+<div class="msg"><a href="https://t.me/syberiatopclub">Telegram</a><a href="https://wa.me/79994200444">WhatsApp</a><a href="https://vk.ru/syberia_top">ВКонтакте</a></div>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap"><span>© Сибирия топ · активные туры · Иркутск</span><span>Демо-версия сайта</span></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('s',scrollY>30)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rvl').forEach(function(el){io.observe(el)});
+var tours=[].slice.call(document.querySelectorAll('.tour'));
+document.getElementById('flt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;tours.forEach(function(t){t.classList.toggle('hide',f!=='all'&&t.dataset.c.indexOf(f)<0)})});
+var P={};tours.forEach(function(t){var n=t.querySelector('button').dataset.t;P[n]=parseInt(t.querySelector('.pr').textContent.replace(/\D/g,''),10)});
+var bt=document.getElementById('bt');Object.keys(P).forEach(function(n){var o=document.createElement('option');o.textContent=n;bt.appendChild(o)});
+function sum(){var p=+document.getElementById('bp').value;var v=P[bt.value]*p;document.getElementById('sum').innerHTML='Ориентир: <b>'+v.toLocaleString('ru-RU')+' ₽</b> за '+p+(p>4?'+ чел.':' чел.')+', точную сумму назовём при записи'}
+bt.addEventListener('change',sum);document.getElementById('bp').addEventListener('change',sum);sum();
+tours.forEach(function(t){t.querySelector('button').addEventListener('click',function(){bt.value=this.dataset.t;sum();document.getElementById('book').scrollIntoView({behavior:'smooth'})})});
+var R={'0e':['ulyabor','Улябор и озеро Серебряное','Мягкий маршрут, озеро и лучшие кадры. 15 500 ₽'],'0a':['fall','Эстетик-тур на пик Улябор','Первая вершина без серьёзной подготовки. 12 500 ₽'],'0w':['trail','Рождество на Черского','Зимняя сказка с тёплой метеостанцией. 20 000 ₽'],'1e':['chara','Чарские пески','Пустыня посреди тайги, лёгкая нагрузка. 25 000 ₽'],'1a':['granat','Гранатовый маршрут','Хороший шаг вперёд после первых походов. 18 000 ₽'],'1w':['cherskiy','Новый год на Черского','Праздник в горах с группой. 25 000 ₽'],'2e':['altai','Алтай','Большое путешествие по долинам и перевалам. 55 000 ₽'],'2a':['munku','Мунку-Сардык','3491 м, высшая точка Восточного Саяна. 30 000 ₽'],'2w':['cherskiy','Новый год на Черского','Зимний пик и праздник на высоте. 25 000 ₽']};
+var a='0',b='e';function upd(){var r=R[a+b];var im=document.getElementById('rimg');im.style.opacity=0;setTimeout(function(){im.src='img/'+r[0]+'.webp';im.style.opacity=1},200);document.getElementById('rname').textContent=r[1];document.getElementById('rtxt').textContent=r[2]}
+function grp(id,cb){document.getElementById(id).addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;[].forEach.call(this.children,function(y){y.classList.toggle('on',y===x)});cb(x.dataset.v);upd()})}
+grp('qa',function(v){a=v});grp('qb',function(v){b=v});
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},3000)}
+document.getElementById('bf').addEventListener('submit',function(e){e.preventDefault();toast('Это демо-версия: на рабочем сайте заявка сразу придёт вам в Telegram');this.reset();sum()});
+</script>
+</body></html>
