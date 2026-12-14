@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CanFix — ремонт телефонов, ноутбуков и ПК в Калининграде</title>
+<meta name="description" content="Сервисный центр CanFix, Калининград, Батальная 100. Ремонт телефонов, планшетов, ПК, ноутбуков и приставок за 3-5 часов. Диагностика бесплатно. Гарантия до 3 месяцев.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f12;--bg2:#13161b;--card:#181c22;--line:#262b33;--txt:#eef1f5;--mut:#8b94a3;--acc:#ff6a1a;--acc2:#ffb020;--ok:#3ddc97}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Onest,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.mono{font-family:'JetBrains Mono',monospace}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(28px,4vw,46px);margin-bottom:14px}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 12px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+.lead{color:var(--mut);font-size:17px;max-width:620px}
+section{padding:96px 0}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+nav.s{background:rgba(13,15,18,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.03em}
+.logo b{color:var(--acc)}
+.nl{display:flex;gap:26px;font-size:14px;color:var(--mut)}
+.nl a:hover{color:var(--txt)}
+@media(max-width:880px){.nl{display:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:12px;font:700 15px Onest;cursor:pointer;border:0;transition:.2s}
+.btn-a{background:var(--acc);color:#fff;box-shadow:0 10px 30px -10px rgba(255,106,26,.7)}
+.btn-a:hover{transform:translateY(-2px);background:#ff7d36}
+.btn-o{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.02)}
+.btn-o:hover{border-color:var(--acc)}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 70%)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(38px,6vw,74px);margin-bottom:22px}
+.hero h1 span{color:var(--acc)}
+.hero p{font-size:19px;color:#c6ccd6;max-width:540px;margin-bottom:32px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chip{padding:9px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:var(--bg2)}
+.chip b{color:var(--ok)}
+.hv{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;border:1px solid var(--line)}
+.hv img{width:100%;height:100%;object-fit:cover}
+.hv .st{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(13,15,18,.85);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:14px}
+.st .bar{height:6px;background:var(--line);border-radius:6px;margin-top:10px;overflow:hidden}
+.st .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));animation:ld 3.2s ease forwards}
+@keyframes ld{to{width:86%}}
+.st .mono{color:var(--ok);font-size:12px}
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.sg{display:grid;grid-template-columns:repeat(4,1fr)}
+@media(max-width:760px){.sg{grid-template-columns:repeat(2,1fr)}}
+.sg div{padding:34px 22px;border-right:1px solid var(--line)}
+.sg div:last-child{border-right:0}
+.sg b{font-size:40px;font-weight:800;display:block;letter-spacing:-.03em}
+.sg b em{font-style:normal;color:var(--acc)}
+.sg span{color:var(--mut);font-size:14px}
+/* services */
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:900px){.sv{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.sv{grid-template-columns:1fr}}
+.s{padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);transition:.25s;position:relative;overflow:hidden}
+.s:hover{border-color:var(--acc);transform:translateY(-4px)}
+.s .ic{font-size:30px;margin-bottom:18px}
+.s h3{font-size:20px;margin-bottom:8px}
+.s p{color:var(--mut);font-size:14px;margin-bottom:18px}
+.s .pr{font:600 18px 'JetBrains Mono',monospace;color:var(--acc2)}
+.note{margin-top:18px;color:var(--mut);font-size:13px}
+/* calc */
+.calc{background:var(--bg2)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+.box{padding:32px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.lbl{font:600 12px 'JetBrains Mono',monospace;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin:4px 0 12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.opts button{padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--txt);font:500 14px Onest;cursor:pointer;transition:.2s}
+.opts button.on{border-color:var(--acc);background:rgba(255,106,26,.12);color:var(--acc)}
+.out{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px dashed var(--line);padding-top:22px;margin-top:6px;gap:16px;flex-wrap:wrap}
+.out .big{font:800 44px Onest;letter-spacing:-.03em;color:var(--acc)}
+.out small{display:block;color:var(--mut);font-size:13px}
+.out .time{font:600 15px 'JetBrains Mono',monospace;color:var(--ok)}
+/* pc */
+.pcg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:900px){.pcg{grid-template-columns:1fr}}
+.pcimgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pcimgs img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.pcimgs img:last-child{margin-top:40px}
+.list{display:grid;gap:12px;margin:26px 0}
+.list div{display:flex;gap:12px;font-size:16px}
+.list div:before{content:"→";color:var(--acc);font-weight:800}
+.quote{padding:20px 22px;border-left:3px solid var(--acc);background:var(--card);border-radius:0 14px 14px 0;font-size:15px;color:#c6ccd6;margin-bottom:26px}
+.quote b{display:block;margin-top:8px;font-size:13px;color:var(--mut);font-weight:500}
+/* steps */
+.steps{background:var(--bg2)}
+.stg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+@media(max-width:900px){.stg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.stg{grid-template-columns:1fr}}
+.stp{padding:26px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.stp .n{font:600 13px 'JetBrains Mono',monospace;color:var(--acc);margin-bottom:22px}
+.stp h3{font-size:18px;margin-bottom:8px}
+.stp p{color:var(--mut);font-size:14px}
+/* gallery */
+.gg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px;margin-top:40px}
+.gg div{border-radius:18px;overflow:hidden;position:relative;cursor:zoom-in;border:1px solid var(--line)}
+.gg img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gg div:hover img{transform:scale(1.06)}
+.gg span{position:absolute;left:12px;bottom:12px;background:rgba(13,15,18,.85);padding:6px 10px;border-radius:8px;font:600 12px 'JetBrains Mono',monospace}
+.gg .w{grid-column:span 2}
+.gg .t{grid-row:span 2}
+@media(max-width:760px){.gg{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;display:none;place-items:center;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-width:92vw;max-height:88vh;border-radius:14px}
+/* reviews */
+.rv{background:var(--bg2)}
+.rt{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.sc{display:flex;align-items:center;gap:14px;padding:14px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.sc b{font-size:36px;font-weight:800;color:var(--acc2)}
+.sc span{font-size:13px;color:var(--mut);line-height:1.4}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+@media(max-width:760px){.rg{grid-template-columns:1fr}}
+.r{padding:26px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.r .stars{color:var(--acc2);letter-spacing:3px;margin-bottom:12px}
+.r p{font-size:15px;margin-bottom:16px}
+.r .who{font-size:14px;font-weight:600}
+.r .who span{display:block;color:var(--mut);font-size:12px;font-weight:400}
+/* contact */
+.kg{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media(max-width:900px){.kg{grid-template-columns:1fr}}
+form{padding:32px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:grid;gap:12px}
+input,select,textarea{width:100%;padding:15px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:15px Onest;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+.ok{display:none;text-align:center;padding:30px 10px}
+.ok.on{display:block}
+.ok b{display:block;font-size:22px;color:var(--ok);margin-bottom:8px}
+.ct{display:grid;gap:12px;margin-top:26px}
+.ct a,.ct div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);transition:.2s}
+.ct a:hover{border-color:var(--acc)}
+.ct i{font-style:normal;width:38px;height:38px;border-radius:10px;background:rgba(255,106,26,.12);color:var(--acc);display:grid;place-items:center;flex:none}
+.ct span{display:block;color:var(--mut);font-size:13px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:16px;background:var(--acc);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(255,106,26,.8)}
+.rev{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+<a href="#" class="logo">Can<b>Fix</b></a>
+<div class="nl"><a href="#services">Услуги</a><a href="#calc">Расчёт</a><a href="#pc">Сборка ПК</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></div>
+<a href="#contact" class="btn btn-a" style="padding:11px 18px;font-size:14px">Оставить заявку</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hg">
+<div>
+<span class="tag">Сервисный центр · Калининград</span>
+<h1>Починим за <span>3–5 часов.</span><br>Утром сдали — вечером забрали</h1>
+<p>Телефоны, планшеты, ноутбуки, ПК и игровые приставки. Диагностика бесплатно, гарантия на ремонт до 3 месяцев.</p>
+<div class="row"><a href="#calc" class="btn btn-a">Узнать цену ремонта →</a><a href="https://t.me/kantfix" target="_blank" class="btn btn-o">Написать в Telegram</a></div>
+<div class="chips"><div class="chip"><b>●</b> Диагностика 0 ₽</div><div class="chip">Гарантия 1–3 мес</div><div class="chip">Батальная, 100</div></div>
+</div>
+<div class="hv rev"><img src="img/iphone.webp" alt="Ремонт iPhone в CanFix"><div class="st"><div style="display:flex;justify-content:space-between"><span>iPhone · замена стекла и АКБ</span><span class="mono">В РАБОТЕ</span></div><div class="bar"><i></i></div></div></div>
+</div></header>
+
+<div class="stats"><div class="wrap sg">
+<div><b>5000<em>+</em></b><span>обслуженных устройств</span></div>
+<div><b>8 <em>лет</em></b><span>опыта ремонта</span></div>
+<div><b>3–5 <em>ч</em></b><span>среднее время ремонта</span></div>
+<div><b>4.7<em>★</em></b><span>379 оценок в 2ГИС</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<span class="tag">Услуги и цены</span>
+<h2 class="rev">Ремонтируем всё, что включается</h2>
+<p class="lead rev">Честная цена после бесплатной диагностики. Ничего не делаем без вашего согласия.</p>
+<div class="sv">
+<div class="s rev"><div class="ic">🔍</div><h3>Диагностика</h3><p>Найдём причину поломки и назовём точную стоимость до начала работ.</p><div class="pr">от 0 ₽</div></div>
+<div class="s rev"><div class="ic">📱</div><h3>Ремонт телефонов</h3><p>Стекло, дисплей, аккумулятор, задняя крышка, разъёмы, после воды.</p><div class="pr">от 1 500 ₽</div></div>
+<div class="s rev"><div class="ic">💻</div><h3>ПК и ноутбуки</h3><p>Чистка, замена термопасты, ремонт плат, апгрейд, восстановление данных.</p><div class="pr">от 1 800 ₽</div></div>
+<div class="s rev"><div class="ic">📟</div><h3>Планшеты</h3><p>Восстановим после падения: экран, корпус, зарядка, батарея.</p><div class="pr">от 1 500 ₽</div></div>
+<div class="s rev"><div class="ic">🎮</div><h3>Игровые приставки</h3><p>PlayStation, Xbox, Nintendo: перегрев, HDMI, приводы, джойстики.</p><div class="pr">от 1 500 ₽</div></div>
+<div class="s rev"><div class="ic">⚙️</div><h3>Установка и настройка ПО</h3><p>Windows, драйверы, программы, перенос данных, настройка под задачи.</p><div class="pr">от 1 000 ₽</div></div>
+</div>
+<div class="note">Цены указаны без учёта стоимости деталей и могут меняться в зависимости от модели.</div>
+</div></section>
+
+<section class="calc" id="calc"><div class="wrap cg">
+<div class="rev">
+<span class="tag">Быстрый расчёт</span>
+<h2>Сколько стоит ваш ремонт?</h2>
+<p class="lead">Выберите устройство и проблему — покажем ориентир по цене и сроку. Точную сумму мастер назовёт после бесплатной диагностики.</p>
+</div>
+<div class="box rev">
+<div class="lbl">01 · Устройство</div>
+<div class="opts" id="dev">
+<button class="on" data-p="1500">Телефон</button><button data-p="1500">Планшет</button><button data-p="1800">Ноутбук / ПК</button><button data-p="1500">Приставка</button>
+</div>
+<div class="lbl">02 · Что случилось</div>
+<div class="opts" id="prb">
+<button class="on" data-k="1" data-t="3–5 часов">Разбит экран</button><button data-k="1" data-t="1–3 часа">Не держит батарея</button><button data-k="1" data-t="от 1 дня">Попала вода</button><button data-k="1" data-t="3–5 часов">Не заряжается</button><button data-k="1" data-t="2–4 часа">Греется / шумит</button><button data-k="0" data-t="15–30 минут">Не знаю, нужна диагностика</button>
+</div>
+<div class="out"><div><small>Работа, ориентир</small><div class="big" id="sum">от 1 500 ₽</div></div><div style="text-align:right"><small>Срок</small><div class="time" id="tm">3–5 часов</div></div></div>
+<a href="#contact" class="btn btn-a" style="width:100%;justify-content:center;margin-top:20px">Записаться на ремонт</a>
+</div>
+</div></section>
+
+<section id="pc"><div class="wrap pcg">
+<div class="pcimgs rev"><img src="img/pc.webp" alt="Игровой ПК сборка" loading="lazy"><img src="img/setup.webp" alt="Готовое рабочее место" loading="lazy"></div>
+<div class="rev">
+<span class="tag">Сборка игровых ПК</span>
+<h2>Соберём компьютер мечты</h2>
+<p class="lead">Подберём конфигурацию под ваши игры и бюджет, соберём, настроим и протестируем. Без переплат за ненужное.</p>
+<div class="list"><div>Подбор комплектующих под задачи и бюджет</div><div>Аккуратная сборка, кабель-менеджмент, подсветка</div><div>Установка системы, драйверов и тест под нагрузкой</div><div>Апгрейд и чистка уже имеющегося ПК</div></div>
+<div class="quote">«Учли все пожелания по сборке, помогли подобрать мощную конфигурацию, сделали быстро и по адекватной цене. Компьютер получился именно таким, каким я его представлял.»<b>— Хазыр, отзыв в 2ГИС</b></div>
+<a href="#contact" class="btn btn-a">Обсудить сборку</a>
+</div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+<span class="tag">Как мы работаем</span>
+<h2 class="rev">Прозрачно на каждом шаге</h2>
+<div class="stg">
+<div class="stp rev"><div class="n">01</div><h3>Диагностика</h3><p>Бесплатно находим причину, обычно за 15–30 минут.</p></div>
+<div class="stp rev"><div class="n">02</div><h3>Согласование</h3><p>Называем точную цену и срок. Без вашего «да» ничего не делаем.</p></div>
+<div class="stp rev"><div class="n">03</div><h3>Ремонт</h3><p>В среднем 3–5 часов. Сообщим, когда будет готово.</p></div>
+<div class="stp rev"><div class="n">04</div><h3>Гарантия</h3><p>От 1 до 3 месяцев на все виды работ.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<span class="tag">Наши работы</span>
+<h2 class="rev">Было — стало</h2>
+<div class="gg">
+<div class="t rev"><img src="img/broken.webp" alt="" loading="lazy"><span>до ремонта</span></div>
+<div class="w rev"><img src="img/board.webp" alt="" loading="lazy"><span>ремонт платы ноутбука</span></div>
+<div class="t rev"><img src="img/back.webp" alt="" loading="lazy"><span>замена задней крышки</span></div>
+<div class="rev"><img src="img/laptop.webp" alt="" loading="lazy"><span>чистка и термопаста</span></div>
+<div class="rev"><img src="img/cracked.webp" alt="" loading="lazy"><span>разбитое стекло</span></div>
+</div>
+</div></section>
+
+<section class="rv" id="reviews"><div class="wrap">
+<div class="rt"><div><span class="tag">Отзывы из 2ГИС</span><h2 class="rev">370 человек уже написали</h2></div><div class="sc rev"><b>4.7</b><span>★★★★★<br>379 оценок в 2ГИС</span></div></div>
+<div class="rg">
+<div class="r rev"><div class="stars">★★★★★</div><p>Утром отдала телефон с разбитым стеклом и вздутым аккумулятором, вечером забрала как новый. Всё вежливо и понятно объяснили.</p><div class="who">Людмила<span>октябрь 2026</span></div></div>
+<div class="r rev"><div class="stars">★★★★★</div><p>Быстро нашли проблему, качественно отремонтировали, мастера вежливые. Спасибо за хорошую работу!</p><div class="who">Татьяна<span>октябрь 2026</span></div></div>
+<div class="r rev"><div class="stars">★★★★★</div><p>Оперативно, профессионально и безупречно. Всем рекомендую этот сервис.</p><div class="who">Ольга<span>октябрь 2026</span></div></div>
+<div class="r rev"><div class="stars">★★★★★</div><p>Собрали игровой ПК по всем моим пожеланиям, быстро и по адекватной цене. Теперь каждый запуск — удовольствие.</p><div class="who">Хазыр<span>декабрь 2026</span></div></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap kg">
+<div class="rev">
+<span class="tag">Контакты</span>
+<h2>Принесите устройство — посмотрим бесплатно</h2>
+<p class="lead">Или оставьте заявку: перезвоним, сориентируем по цене и времени.</p>
+<div class="ct">
+<a href="tel:+79218589834"><i>☎</i><div>+7 921 858-98-34<span>Позвонить</span></div></a>
+<a href="tel:+79521108877"><i>☎</i><div>+7 952 110-88-77<span>Второй номер</span></div></a>
+<a href="https://t.me/kantfix" target="_blank"><i>➤</i><div>Telegram<span>@kantfix</span></div></a>
+<a href="https://wa.me/79218589834" target="_blank"><i>✆</i><div>WhatsApp<span>Написать в чат</span></div></a>
+<div><i>⌖</i><div>Калининград, ул. Батальная, 100<span>пн–пт 11:00–18:00</span></div></div>
+</div>
+</div>
+<form id="f" class="rev">
+<div id="fi" style="display:grid;gap:12px">
+<input required placeholder="Ваше имя">
+<input required type="tel" placeholder="+7 (___) ___-__-__">
+<select><option>Телефон</option><option>Планшет</option><option>Ноутбук / ПК</option><option>Игровая приставка</option><option>Сборка ПК</option></select>
+<input placeholder="Модель, например iPhone 13">
+<textarea rows="3" placeholder="Что случилось?"></textarea>
+<button class="btn btn-a" style="justify-content:center">Отправить заявку →</button>
+<small style="color:var(--mut);font-size:12px;text-align:center">Заявка сразу приходит мастеру в Telegram</small>
+</div>
+<div class="ok" id="ok"><b>Заявка отправлена!</b>Мастер свяжется с вами в рабочее время.<br><br><span style="color:var(--mut);font-size:13px">(демо-версия: в рабочем сайте заявка придёт вам в Telegram)</span></div>
+</form>
+</div></section>
+
+<footer><div class="wrap"><div>© CanFix · сервисный центр, Калининград</div><div>Ремонт телефонов, ПК, ноутбуков, планшетов и приставок</div></div></footer>
+<a href="https://t.me/kantfix" target="_blank" class="fab" aria-label="Telegram"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg></a>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+function pick(id){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');calc()})}
+pick('dev');pick('prb');
+function calc(){const d=document.querySelector('#dev .on'),p=document.querySelector('#prb .on');const k=+p.dataset.k;document.getElementById('sum').textContent=k==0?'0 ₽':'от '+Math.round(+d.dataset.p*k).toLocaleString('ru-RU')+' ₽';document.getElementById('tm').textContent=p.dataset.t}
+document.querySelectorAll('.gg img').forEach(i=>i.parentNode.onclick=()=>{document.getElementById('lbi').src=i.src;document.getElementById('lb').classList.add('on')});
+document.getElementById('lb').onclick=e=>e.currentTarget.classList.remove('on');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('fi').style.display='none';document.getElementById('ok').classList.add('on')};
+</script>
+</body>
+</html>
