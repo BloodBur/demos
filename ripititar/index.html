@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ripititar · студия музыкального развития, Красноярск</title>
+<meta name="description" content="Гитара, бас, барабаны, клавишные, вокал и ханг-драм с нуля. Пробное занятие, уютная студия на Вавилова, 1. Красноярск.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a10;--bg2:#13111b;--card:#17141f;--line:rgba(255,255,255,.08);--txt:#f2eef8;--mut:#a59fb3;--neon:#ff2e63;--neon2:#ff7aa2;--blue:#2ee6ff;--glow:0 0 12px rgba(255,46,99,.7),0 0 34px rgba(255,46,99,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Onest,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.disp{font-family:"Russo One",Onest,sans-serif;font-weight:400;letter-spacing:.01em}
+.neon{color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--neon),0 0 30px var(--neon),0 0 60px var(--neon)}
+.nb{color:#e9fdff;text-shadow:0 0 6px #fff,0 0 14px var(--blue),0 0 30px var(--blue)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+nav.s{background:rgba(11,10,16,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{font-family:"Russo One";font-size:22px;letter-spacing:.06em}
+.logo span{animation:flick 6s infinite}
+.menu{display:flex;gap:26px;font-size:14px;color:var(--mut)}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font:700 15px Onest,sans-serif;padding:15px 26px;border-radius:14px;transition:.25s}
+.btn-n{background:var(--neon);color:#fff;box-shadow:0 8px 30px rgba(255,46,99,.45)}
+.btn-n:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(255,46,99,.65)}
+.btn-o{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.16)}
+.btn-o:hover{background:rgba(255,255,255,.12)}
+nav .btn{padding:11px 18px;font-size:14px}
+@media(max-width:860px){.menu{display:none}}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/drummer.webp) center/cover;filter:grayscale(.2) brightness(.55);transform:scale(1.06);animation:zoom 20s ease-out forwards}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 75% 40%,transparent 0,rgba(11,10,16,.55) 55%,var(--bg) 100%),linear-gradient(90deg,var(--bg) 0,rgba(11,10,16,.75) 45%,rgba(11,10,16,.2) 100%)}
+.hero .w{position:relative;z-index:2;width:100%}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border:1px solid rgba(255,46,99,.45);border-radius:99px;font-size:13px;color:var(--neon2);background:rgba(255,46,99,.08)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:var(--glow);animation:pulse 1.6s infinite}
+.hero h1{font-size:clamp(44px,7.4vw,98px);line-height:.98;margin:24px 0 22px;max-width:900px}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:#d6d0e2;max-width:560px;margin-bottom:34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.eq{display:flex;gap:4px;align-items:flex-end;height:26px}
+.eq b{width:4px;background:var(--neon);border-radius:2px;animation:eq 1s infinite ease-in-out}
+.eq b:nth-child(2){animation-delay:.2s}.eq b:nth-child(3){animation-delay:.4s}.eq b:nth-child(4){animation-delay:.1s}.eq b:nth-child(5){animation-delay:.3s}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:64px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;max-width:880px}
+.stats div{background:rgba(19,17,27,.85);backdrop-filter:blur(8px);padding:20px 22px}
+.stats b{font:400 30px "Russo One";display:block}
+.stats span{font-size:13px;color:var(--mut)}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+/* sections */
+section{padding:110px 0}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--neon2);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.kick:before{content:"";width:28px;height:2px;background:var(--neon);box-shadow:var(--glow)}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.04;margin-bottom:18px}
+.sub{color:var(--mut);max-width:600px;font-size:17px}
+/* instruments */
+.inst{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.ic{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;transition:.35s}
+.ic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s;filter:brightness(.6)}
+.ic:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(11,10,16,.95) 100%)}
+.ic .t{position:relative;z-index:2;padding:24px}
+.ic h3{font-size:25px;margin-bottom:6px}
+.ic p{font-size:14px;color:#cfc8dc}
+.ic .tag{position:absolute;top:16px;left:16px;z-index:2;font-size:12px;font-weight:700;padding:6px 11px;border-radius:99px;background:rgba(11,10,16,.7);border:1px solid var(--line)}
+.ic:hover{transform:translateY(-6px);border-color:rgba(255,46,99,.6);box-shadow:0 18px 50px rgba(255,46,99,.18)}
+.ic:hover img{transform:scale(1.07);filter:brightness(.75)}
+.ic.big{grid-column:span 2}
+@media(max-width:900px){.inst{grid-template-columns:1fr 1fr}.ic.big{grid-column:span 2}}
+@media(max-width:600px){.inst{grid-template-columns:1fr}.ic.big{grid-column:auto}}
+/* why */
+.why{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.why .ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5}
+.why .ph img{width:100%;height:100%;object-fit:cover}
+.why .ph .badge{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(11,10,16,.8);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:16px 18px;font-size:14px}
+.why .ph .badge b{color:var(--neon2)}
+.pts{display:grid;gap:14px;margin-top:30px}
+.pt{display:flex;gap:16px;padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.pt .n{flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center;font:400 18px "Russo One";background:rgba(255,46,99,.12);color:var(--neon2)}
+.pt h4{font-size:17px;margin-bottom:3px}
+.pt p{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.why{grid-template-columns:1fr}.why .ph{aspect-ratio:4/3}}
+/* quiz */
+.quiz{background:linear-gradient(135deg,#1b1022,#0f1420);border:1px solid var(--line);border-radius:30px;padding:54px;position:relative;overflow:hidden}
+.quiz:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,46,99,.25),transparent 70%);top:-160px;right:-120px}
+.qstep{position:relative;display:none}
+.qstep.on{display:block;animation:fade .4s}
+.qh{font:400 26px "Russo One";margin-bottom:22px}
+.opts{display:flex;flex-wrap:wrap;gap:12px}
+.opt{padding:14px 20px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);cursor:pointer;font:600 15px Onest;color:#fff;transition:.2s}
+.opt:hover{border-color:var(--neon);background:rgba(255,46,99,.12)}
+.qbar{display:flex;gap:6px;margin-bottom:30px;position:relative}
+.qbar i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.1)}
+.qbar i.on{background:var(--neon);box-shadow:var(--glow)}
+.res{display:none;position:relative}
+.res.on{display:block;animation:fade .4s}
+.res h3{font-size:30px;margin-bottom:10px}
+.res p{color:#d6d0e2;margin-bottom:24px;max-width:620px}
+@media(max-width:600px){.quiz{padding:30px 22px}}
+/* format */
+.fmt{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.fc{padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.fc.hot{border-color:rgba(255,46,99,.6);background:linear-gradient(180deg,rgba(255,46,99,.12),var(--card) 60%)}
+.fc .lb{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.fc h3{font-size:26px;margin:10px 0}
+.fc ul{list-style:none;display:grid;gap:9px;margin:10px 0 24px;font-size:15px;color:#d6d0e2}
+.fc li:before{content:"♪";color:var(--neon);margin-right:10px}
+.fc .pr{margin-top:auto;font:400 22px "Russo One"}
+.fc .pr small{font:500 13px Onest;color:var(--mut);display:block;margin-top:4px}
+.fc .btn{margin-top:18px;justify-content:center}
+@media(max-width:900px){.fmt{grid-template-columns:1fr}}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:46px}
+.gal div{border-radius:18px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gal div:hover img{transform:scale(1.06)}
+.g1{grid-row:span 2}.g4{grid-column:span 2}
+@media(max-width:800px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.g4{grid-column:span 2}}
+.lb-ov{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:90;display:none;place-items:center;padding:20px;cursor:zoom-out}
+.lb-ov.on{display:grid}
+.lb-ov img{max-height:90vh;border-radius:14px}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.rv{padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.rv .st{color:#ffc44d;letter-spacing:3px;margin-bottom:12px}
+.rv p{font-size:15px;color:#e3ddec;margin-bottom:18px}
+.rv b{font-size:14px}.rv span{font-size:13px;color:var(--mut);display:block}
+.rtop{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:10px}
+.rtop .big{font:400 54px "Russo One"}
+@media(max-width:900px){.revs{grid-template-columns:1fr}}
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;display:grid;gap:14px}
+label{font-size:13px;color:var(--mut);display:grid;gap:7px}
+input,select{background:#0f0d15;border:1px solid rgba(255,255,255,.12);color:#fff;border-radius:12px;padding:14px;font:500 15px Onest;outline:0}
+input:focus,select:focus{border-color:var(--neon)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:9px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.14);font-size:13px;cursor:pointer;user-select:none}
+.chip.on{background:var(--neon);border-color:var(--neon)}
+.ct{display:grid;gap:14px;margin-top:28px}
+.ct a,.ct div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.ct i{font-style:normal;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(255,46,99,.14);flex:0 0 38px}
+@media(max-width:900px){.book{grid-template-columns:1fr}}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.alien{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--blue);border:1px dashed rgba(46,230,255,.4);padding:6px 12px;border-radius:99px;margin-top:22px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--neon);color:#fff;padding:14px 22px;border-radius:14px;font-weight:700;font-size:14px;opacity:0;visibility:hidden;transition:.3s;z-index:95;max-width:90vw;text-align:center;box-shadow:0 10px 40px rgba(255,46,99,.5)}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.rev{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+@keyframes zoom{to{transform:scale(1)}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes eq{0%,100%{height:5px}50%{height:26px}}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+@keyframes flick{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.35}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="w">
+<a href="#" class="logo neon"><span>RIPITITAR</span></a>
+<div class="menu"><a href="#inst">Инструменты</a><a href="#quiz">Подбор</a><a href="#fmt">Форматы</a><a href="#gal">Студия</a><a href="#rev">Отзывы</a><a href="#book">Запись</a></div>
+<a href="#book" class="btn btn-n">Пробное занятие</a>
+</div></nav>
+
+<header class="hero">
+<div class="bg"></div>
+<div class="w">
+<div class="pill"><i></i>Студия музыкального развития · Красноярск</div>
+<h1>Играй то,<br>что <span class="neon">слушаешь</span></h1>
+<p class="lead">Гитара, бас, барабаны, клавишные, вокал и ханг-драм. С нуля, в своём темпе и на настоящих инструментах. Первые аккорды уже на первом занятии.</p>
+<div class="cta">
+<a href="#book" class="btn btn-n">Записаться на пробное <span class="eq"><b></b><b></b><b></b><b></b><b></b></span></a>
+<a href="#quiz" class="btn btn-o">Подобрать инструмент</a>
+</div>
+<div class="stats">
+<div><b class="neon">5,0</b><span>28 оценок в 2ГИС</span></div>
+<div><b>6+</b><span>инструментов на выбор</span></div>
+<div><b>11–22</b><span>ежедневно, по записи</span></div>
+<div><b>1 на 1</b><span>занятия с преподавателем</span></div>
+</div>
+</div>
+</header>
+
+<section id="inst"><div class="w">
+<div class="kick rev">Направления</div>
+<h2 class="rev">Выбери, с чего<br>начнётся твоя музыка</h2>
+<p class="sub rev">В студии собран большой выбор инструментов, ученики пишут об этом в каждом втором отзыве. Можно попробовать всё и остаться на том, что зацепит.</p>
+<div class="inst">
+<div class="ic big rev" data-i="Гитара"><img src="img/guitars.webp" alt="Гитары"><span class="tag">самое популярное</span><div class="t"><h3>Гитара и электрогитара</h3><p>Аккорды, бой, перебор, любимые песни и соло. Акустика или электро, решаем на пробном.</p></div></div>
+<div class="ic rev" data-i="Барабаны"><img src="img/drumsred.webp" alt="Барабаны"><div class="t"><h3>Барабаны</h3><p>Ритм, грувы и сбивки на живой установке.</p></div></div>
+<div class="ic rev" data-i="Клавишные"><img src="img/board.webp" alt="Клавишные"><div class="t"><h3>Клавишные</h3><p>Базовая теория простым языком и первые мелодии с первого занятия.</p></div></div>
+<div class="ic rev" data-i="Бас-гитара"><img src="img/case.webp" alt="Бас"><div class="t"><h3>Бас-гитара</h3><p>Фундамент любой группы: ритм, линии, игра под трек.</p></div></div>
+<div class="ic rev" data-i="Вокал"><img src="img/teacher.webp" alt="Вокал"><div class="t"><h3>Вокал</h3><p>Дыхание, опора, свободный голос и песни, которые хочется петь.</p></div></div>
+<div class="ic big rev" data-i="Ханг-драм"><img src="img/hang.webp" alt="Ханг-драм"><span class="tag">для души</span><div class="t"><h3>Ханг-драм и глюкофон</h3><p>Медитативный звук, который получается красиво с первых минут. Отличный старт для детей и тех, кто «совсем не музыкант».</p></div></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="w why">
+<div class="ph rev"><img src="img/drummer.webp" alt="Занятие в студии"><div class="badge">«Атмосфера огонь, всё чётко и понятно» — <b>Артём</b>, после пробного занятия</div></div>
+<div>
+<div class="kick rev">Почему у нас получается</div>
+<h2 class="rev">Без скучной теории<br>и без «у тебя нет слуха»</h2>
+<div class="pts">
+<div class="pt rev"><div class="n">01</div><div><h4>Практика на интересе</h4><p>Учим на песнях, которые вы сами выбираете. Теорию даём ровно столько, сколько нужно для игры.</p></div></div>
+<div class="pt rev"><div class="n">02</div><div><h4>Объясняем по-человечески</h4><p>Преподаватель Герман, по отзывам, «объясняет доступным языком» и даже взрослым новичкам, и детям.</p></div></div>
+<div class="pt rev"><div class="n">03</div><div><h4>Студия, а не класс</h4><p>Неон, усилители, пульт и живые инструменты. Сюда хочется возвращаться.</p></div></div>
+<div class="pt rev"><div class="n">04</div><div><h4>Удобное время</h4><p>Каждый день с 11 до 22, занятия по записи. Подстроимся под работу и школу.</p></div></div>
+</div>
+</div>
+</div></section>
+
+<section id="quiz" style="padding-top:0"><div class="w">
+<div class="quiz rev">
+<div class="kick">Подбор за 20 секунд</div>
+<div class="qbar"><i class="on"></i><i></i><i></i></div>
+<div class="qstep on" data-s="0"><div class="qh">Кто будет заниматься?</div><div class="opts"><button class="opt" data-v="kid">Ребёнок до 12</button><button class="opt" data-v="teen">Подросток</button><button class="opt" data-v="adult">Взрослый</button></div></div>
+<div class="qstep" data-s="1"><div class="qh">Какая музыка ближе?</div><div class="opts"><button class="opt" data-v="rock">Рок и драйв</button><button class="opt" data-v="pop">Песни у костра и поп</button><button class="opt" data-v="calm">Спокойная, медитативная</button><button class="opt" data-v="voice">Хочу петь</button></div></div>
+<div class="qstep" data-s="2"><div class="qh">Есть опыт?</div><div class="opts"><button class="opt" data-v="0">С полного нуля</button><button class="opt" data-v="1">Немного играл(а)</button><button class="opt" data-v="2">Хочу прокачаться</button></div></div>
+<div class="res" id="res"><div class="kick">Ваш инструмент</div><h3 class="neon" id="rt">Гитара</h3><p id="rp"></p><a href="#book" class="btn btn-n" id="rb">Записаться на пробное</a> <button class="btn btn-o" id="rr" style="margin-left:8px">Пройти заново</button></div>
+</div>
+</div></section>
+
+<section id="fmt" style="padding-top:0"><div class="w">
+<div class="kick rev">Форматы</div>
+<h2 class="rev">Начните с пробного,<br>дальше по абонементу</h2>
+<p class="sub rev">Цены впишем ваши, здесь показано, как это будет выглядеть на сайте.</p>
+<div class="fmt">
+<div class="fc rev"><div class="lb">Старт</div><h3>Пробное занятие</h3><ul><li>Знакомство с преподавателем</li><li>Пробуем 1–2 инструмента</li><li>Первая мелодия за урок</li></ul><div class="pr">Цена студии<small>уточняется у администратора</small></div><a href="#book" class="btn btn-o" data-f="Пробное">Записаться</a></div>
+<div class="fc hot rev"><div class="lb">Выбор учеников</div><h3>Абонемент</h3><ul><li>Индивидуальные занятия</li><li>Программа под ваши песни</li><li>Гибкий график, 11–22</li><li>Можно сменить инструмент</li></ul><div class="pr">Цена студии<small>4 или 8 занятий в месяц</small></div><a href="#book" class="btn btn-n" data-f="Абонемент">Хочу абонемент</a></div>
+<div class="fc rev"><div class="lb">Подарок</div><h3>Сертификат</h3><ul><li>На пробное или абонемент</li><li>Красивая открытка</li><li>Идеально к Новому году</li></ul><div class="pr">Любой номинал<small>оформим за 10 минут</small></div><a href="#book" class="btn btn-o" data-f="Сертификат">Подарить музыку</a></div>
+</div>
+</div></section>
+
+<section id="gal" style="padding-top:0"><div class="w">
+<div class="kick rev">Студия</div>
+<h2 class="rev">Вавилова, 1 · 5 этаж · офис 506</h2>
+<div class="gal">
+<div class="g1 rev"><img src="img/neon1.webp" alt=""></div>
+<div class="rev"><img src="img/guitars.webp" alt=""></div>
+<div class="rev"><img src="img/case.webp" alt=""></div>
+<div class="rev"><img src="img/neon2.webp" alt=""></div>
+<div class="g4 rev"><img src="img/drummer.webp" alt=""></div>
+<div class="rev"><img src="img/hang.webp" alt=""></div>
+</div>
+</div></section>
+
+<section id="rev" style="padding-top:0"><div class="w">
+<div class="kick rev">Отзывы</div>
+<div class="rtop rev"><span class="big neon">5,0</span><div><h2 style="margin:0">Говорят ученики</h2><span style="color:var(--mut)">28 оценок в 2ГИС: «хорошие преподаватели», «приятная атмосфера», «большой выбор»</span></div></div>
+<div class="revs">
+<div class="rv rev"><div class="st">★★★★★</div><p>Были на пробном занятии с дочерью. Герман сразу располагает к себе и объясняет доступным языком, ей всё очень понравилось.</p><b>Надежда</b><span>пробное занятие</span></div>
+<div class="rv rev"><div class="st">★★★★★</div><p>Была на пробном, преподаватель сразу расположил к себе, всё понятно объяснил. Сразу после занятия купила абонемент.</p><b>Ольга</b><span>абонемент</span></div>
+<div class="rv rev"><div class="st">★★★★★</div><p>Огромный выбор инструментов и прекрасный преподаватель. Захотелось научиться всему: и гитаре, и вокалу. Очень атмосферно.</p><b>Валерия</b><span>гитара и вокал</span></div>
+</div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="w book">
+<div>
+<div class="kick rev">Запись</div>
+<h2 class="rev">Приходите<br>на <span class="neon">пробное</span></h2>
+<p class="sub rev">Оставьте заявку, администратор напишет в Telegram или перезвонит и подберёт время.</p>
+<div class="ct rev">
+<a href="tel:+79509953487"><i>☎</i>+7 950 995-34-87</a>
+<a href="tel:+79050863030"><i>☎</i>+7 905 086-30-30</a>
+<a href="https://t.me/admlebedevan" target="_blank"><i>✈</i>Написать в Telegram</a>
+<div><i>⌖</i>ул. Академика Вавилова, 1 ст10, 5 этаж, офис 506 · ежедневно 11:00–22:00</div>
+</div>
+<div class="alien">👽 Одобрено межгалактическим консилиумом</div>
+</div>
+<form id="bf" class="rev">
+<label>Инструмент<div class="chips" id="chips"><span class="chip on">Гитара</span><span class="chip">Барабаны</span><span class="chip">Клавишные</span><span class="chip">Бас</span><span class="chip">Вокал</span><span class="chip">Ханг-драм</span></div></label>
+<div class="row2"><label>Имя<input required placeholder="Как к вам обращаться"></label><label>Телефон<input required type="tel" placeholder="+7"></label></div>
+<div class="row2"><label>Кто занимается<select id="who"><option>Взрослый</option><option>Ребёнок</option><option>Подросток</option></select></label><label>Формат<select id="fm"><option>Пробное</option><option>Абонемент</option><option>Сертификат</option></select></label></div>
+<label>Удобное время<select><option>Будни днём</option><option>Будни вечером</option><option>Выходные</option></select></label>
+<button class="btn btn-n" style="justify-content:center">Записаться</button>
+<span style="font-size:12px;color:var(--mut)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</span>
+</form>
+</div></section>
+
+<footer><div class="w"><span class="logo neon" style="font-size:16px">RIPITITAR</span><span>Студия музыкального развития · Красноярск</span><span>Демо-версия сайта</span></div></footer>
+<div class="lb-ov" id="lb"><img alt=""></div>
+<div class="toast" id="toast"></div>
+<script>
+var nav=document.getElementById('nav');addEventListener('scroll',function(){nav.classList.toggle('s',scrollY>40)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.rev').forEach(function(el){io.observe(el)});
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},3200)}
+function pick(name){document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c.textContent==name||(name=='Бас-гитара'&&c.textContent=='Бас'))})}
+document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){pick(c.textContent)}});
+document.querySelectorAll('.ic').forEach(function(c){c.onclick=function(){pick(c.dataset.i);document.getElementById('book').scrollIntoView({behavior:'smooth'})}});
+document.querySelectorAll('[data-f]').forEach(function(b){b.addEventListener('click',function(){document.getElementById('fm').value=b.dataset.f})});
+var ans=[],steps=document.querySelectorAll('.qstep'),bars=document.querySelectorAll('.qbar i');
+document.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){var s=+o.closest('.qstep').dataset.s;ans[s]=o.dataset.v;steps[s].classList.remove('on');if(s<2){steps[s+1].classList.add('on');bars[s+1].classList.add('on')}else{res()}}});
+function res(){var a=ans,t,p;if(a[1]=='voice'){t='Вокал';p='Поставим дыхание и голос, разберём песни, которые вам нравятся. Многие потом добавляют гитару, чтобы петь под свой аккомпанемент.'}else if(a[1]=='calm'){t='Ханг-драм';p='Самый быстрый путь к красивому звуку: уже на первом занятии сыграете целую мелодию. Отлично снимает стресс.'}else if(a[1]=='rock'){t=a[0]=='kid'?'Барабаны':'Электрогитара';p=a[0]=='kid'?'Энергия в дело: ритм, координация и первые грувы на живой установке.':'Риффы, соло и звук через усилитель. Начнём с любимой песни, а не с гамм.'}else{t=a[0]=='kid'?'Клавишные':'Гитара';p=a[0]=='kid'?'Клавиши дают ребёнку понимание музыки: ноты, ритм, первые мелодии без боли в пальцах.':'Аккорды, бой и перебор: через пару занятий уже играете песни для друзей.'}if(a[2]=='2')p+=' Для вашего уровня соберём программу под конкретные цели.';document.getElementById('rt').textContent=t;document.getElementById('rp').textContent=p;document.getElementById('res').classList.add('on');document.getElementById('rb').onclick=function(){pick(t=='Электрогитара'?'Гитара':t)}}
+document.getElementById('rr').onclick=function(){ans=[];document.getElementById('res').classList.remove('on');steps[0].classList.add('on');bars.forEach(function(b,i){b.classList.toggle('on',i==0)})};
+document.querySelectorAll('.gal img').forEach(function(i){i.parentNode.onclick=function(){var l=document.getElementById('lb');l.querySelector('img').src=i.src;l.classList.add('on')}});document.getElementById('lb').onclick=function(){this.classList.remove('on')};
+document.getElementById('bf').addEventListener('submit',function(e){e.preventDefault();toast('Это демо-версия: на рабочем сайте заявка сразу придёт вам в Telegram');this.reset();pick('Гитара')});
+</script>
+</body>
+</html>
