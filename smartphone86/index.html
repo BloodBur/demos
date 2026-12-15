@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SmartPhone: ремонт телефонов и ноутбуков в Сургуте</title>
+<meta name="description" content="SmartPhone, Сургут, ул. Мелик-Карамова, 41/1. Ремонт телефонов, ноутбуков и оргтехники, аксессуары. Рейтинг 5.0 в 2ГИС.">
+<style>
+:root{--bg:#07101c;--p:#0f1b2d;--l:#1e3050;--t:#eaf1fb;--m:#8fa3c0;--a:#2fd4ff;--a2:#7c5cff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:#07101cea;backdrop-filter:blur(8px);border-bottom:1px solid var(--l)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:800;font-size:19px}.logo b{background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;color:transparent}
+nav a{color:var(--m);text-decoration:none;margin-left:22px;font-size:14px}nav a:hover{color:var(--t)}
+.hero{padding:90px 0 60px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-140px;top:-80px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#2fd4ff30,#7c5cff18 45%,transparent 70%)}
+.tag{display:inline-block;background:#2fd4ff18;color:var(--a);padding:5px 14px;border-radius:99px;font-size:13px}
+h1{font-size:clamp(36px,7vw,72px);line-height:1.05;margin:22px 0;font-weight:800;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;color:transparent}
+.hero p{max-width:540px;color:var(--m);font-size:18px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--a),var(--a2));color:#04101c;border:0;padding:14px 26px;border-radius:12px;font-weight:700;text-decoration:none;cursor:pointer;font-size:15px;margin:26px 12px 0 0}
+.btn.o{background:none;border:1px solid var(--l);color:var(--t)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.stats div{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:20px}
+.stats b{font-size:30px;display:block;color:var(--a)}.stats span{color:var(--m);font-size:14px}
+section{padding:70px 0}h2{font-size:clamp(26px,4.5vw,40px);font-weight:800;margin-bottom:10px}
+.sub{color:var(--m);max-width:560px;margin-bottom:32px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.c{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:24px;transition:.25s}.c:hover{border-color:var(--a);transform:translateY(-4px)}
+.c .ic{font-size:28px}.c h3{margin:10px 0 6px;font-size:18px}.c p{color:var(--m);font-size:14.5px}
+.calc{background:var(--p);border:1px solid var(--l);border-radius:20px;padding:28px;display:grid;gap:14px;max-width:560px}
+select,input,textarea{background:#0a1626;border:1px solid var(--l);color:var(--t);padding:14px;border-radius:10px;font:inherit;width:100%}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--a)}
+.res{display:none;background:#0d2a3a;border:1px solid #1b6a8a;border-radius:12px;padding:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
+.steps div{counter-increment:s;background:var(--p);border-radius:16px;padding:22px;border:1px solid var(--l)}
+.steps div:before{content:counter(s);display:block;font-size:30px;font-weight:800;color:var(--a2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+form{display:grid;gap:12px}
+.ok{display:none;background:#12301c;border:1px solid #2e7d4a;padding:16px;border-radius:10px}
+footer{border-top:1px solid var(--l);padding:28px 0;color:var(--m);font-size:13px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr}nav a{display:none}}
+</style></head><body>
+<nav><div class="w"><div class="logo">Smart<b>Phone</b></div><div><a href="#svc">Услуги</a><a href="#calc">Оценка ремонта</a><a href="#how">Как работаем</a><a href="#contact">Контакты</a></div></div></nav>
+<header class="hero"><div class="w"><span class="tag">Сургут · ул. Мелик-Карамова, 41/1</span>
+<h1>Вернём технику<br>к <span>жизни</span></h1>
+<p>Ремонт телефонов, ноутбуков и оргтехники. Диагностика, понятный срок и цена до начала работ. Аксессуары в наличии.</p>
+<a class="btn" href="#calc">Оценить ремонт</a><a class="btn o" href="#contact">Позвонить</a>
+<div class="stats"><div><b>5.0</b><span>рейтинг в 2ГИС</span></div><div><b>61</b><span>отзыв клиентов</span></div><div><b>5 видов</b><span>техники в ремонте</span></div></div></div></header>
+<section id="svc"><div class="w"><h2>Что чиним</h2><p class="sub">Один адрес на всё: от разбитого экрана до ноутбука, который не включается.</p>
+<div class="g">
+<div class="c"><div class="ic">📱</div><h3>Телефоны</h3><p>Экраны, аккумуляторы, разъёмы, камеры, после воды.</p></div>
+<div class="c"><div class="ic">💻</div><h3>Ноутбуки и ПК</h3><p>Чистка, замена деталей, установка системы, апгрейд.</p></div>
+<div class="c"><div class="ic">🖨️</div><h3>Оргтехника</h3><p>Принтеры и МФУ: ремонт и обслуживание.</p></div>
+<div class="c"><div class="ic">🔌</div><h3>Цифровая техника</h3><p>Планшеты, приставки и другая электроника.</p></div>
+<div class="c"><div class="ic">🛡️</div><h3>Аксессуары</h3><p>Стёкла, чехлы, зарядки, кабели.</p></div>
+</div></div></section>
+<section id="calc" style="background:var(--p)"><div class="w two"><div><h2>Оценка ремонта</h2><p class="sub">Выберите технику и поломку, получите ориентир по сроку. Точную цену назовём после бесплатной диагностики.</p></div>
+<div class="calc"><select id="d"><option value="">Что сломалось</option><option>Телефон</option><option>Ноутбук / ПК</option><option>Принтер / МФУ</option><option>Планшет</option></select>
+<select id="p"><option value="">Проблема</option><option>Разбит экран</option><option>Быстро садится батарея</option><option>Не включается</option><option>Попала вода</option><option>Другое</option></select>
+<button class="btn" style="margin:0" onclick="var a=document.getElementById('d').value,b=document.getElementById('p').value;if(!a||!b)return;var r=document.getElementById('r');r.style.display='block';r.innerHTML='<b>'+a+': '+b+'</b><br>Срок: обычно в день обращения или на следующий. Диагностика бесплатно, цену согласуем до ремонта.'">Узнать срок</button><div class="res" id="r"></div></div></div></section>
+<section id="how"><div class="w"><h2>Как работаем</h2><p class="sub"></p><div class="steps"><div>Приносите технику или оставляете заявку</div><div>Бесплатная диагностика</div><div>Называем цену и срок, вы решаете</div><div>Ремонт и гарантия на работу</div></div></div></section>
+<section id="contact" style="background:var(--p)"><div class="w two"><div><h2>Контакты</h2><p><b>Адрес:</b> Сургут, ул. Мелик-Карамова, 41/1</p><p><b>Телефон:</b> +7 952 692-22-69</p><p style="color:var(--m);margin-top:12px">Заявка с сайта приходит мастеру сразу в Telegram.</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').style.display='none'">
+<input placeholder="Имя" required><input placeholder="Телефон или Telegram" required><textarea rows="3" placeholder="Что случилось с техникой"></textarea>
+<button class="btn" type="submit" style="margin:0">Отправить заявку</button><div class="ok">Принято. Скоро свяжемся с вами.</div></form></div></section>
+<footer><div class="w">© SmartPhone · Сургут · демо-версия сайта</div></footer>
+</body></html>
