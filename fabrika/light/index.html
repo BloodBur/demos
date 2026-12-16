@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Фабрика тату: студия и обучение мастеров в Барнауле</title>
+<meta name="description" content="Фабрика тату в Барнауле: авторские тату, перекрытие, обучение мастеров для салонов красоты. ул. Ярных, 43.">
+<style>
+:root{--bg:#faf7f2;--p:#ffffff;--l:#e4ded3;--t:#1c1b19;--m:#6f6a62;--a:#e8480e;--a2:#c77d00}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:#faf7f2ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--l)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:15px}.logo b{color:var(--a)}
+nav a{color:var(--m);text-decoration:none;margin-left:22px;font-size:14px}nav a:hover{color:var(--t)}
+.hero{padding:96px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#ff5a1f22,transparent 65%)}
+.tag{display:inline-block;border:1px solid var(--a);color:var(--a);padding:4px 12px;border-radius:99px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(40px,8vw,88px);line-height:1;margin:22px 0;font-weight:900;text-transform:uppercase;letter-spacing:-.02em}
+h1 span{color:var(--a)}
+.hero p{max-width:540px;color:var(--m);font-size:18px}
+.btn{display:inline-block;background:var(--a);color:#fff;border:0;padding:15px 28px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;cursor:pointer;font-size:14px;margin:26px 12px 0 0}
+.btn.o{background:none;border:1px solid var(--l);color:var(--t)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
+.stats div{padding:26px 22px;border-right:1px solid var(--l)}.stats div:last-child{border:0}
+.stats b{font-size:34px;color:var(--a2);display:block;line-height:1.1}.stats span{color:var(--m);font-size:14px}
+section{padding:80px 0}h2{font-size:clamp(28px,5vw,46px);text-transform:uppercase;font-weight:900;margin-bottom:12px}
+.sub{color:var(--m);max-width:560px;margin-bottom:38px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.c{background:var(--p);border:1px solid var(--l);padding:26px;transition:.25s}.c:hover{border-color:var(--a);transform:translateY(-4px)}
+.c i{font-style:normal;color:var(--a);font-weight:900;font-size:13px;letter-spacing:.14em}.c h3{margin:10px 0 8px;font-size:20px}.c p{color:var(--m);font-size:15px}
+.edu{background:linear-gradient(135deg,#f6ebe1,#faf7f2);border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
+.steps{counter-reset:s;list-style:none;display:grid;gap:12px}
+.steps li{counter-increment:s;background:#0000000a;border-left:3px solid var(--a);padding:16px 20px 16px 60px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:18px;top:12px;font-size:26px;font-weight:900;color:var(--a)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.flt button{background:none;border:1px solid var(--l);color:var(--m);padding:8px 16px;cursor:pointer;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.flt button.on{background:var(--a);border-color:var(--a);color:#fff}
+.ph{aspect-ratio:1;background:repeating-linear-gradient(45deg,#efeae1,#efeae1 14px,#f5f1e9 14px,#f5f1e9 28px);display:flex;align-items:flex-end;padding:12px;color:var(--m);font-size:12px;border:1px solid var(--l)}
+.ph.h{display:none}
+form{display:grid;gap:12px}
+input,select,textarea{background:var(--p);border:1px solid var(--l);color:var(--t);padding:14px;font:inherit;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--a)}
+.ok{display:none;background:#e3f3e8;border:1px solid #5aa874;padding:16px}
+footer{border-top:1px solid var(--l);padding:30px 0;color:var(--m);font-size:13px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div{border-right:0;border-bottom:1px solid var(--l)}nav a{display:none}}
+</style></head><body>
+<nav><div class="w"><div class="logo">Фабрика <b>тату</b></div><div><a href="#styles">Тату</a><a href="#edu">Обучение</a><a href="#works">Работы</a><a href="#book">Запись</a></div></div></nav>
+<header class="hero"><div class="w"><span class="tag">Барнаул · ул. Ярных, 43</span>
+<h1>Тату, которые<br>делают <span>мастера</span></h1>
+<p>Студия татуировки и школа для мастеров. Эскиз рисуем под вас, работаем стерильно, а тем, кто хочет в профессию, показываем ремесло на практике.</p>
+<a class="btn" href="#book">Записаться на сеанс</a><a class="btn o" href="#edu">Обучение мастеров</a></div></header>
+<div class="stats"><div><b>5.0</b><span>рейтинг в 2ГИС</span></div><div><b>34</b><span>отзыва клиентов</span></div><div><b>2 в 1</b><span>студия и обучение</span></div></div>
+<section id="styles"><div class="w"><h2>Что делаем</h2><p class="sub">От первой маленькой татуировки до большого проекта и перекрытия старых работ.</p>
+<div class="g">
+<div class="c"><i>01</i><h3>Авторский эскиз</h3><p>Рисуем с нуля под вашу идею и место на теле. Правки до тех пор, пока вам не понравится.</p></div>
+<div class="c"><i>02</i><h3>Мини-тату</h3><p>Тонкая линия, шрифты, символы. Быстро, аккуратно и без лишней боли.</p></div>
+<div class="c"><i>03</i><h3>Перекрытие</h3><p>Разберём старую работу и предложим, как сделать из неё новую.</p></div>
+<div class="c"><i>04</i><h3>Крупные проекты</h3><p>Рукава, спина, грудь. Планируем по сеансам, ведём до результата.</p></div>
+</div></div></section>
+<section id="edu" class="edu"><div class="w two"><div><span class="tag">Для мастеров салонов</span><h2 style="margin-top:16px">Обучение мастеров</h2><p class="sub">Практика на реальной работе: от подготовки рабочего места до первых моделей. Подходит мастерам бьюти-салонов, которые хотят добавить татуаж и тату к своим услугам.</p><a class="btn" href="#book">Узнать про обучение</a></div>
+<ol class="steps"><li>Теория: гигиена, оборудование, кожа</li><li>Практика на тренажёрах</li><li>Работа с моделями под присмотром</li><li>Поддержка после курса</li></ol></div></section>
+<section id="works"><div class="w"><h2>Работы</h2><p class="sub">Здесь будут фотографии ваших работ. Сейчас на их месте заглушки.</p>
+<div class="flt"><button class="on" data-f="all">Все</button><button data-f="mini">Мини</button><button data-f="big">Крупные</button><button data-f="cover">Перекрытие</button></div>
+<div class="g" id="gal">
+<div class="ph" data-c="mini">мини-тату</div><div class="ph" data-c="big">крупный проект</div><div class="ph" data-c="cover">перекрытие</div><div class="ph" data-c="mini">шрифты</div><div class="ph" data-c="big">рукав</div><div class="ph" data-c="cover">до и после</div></div></div></section>
+<section id="book" style="background:var(--p);border-top:1px solid var(--l)"><div class="w two"><div><h2>Запись</h2><p class="sub">Оставьте заявку, мастер ответит в Telegram или по телефону.</p>
+<p><b>Адрес:</b> Барнаул, ул. Ярных, 43</p><p><b>Телефон:</b> +7 952 001-59-11</p><p><b>ВК:</b> vk.ru/club237722837</p><p style="color:var(--m);margin-top:12px">Заявка с сайта приходит администратору сразу в Telegram.</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').style.display='none'">
+<input placeholder="Имя" required><input placeholder="Телефон или Telegram" required>
+<select><option>Хочу тату</option><option>Мини-тату</option><option>Перекрытие</option><option>Обучение мастеров</option></select>
+<textarea rows="3" placeholder="Идея, место на теле"></textarea>
+<button class="btn" type="submit" style="margin:0">Отправить</button><div class="ok">Принято. Скоро свяжемся с вами.</div></form></div></section>
+<footer><div class="w">© Фабрика тату · Барнаул · демо-версия сайта</div></footer>
+<script>document.querySelectorAll('.flt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.flt button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.ph').forEach(p=>p.classList.toggle('h',b.dataset.f!='all'&&p.dataset.c!=b.dataset.f))})</script>
+</body></html>
