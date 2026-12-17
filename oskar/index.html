@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oskar mobile: ремонт и продажа телефонов в Краснодаре</title>
+<meta name="description" content="Oskar mobile в Краснодаре: ремонт смартфонов, замена экрана за пару часов, продажа проверенных iPhone. Одесская, 35. Ежедневно 12:00–20:00.">
+<style>
+:root{--bg:#0b0c10;--p:#14161c;--l:#23262f;--t:#eef0f4;--m:#8b90a0;--a:#ffb020;--a2:#5ad1ff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:#0b0c10e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--l)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo b{color:var(--a)}
+nav a{color:var(--m);text-decoration:none;margin-left:22px;font-size:14px}nav a:hover{color:var(--t)}
+@media(max-width:760px){nav .links{display:none}}
+.hero{padding:80px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--l);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--m)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+h1{font-size:clamp(40px,6.5vw,76px);line-height:1.02;letter-spacing:-.03em;margin:20px 0;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--a),#ff6a3d);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--m);font-size:18px;max-width:520px}
+.btn{display:inline-block;background:var(--a);color:#111;border:0;padding:15px 26px;border-radius:14px;font-weight:700;text-decoration:none;cursor:pointer;margin:26px 10px 0 0;font-size:15px;font-family:inherit}
+.btn.o{background:none;color:var(--t);border:1px solid var(--l)}
+.phone{justify-self:center;width:250px;height:500px;border-radius:44px;background:linear-gradient(160deg,#2a2d36,#0f1014);border:2px solid #3a3e4a;position:relative;box-shadow:0 40px 80px -30px #ffb02055,inset 0 0 0 8px #0b0c10}
+.phone:before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:90px;height:26px;border-radius:99px;background:#000}
+.scr{position:absolute;inset:14px;border-radius:34px;background:radial-gradient(circle at 30% 20%,#ffb02044,transparent 50%),radial-gradient(circle at 80% 80%,#5ad1ff33,transparent 50%),#111318;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;overflow:hidden}
+.scr b{font-size:42px;line-height:1}.scr span{color:var(--m);font-size:14px}
+.crack{position:absolute;top:40%;left:-10%;width:120%;height:2px;background:linear-gradient(90deg,transparent,#fff8,transparent);transform:rotate(-18deg);animation:fix 3s ease-in-out infinite}
+@keyframes fix{0%,30%{opacity:1}60%,100%{opacity:0}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.stats div{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:20px}
+.stats b{font-size:30px;display:block;line-height:1.1}.stats span{color:var(--m);font-size:13px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+section{padding:80px 0}
+h2{font-size:clamp(30px,4.5vw,46px);letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--m);max-width:560px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--p);border:1px solid var(--l);border-radius:20px;padding:26px;transition:border-color .2s}
+.card:hover{border-color:var(--a)}
+.ic{width:44px;height:44px;border-radius:12px;background:#ffb0201a;color:var(--a);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:6px}.card p{color:var(--m);font-size:15px}
+.price{margin-top:14px;font-weight:700;color:var(--a)}
+.calc{background:var(--p);border:1px solid var(--l);border-radius:24px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+@media(max-width:860px){.calc{grid-template-columns:1fr;padding:22px}}
+.lbl{font-size:13px;color:var(--m);margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px solid var(--l);background:#0f1116;color:var(--t);padding:10px 14px;border-radius:12px;cursor:pointer;font:inherit;font-size:14px}
+.chips button.on{background:var(--a);color:#111;border-color:var(--a);font-weight:600}
+input,textarea{width:100%;padding:14px 15px;border-radius:12px;border:1px solid var(--l);background:#0f1116;color:var(--t);font:inherit;margin-top:8px}
+.res{background:#0f1116;border:1px dashed var(--l);border-radius:16px;padding:22px}
+.res b{font-size:24px;color:var(--a)}
+.ok{display:none;margin-top:12px;background:#12301f;border-radius:12px;padding:14px;color:#9be7b5}
+.sale{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sale div{border-radius:20px;padding:24px;border:1px solid var(--l);background:linear-gradient(160deg,#1a1d25,#101217)}
+.sale h3{font-size:20px}.sale p{color:var(--m);font-size:14px;margin-top:6px}
+.check{list-style:none;margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.check li{background:var(--p);border:1px solid var(--l);border-radius:14px;padding:14px 16px;font-size:15px}
+.check li:before{content:"✓ ";color:#3ddc84;font-weight:700}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.rev div{background:var(--p);border:1px solid var(--l);border-radius:20px;padding:24px}
+.rev .s{color:var(--a);letter-spacing:2px;font-size:14px}.rev p{margin:10px 0}.rev small{color:var(--m)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.contact div{background:var(--p);border:1px solid var(--l);border-radius:20px;padding:24px}
+.contact span{color:var(--m);font-size:13px;display:block;margin-bottom:6px}
+.contact a{color:var(--a2)}
+footer{border-top:1px solid var(--l);padding:30px 0;color:var(--m);font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;background:var(--a);color:#111;font-weight:700;border-radius:14px;padding:14px 20px;text-decoration:none;z-index:10;box-shadow:0 10px 30px -10px #ffb020aa}
+</style></head><body>
+<nav><div class="w"><div class="logo">Oskar<b>mobile</b></div><div class="links"><a href="#repair">Ремонт</a><a href="#sale">Продажа</a><a href="#rev">Отзывы</a><a href="#contact">Контакты</a></div></div></nav>
+<header class="w hero">
+<div>
+<div class="pill"><i></i>Открыто ежедневно с 12:00 до 20:00</div>
+<h1>Починим телефон <span>за пару часов</span></h1>
+<p>Ремонт смартфонов в центре Краснодара и продажа проверенных телефонов. Честная диагностика, понятная цена до начала работ.</p>
+<a class="btn" href="#calc">Оставить заявку на ремонт</a><a class="btn o" href="#sale">Купить телефон</a>
+<div class="stats">
+<div><b>5.0</b><span>рейтинг в 2ГИС</span></div>
+<div><b>~2 ч</b><span>замена экрана</span></div>
+<div><b>от 500 ₽</b><span>диагностика</span></div>
+<div><b>12–20</b><span>без выходных</span></div>
+</div>
+</div>
+<div class="phone"><div class="scr"><div class="crack"></div><b>Как новый</b><span>после ремонта в Oskar mobile</span></div></div>
+</header>
+
+<section id="repair"><div class="w">
+<h2>Ремонт</h2>
+<p class="sub">Чиним iPhone и Android. Сначала диагностика и точная цена, потом ремонт, только с вашего согласия.</p>
+<div class="grid">
+<div class="card"><div class="ic">▣</div><h3>Замена экрана</h3><p>Разбитое стекло, полосы, не реагирует на касания. Обычно делаем за пару часов.</p><div class="price">цена после диагностики</div></div>
+<div class="card"><div class="ic">⚡</div><h3>Аккумулятор</h3><p>Быстро садится, выключается на холоде, вздулся. Ставим новую батарею.</p><div class="price">цена после диагностики</div></div>
+<div class="card"><div class="ic">⌁</div><h3>Разъём и зарядка</h3><p>Не заряжается, отходит кабель, нет звука в наушниках.</p><div class="price">цена после диагностики</div></div>
+<div class="card"><div class="ic">◎</div><h3>Камера и динамики</h3><p>Размытая камера, тихий звук, не слышно собеседника.</p><div class="price">цена после диагностики</div></div>
+<div class="card"><div class="ic">☂</div><h3>После воды</h3><p>Чем раньше принесёте, тем выше шанс спасти телефон и данные.</p><div class="price">цена после диагностики</div></div>
+<div class="card"><div class="ic">⚙</div><h3>Диагностика</h3><p>Найдём причину поломки и скажем точную стоимость ремонта.</p><div class="price">500–1 500 ₽</div></div>
+</div></div></section>
+
+<section id="calc" style="padding-top:10px"><div class="w">
+<div class="calc">
+<div>
+<h2>Заявка на ремонт</h2>
+<p class="sub" style="margin-bottom:0">Выберите телефон и что случилось. Заявка сразу приходит мастеру в Telegram, он напишет вам цену и время.</p>
+<div class="lbl">Телефон</div>
+<div class="chips" id="brand"><button>iPhone</button><button>Samsung</button><button>Xiaomi</button><button>Huawei / Honor</button><button>Другой</button></div>
+<div class="lbl">Что случилось</div>
+<div class="chips" id="prob"><button>Разбит экран</button><button>Батарея</button><button>Не заряжается</button><button>Камера</button><button>Попала вода</button><button>Не знаю</button></div>
+</div>
+<div>
+<div class="res" id="res">Выберите телефон и поломку</div>
+<input id="model" placeholder="Модель, например iPhone 13">
+<input id="ph" placeholder="Ваш телефон или ник в Telegram">
+<button class="btn" id="go" style="width:100%;margin-top:14px">Отправить заявку</button>
+<div class="ok" id="ok">Заявка отправлена! Мастер напишет вам в ближайшее время.</div>
+</div>
+</div></div></section>
+
+<section id="sale"><div class="w">
+<h2>Продажа телефонов</h2>
+<p class="sub">Подберём телефон под ваш бюджет. Каждый проверяем перед продажей, чтобы вы купили оригинал без сюрпризов.</p>
+<div class="sale">
+<div><h3>iPhone</h3><p>Новые и б/у модели, в том числе Pro и Pro Max.</p></div>
+<div><h3>Android</h3><p>Samsung, Xiaomi и другие популярные модели.</p></div>
+<div><h3>Аксессуары</h3><p>Защитные стёкла, чехлы, зарядки и кабели.</p></div>
+</div>
+<ul class="check">
+<li>Проверка оригинальности</li><li>Проверка всех функций при вас</li><li>Подбор под ваш бюджет</li><li>Честная цена без накруток</li>
+</ul>
+</div></section>
+
+<section id="rev" style="padding-top:20px"><div class="w">
+<h2>Отзывы</h2>
+<p class="sub">5.0 на 11 оценках в 2ГИС.</p>
+<div class="rev">
+<div><div class="s">★★★★★</div><p>Ремонтировал телефон, сделали экран за 2 часа. Приятный персонал, советую!</p><small>Гамлет, 2ГИС</small></div>
+<div><div class="s">★★★★★</div><p>Покупал 16 Pro Max, телефон оригинал, проверил всё от А до Я. Никита не обманул, советую!</p><small>Андрей, 2ГИС</small></div>
+<div><div class="s">★★★★★</div><p>Лучшие цены по Краснодару, продавцы добрые, всё устроило!</p><small>Максим, 2ГИС</small></div>
+<div><div class="s">★★★★★</div><p>Делал тут замену экрана, бронестекло дали в подарок.</p><small>Сергей, 2ГИС</small></div>
+</div></div></section>
+
+<section id="contact" style="padding-top:20px"><div class="w">
+<h2>Как нас найти</h2>
+<div class="contact" style="margin-top:28px">
+<div><span>Адрес</span>Краснодар, Одесская улица, 35, 1 этаж</div>
+<div><span>Время работы</span>Ежедневно с 12:00 до 20:00</div>
+<div><span>Написать</span><a href="https://t.me/NikitaApple123" target="_blank">Telegram</a></div>
+</div></div></section>
+
+<footer><div class="w">Oskar mobile · Краснодар, Одесская, 35 · демо-версия сайта</div></footer>
+<a class="fab" href="#calc">Заявка на ремонт</a>
+<script>
+let b=null,p=null;const res=document.getElementById("res");
+function chips(id,cb){const c=document.getElementById(id);[...c.children].forEach(x=>x.onclick=()=>{[...c.children].forEach(y=>y.classList.remove("on"));x.classList.add("on");cb(x.textContent);upd()})}
+chips("brand",v=>b=v);chips("prob",v=>p=v);
+function upd(){if(!b||!p){res.textContent="Выберите телефон и поломку";return}res.innerHTML="<b>"+b+" · "+p+"</b><br><span style='color:#8b90a0'>"+(p=="Разбит экран"?"Обычно меняем за пару часов. ":"")+"Точную цену мастер скажет после диагностики (500–1 500 ₽).</span>"}
+document.getElementById("go").onclick=()=>{if(!b||!p){res.textContent="Сначала выберите телефон и поломку";return}document.getElementById("ok").style.display="block"};
+</script>
+</body></html>
