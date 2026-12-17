@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tati.tattoo: тату и перманент во Владивостоке</title>
+<meta name="description" content="Tati.tattoo во Владивостоке: авторские тату, перманентный макияж бровей, удаление ремувером. Океанский проспект, 13а. Бесплатная консультация.">
+<style>
+:root{--bg:#f7f1ea;--p:#fffaf5;--t:#1c1917;--m:#7a6f66;--a:#b4746b;--l:#e7dbcf;--d:#1c1917}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+nav{position:sticky;top:0;z-index:9;background:#f7f1eaee;backdrop-filter:blur(8px);border-bottom:1px solid var(--l)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font:italic 26px Georgia,serif;letter-spacing:.01em}.logo b{color:var(--a);font-weight:400}
+nav a{color:var(--m);text-decoration:none;margin-left:22px;font-size:14px}nav a:hover{color:var(--t)}
+@media(max-width:760px){nav .links{display:none}}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:70px 0 60px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}}
+.tag{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--a)}
+h1{font:400 clamp(44px,7vw,84px)/1.02 Georgia,serif;margin:18px 0 22px;letter-spacing:-.01em}
+h1 i{color:var(--a)}
+.hero p{color:var(--m);font-size:18px;max-width:500px}
+.btn{display:inline-block;background:var(--d);color:#fff;border:0;padding:15px 28px;border-radius:99px;font-size:15px;text-decoration:none;cursor:pointer;margin:28px 10px 0 0}
+.btn.o{background:none;color:var(--t);border:1px solid var(--t)}
+.btn:hover{opacity:.88}
+.hero-img{position:relative;height:520px}
+.hero-img img{position:absolute;object-fit:cover;border-radius:220px 220px 18px 18px;box-shadow:0 30px 60px -30px #0005}
+.hero-img img:first-child{width:72%;height:100%;right:0;top:0}
+.hero-img img:last-child{width:46%;height:46%;left:0;bottom:-20px;border-radius:18px;border:8px solid var(--bg)}
+@media(max-width:860px){.hero-img{height:420px}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--l);border-bottom:1px solid var(--l);margin-top:40px}
+.stats div{padding:24px 18px;border-right:1px solid var(--l)}.stats div:last-child{border:0}
+.stats b{font:400 36px Georgia,serif;display:block;line-height:1.1}.stats span{color:var(--m);font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--l)}}
+section{padding:84px 0}
+h2{font:400 clamp(32px,5vw,52px)/1.1 Georgia,serif;margin-bottom:14px}
+.sub{color:var(--m);max-width:560px;margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--p);border:1px solid var(--l);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.card h3{font:400 24px Georgia,serif;margin-bottom:8px}
+.card p{color:var(--m);font-size:15px;flex:1}
+.price{margin-top:18px;font-size:20px;font-weight:600}.price small{color:var(--m);font-weight:400;font-size:14px}
+.card.dark{background:var(--d);color:#f7f1ea;border-color:var(--d)}.card.dark p{color:#c9bfb6}
+.gal{columns:3 260px;column-gap:14px}
+.gal img{width:100%;margin-bottom:14px;border-radius:14px;display:block;break-inside:avoid;cursor:zoom-in;transition:transform .3s}
+.gal img:hover{transform:scale(1.015)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;counter-reset:s}
+.steps div{border-top:1px solid var(--t);padding-top:18px}
+.steps div:before{counter-increment:s;content:"0" counter(s);font:italic 20px Georgia,serif;color:var(--a)}
+.steps h4{font-size:18px;margin:6px 0}.steps p{color:var(--m);font-size:15px}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.rev blockquote{background:var(--p);border:1px solid var(--l);border-radius:18px;padding:28px;font:italic 18px/1.55 Georgia,serif}
+.rev cite{display:block;margin-top:16px;font:normal 14px system-ui,sans-serif;color:var(--m)}
+.stars{color:var(--a);letter-spacing:3px;font-style:normal;font-size:14px;display:block;margin-bottom:10px}
+.book{background:var(--d);color:#f7f1ea;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:860px){.book{grid-template-columns:1fr;padding:32px 22px}}
+.book p{color:#c9bfb6}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #3a3531;background:#26221f;color:#f7f1ea;font:inherit}
+textarea{min-height:90px;resize:vertical}
+form .btn{background:var(--a);margin:6px 0 0;width:100%}
+.ok{display:none;background:#2c3a2c;border-radius:12px;padding:16px;color:#cfe8cf}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.contacts a{color:var(--t)}
+footer{border-top:1px solid var(--l);padding:30px 0;color:var(--m);font-size:14px}
+.lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;cursor:zoom-out}
+.lb img{max-width:92vw;max-height:90vh;border-radius:10px}
+.fab{position:fixed;right:18px;bottom:18px;background:var(--a);color:#fff;border-radius:99px;padding:14px 20px;text-decoration:none;box-shadow:0 10px 30px -10px #0007;z-index:10;font-size:15px}
+</style></head><body>
+<nav><div class="w"><div class="logo">Tati<b>.</b>tattoo</div><div class="links"><a href="#svc">Услуги</a><a href="#works">Работы</a><a href="#rev">Отзывы</a><a href="#book">Запись</a></div></div></nav>
+<header class="w hero">
+<div>
+<div class="tag">Владивосток · тату и перманент</div>
+<h1>Тату, которое <i>хочется</i> носить</h1>
+<p>Авторские эскизы, тонкая линия и аккуратный перманент бровей. Татьяна учтёт каждую идею и доведёт её до идеала, а консультация бесплатная.</p>
+<a class="btn" href="#book">Записаться</a><a class="btn o" href="#works">Смотреть работы</a>
+</div>
+<div class="hero-img">
+<img src="https://i9.photo.2gis.com/photo-gallery/3f2e6019-6907-4271-8c0f-32b6bde61941_656x340.jpg" alt="Тату Tati.tattoo">
+<img src="https://i1.photo.2gis.com/photo-gallery/c9189f50-bc2f-4683-af5e-569833ba9e25_656x340.jpg" alt="Работа мастера">
+</div>
+</header>
+<div class="w"><div class="stats">
+<div><b>5.0</b><span>рейтинг в 2ГИС</span></div>
+<div><b>20</b><span>оценок клиентов</span></div>
+<div><b>100+</b><span>фото работ</span></div>
+<div><b>0 ₽</b><span>консультация и эскиз</span></div>
+</div></div>
+
+<section id="svc"><div class="w">
+<h2>Услуги и цены</h2>
+<p class="sub">Цены из актуального прайса. Точную стоимость тату Татьяна назовёт на консультации, после обсуждения размера и места.</p>
+<div class="svc">
+<div class="card"><h3>Татуировка</h3><p>Индивидуальный эскиз под вашу идею: тонкая линия, графика, цветные работы.</p><div class="price">от 4 000 ₽</div></div>
+<div class="card"><h3>Перманент бровей</h3><p>Подбор формы и оттенка под ваше лицо, естественный результат без «нарисованности».</p><div class="price">8 000 ₽</div></div>
+<div class="card"><h3>Удаление ремувером</h3><p>Бережное осветление старого перманента или неудачной работы.</p><div class="price">4 000 ₽</div></div>
+<div class="card dark"><h3>Консультация</h3><p>Обсудим идею, место и размер, подберём стиль. Ни к чему не обязывает.</p><div class="price">Бесплатно</div></div>
+<div class="card"><h3>Подарочный сертификат</h3><p>Красивый подарок для того, кто давно мечтает о тату или новых бровях.</p><div class="price">от 3 000 ₽</div></div>
+</div></div></section>
+
+<section id="works" style="padding-top:20px"><div class="w">
+<h2>Работы</h2>
+<p class="sub">Свежие тату и перманент, на некоторых фото уже зажившие работы.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section style="padding-top:20px"><div class="w">
+<h2>Как проходит запись</h2>
+<div class="steps" style="margin-top:34px">
+<div><h4>Заявка</h4><p>Оставляете заявку на сайте или пишете в Telegram, WhatsApp.</p></div>
+<div><h4>Консультация</h4><p>Обсуждаем идею, размер и место, Татьяна готовит эскиз.</p></div>
+<div><h4>Сеанс</h4><p>Чисто, спокойно и комфортно, в уютной студии на мансардном этаже.</p></div>
+<div><h4>Уход</h4><p>Подробная памятка по заживлению и связь с мастером, если появятся вопросы.</p></div>
+</div></div></section>
+
+<section id="rev" style="padding-top:20px"><div class="w">
+<h2>Отзывы</h2>
+<p class="sub">5.0 на 20 оценках в 2ГИС.</p>
+<div class="rev">
+<blockquote><span class="stars">★★★★★</span>Цены не кусаются, Танечка приятна в общении. Эскиз, идеи, всё учтёт и сделает в идеале.<cite>Эля, 2ГИС</cite></blockquote>
+<blockquote><span class="stars">★★★★★</span>Танюша самый лучший мастер, в салоне всегда чисто и красиво, тату набила как и хотела.<cite>Софья, 2ГИС</cite></blockquote>
+<blockquote><span class="stars">★★★★★</span>Делала перманент бровей. Внимательный, аккуратный и профессиональный подход, учла все пожелания.<cite>Анастасия, 2ГИС</cite></blockquote>
+</div></div></section>
+
+<section id="book" style="padding-top:20px"><div class="w">
+<div class="book">
+<div>
+<h2 style="color:#f7f1ea">Запись на консультацию</h2>
+<p>Оставьте заявку, Татьяна напишет вам и подберёт удобное время. Заявка сразу приходит мастеру в Telegram.</p>
+<div class="contacts">
+<div><p>Адрес</p><div style="color:#f7f1ea">Океанский проспект, 13а<br>офис 501, мансардный этаж</div></div>
+<div><p>Связаться</p><div><a style="color:#f7f1ea" href="https://wa.me/79140691761" target="_blank">WhatsApp</a> · <a style="color:#f7f1ea" href="https://t.me/tatianakavun" target="_blank">Telegram</a></div></div>
+</div>
+</div>
+<form id="f">
+<input required placeholder="Ваше имя">
+<input required placeholder="Телефон или ник в Telegram">
+<select><option>Татуировка</option><option>Перманент бровей</option><option>Удаление ремувером</option><option>Подарочный сертификат</option><option>Пока просто консультация</option></select>
+<textarea placeholder="Опишите идею: что, где и какого размера"></textarea>
+<button class="btn">Отправить заявку</button>
+<div class="ok" id="ok">Спасибо! Заявка отправлена, Татьяна скоро свяжется с вами.</div>
+</form>
+</div></div></section>
+
+<footer><div class="w">Tati.tattoo · Владивосток, Океанский проспект, 13а · демо-версия сайта</div></footer>
+<a class="fab" href="#book">Записаться</a>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const P="i1/06002854-21f1-458e-9d06-2f72e8823179 i6/77cc0149-b70d-43eb-94c8-b3e0b2711045 i3/7fd4ca98-fa39-43e0-a6f7-e07abfc0c3b3 i4/47cfd788-5a31-447e-9b31-98d62e8f98b4 i6/f4ced2a4-d9fb-4fcc-a6ec-677085018e72 i5/739a3ff9-135d-486a-9115-393f82b60a75 i7/ec20c92a-7b43-46f6-8dc6-8553b3bbb893 i9/8f73ae16-83af-4118-9076-f32f3d0cb58e i5/15c726d7-b79f-4ee5-a550-1b8f31277ead i4/679c088d-4073-4ddf-b63b-30a9dc8bc136 i3/2d44c04f-e90b-4e5a-8ddd-f22047fdc13b i5/d5ab07ec-fa08-4e32-93be-7ec5399ba8eb i6/e8b32518-bc43-4cc9-bf10-b44604778287".split(" ");
+const g=document.getElementById("gal"),lb=document.getElementById("lb");
+P.forEach(p=>{const[h,id]=p.split("/");const i=new Image();i.loading="lazy";i.src="https://"+h+".photo.2gis.com/photo-gallery/"+id+"_656x340.jpg";i.alt="Работа Tati.tattoo";i.onerror=()=>i.remove();i.onclick=()=>{lb.firstChild.src=i.src;lb.style.display="flex"};g.appendChild(i)});
+lb.onclick=()=>lb.style.display="none";
+document.getElementById("f").onsubmit=e=>{e.preventDefault();document.getElementById("ok").style.display="block";e.target.querySelector("button").style.display="none"};
+</script>
+</body></html>
