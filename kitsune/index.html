@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitsune — пирсинг и тату у Китай-города</title>
+<meta name="description" content="Kitsune: пирсинг и тату в Москве, Лучников переулок 7/4 ст6. Имплантационный титан, запись онлайн, ежедневно 12:00–22:00.">
+<style>
+:root{--bg:#0d0b0c;--card:#17131a;--line:#2a2230;--txt:#f3ece8;--mute:#a89ea8;--fox:#ff6a2b;--fox2:#ffb36b;--pink:#ff3d7f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(13,11,12,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.18em}
+.logo svg{width:34px;height:34px}
+.nav nav{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+.nav nav a:hover{color:var(--fox2)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--fox),var(--pink));color:#fff;font-weight:700;padding:13px 22px;border-radius:14px;border:0;cursor:pointer;font-size:15px;box-shadow:0 10px 30px -10px rgba(255,106,43,.7)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.hero{position:relative;overflow:hidden;padding:90px 0 70px}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(255,106,43,.28),transparent 60%);filter:blur(10px)}
+.hero:after{content:"狐";position:absolute;right:4%;top:40px;font-size:300px;line-height:1;color:rgba(255,255,255,.035);font-family:serif}
+.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.05;max-width:720px;position:relative}
+.hero h1 span{background:linear-gradient(90deg,var(--fox2),var(--pink));-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--mute);font-size:18px;max-width:560px;margin:20px 0 30px;position:relative}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:54px;position:relative}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.fact b{display:block;font-size:24px;color:var(--fox2)}
+.fact small{color:var(--mute)}
+section{padding:70px 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.sub{color:var(--mute);margin-bottom:30px;max-width:640px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;font-size:14px}
+.tab.on{background:var(--fox);border-color:var(--fox);color:#fff}
+.price{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pi{display:flex;justify-content:space-between;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:.2s}
+.pi:hover{border-color:var(--fox)}
+.pi b{white-space:nowrap;color:var(--fox2)}
+.note{margin-top:18px;color:var(--mute);font-size:14px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.w{background:linear-gradient(160deg,#1c1520,#141016);border:1px solid var(--line);border-radius:20px;padding:24px}
+.w i{font-style:normal;font-size:28px}
+.w h3{margin:10px 0 6px}
+.w p{color:var(--mute);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.st{position:relative;padding:22px 18px 18px;border-radius:18px;border:1px dashed var(--line)}
+.st:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:16px;background:var(--fox);color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
+.st p{color:var(--mute);font-size:14px;margin-top:4px}
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:14px}
+label{font-size:13px;color:var(--mute)}
+input,select,textarea{width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#0f0c11;color:var(--txt);font-size:15px;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--txt);cursor:pointer;font-size:14px}
+.chip.on{border-color:var(--fox);background:rgba(255,106,43,.15)}
+.ok{display:none;padding:14px;border-radius:12px;background:rgba(255,106,43,.12);border:1px solid var(--fox);font-size:14px}
+.info{display:grid;gap:14px;align-content:start}
+.ib{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.ib h4{margin-bottom:6px}
+.ib p,.ib a{color:var(--mute);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;color:var(--txt)}
+.links a:hover{border-color:var(--fox)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--mute);margin-top:8px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30}
+@media(max-width:860px){.nav nav{display:none}.facts{grid-template-columns:repeat(2,1fr)}.price,.why,.book{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero:after{font-size:180px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><svg viewBox="0 0 64 64" fill="none"><path d="M8 10l14 14h20l14-14-4 26c-2 12-11 20-20 20S14 48 12 36L8 10z" fill="url(#g)"/><circle cx="24" cy="34" r="3" fill="#0d0b0c"/><circle cx="40" cy="34" r="3" fill="#0d0b0c"/><path d="M28 44h8l-4 4z" fill="#0d0b0c"/><defs><linearGradient id="g" x1="8" y1="10" x2="56" y2="56"><stop stop-color="#ffb36b"/><stop offset="1" stop-color="#ff3d7f"/></linearGradient></defs></svg>KITSUNE</a>
+<nav><a href="#price">Цены</a><a href="#why">Почему мы</a><a href="#how">Как проходит</a><a href="#book">Запись</a><a href="#faq">Вопросы</a></nav>
+<a class="btn" href="#book">Записаться</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<h1>Пирсинг и тату <span>у Китай-города</span></h1>
+<p>Kitsune — студия пирсинга и тату в центре Москвы. Прокол с украшением из имплантационного титана уже в стоимости, работаем ежедневно по записи.</p>
+<div class="row"><a class="btn" href="#book">Выбрать прокол и время</a><a class="btn ghost" href="#price">Смотреть цены</a></div>
+<div class="facts">
+<div class="fact"><b>4.8 ★</b><small>рейтинг в 2ГИС</small></div>
+<div class="fact"><b>60+</b><small>видов проколов</small></div>
+<div class="fact"><b>12–22</b><small>ежедневно</small></div>
+<div class="fact"><b>Титан</b><small>базовое украшение в цене</small></div>
+</div>
+</div></div>
+
+<section id="price"><div class="wrap">
+<h2>Цены</h2>
+<p class="sub">Цены из нашего онлайн-журнала. Нажмите на услугу, и она подставится в форму записи.</p>
+<div class="tabs" id="tabs"></div>
+<div class="price" id="plist"></div>
+<p class="note">Базовое украшение из имплантационного титана (лабрет с шариком) входит в стоимость прокола. Есть возрастные ограничения, уточняйте при записи.</p>
+</div></section>
+
+<section id="why" style="background:#100d12"><div class="wrap">
+<h2>Почему к нам</h2>
+<p class="sub">Прокол — это маленькая операция. Мы относимся к нему именно так.</p>
+<div class="why">
+<div class="w"><i>🧪</i><h3>Имплантационный титан</h3><p>Ставим только безопасные материалы. Базовое украшение уже в цене прокола.</p></div>
+<div class="w"><i>🩹</i><h3>Уход после прокола</h3><p>Расскажем, как ухаживать, а если что-то беспокоит, приходите на осмотр, консультацию и лечение.</p></div>
+<div class="w"><i>💍</i><h3>Каталог украшений</h3><p>Подберём украшение под прокол, сделаем замену, даунсайз или апсайз.</p></div>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>Как проходит запись</h2>
+<p class="sub">Без звонков: всё онлайн за пару минут.</p>
+<div class="steps">
+<div class="st"><b>Выбираете прокол</b><p>Из прайса или пишете «нужна консультация».</p></div>
+<div class="st"><b>Оставляете ник в Telegram</b><p>Администратор напишет вам сам.</p></div>
+<div class="st"><b>Подтверждаете время</b><p>Небольшая предоплата закрепляет слот за вами.</p></div>
+<div class="st"><b>Приходите</b><p>Лучников переулок, 7/4 ст6, 5 минут от метро.</p></div>
+</div>
+</div></section>
+
+<section id="book" style="background:#100d12"><div class="wrap">
+<h2>Онлайн-запись</h2>
+<p class="sub">Заполните форму, и администратор свяжется с вами в Telegram.</p>
+<div class="book">
+<form id="f" onsubmit="return send(event)">
+<label>Услуга<select id="svc"></select></label>
+<label>День<div class="chips" id="days"></div></label>
+<label>Время<div class="chips" id="times"></div></label>
+<label>Ваше имя<input required placeholder="Как к вам обращаться"></label>
+<label>Ник в Telegram или телефон<input required placeholder="@nickname"></label>
+<label>Комментарий<textarea rows="2" placeholder="Например: хочу два прокола, нужна консультация"></textarea></label>
+<button class="btn" type="submit">Отправить заявку</button>
+<div class="ok" id="ok">Заявка отправлена! Администратор напишет вам в Telegram, чтобы подтвердить время.</div>
+</form>
+<div class="info">
+<div class="ib"><h4>📍 Адрес</h4><p>Москва, Лучников переулок, 7/4 ст6<br>метро Китай-город</p></div>
+<div class="ib"><h4>🕛 Время работы</h4><p>Ежедневно 12:00–22:00, по предварительной записи</p></div>
+<div class="ib"><h4>💬 Связаться</h4><p><a href="tel:+79775666654">+7 977 566-66-54</a></p>
+<div class="links"><a href="https://t.me/kitsumori">Telegram</a><a href="https://t.me/kitsunepiercing">Канал</a><a href="https://vk.com/kitsune_piercing">Каталог украшений ВК</a></div></div>
+</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Частые вопросы</h2>
+<div class="faq">
+<details><summary>Украшение входит в стоимость?</summary><p>Да, базовое украшение из имплантационного титана (лабрет с шариком) уже включено в цену прокола. Другое украшение можно выбрать отдельно.</p></details>
+<details><summary>Нужна ли предоплата?</summary><p>После заявки администратор свяжется с вами для внесения предоплаты. Без неё время может занять другой клиент.</p></details>
+<details><summary>Можно со своим украшением?</summary><p>Для большинства проколов обсудим индивидуально. В микродермал принесённые украшения не ставим: это микроимплант, риск инфекции.</p></details>
+<details><summary>С какого возраста можно?</summary><p>Есть возрастные ограничения, точнее подскажем при записи.</p></details>
+</div>
+</div></section>
+
+<footer><div class="wrap">© Kitsune, пирсинг и тату · Москва, Лучников пер., 7/4 ст6 · Демо-версия сайта</div></footer>
+<a class="btn fab" href="#book">Записаться</a>
+
+<script>
+const P={
+"Уши":[["Одна мочка","2 000–2 500 ₽"],["Пара мочек","4 000–4 500 ₽"],["Хеликс","2 500–3 000 ₽"],["Конч","2 500–3 000 ₽"],["Трагус","2 500–3 000 ₽"],["Индастриал","до 4 500 ₽"],["Дэйс","3 500 ₽"],["Антитрагус","3 500 ₽"],["Флэт","до 3 000 ₽"],["Рук","до 3 000 ₽"],["Снаг","до 3 500 ₽"],["Биг конч","3 500–4 000 ₽"]],
+"Лицо":[["Ноздря (нострил)","до 3 000 ₽"],["Симметрия ноздрей","до 6 000 ₽"],["Септум","до 3 000 ₽"],["Бровь","до 3 000 ₽"],["Лабрет","до 3 000 ₽"],["Медуза","до 3 000 ₽"],["Монро / Мадонна","до 3 000 ₽"],["Бридж","3 500–4 000 ₽"],["Укус змеи","до 4 500 ₽"],["Укус ангела","4 500–5 000 ₽"],["Щёки","6 000 ₽"],["Язык","до 3 000 ₽"]],
+"Тело":[["Пупок","до 3 500 ₽"],["Один сосок","3 000 ₽"],["Пара сосков","5 000–6 000 ₽"],["Микродермал","3 500 ₽"],["Удаление микродермала","1 500–2 000 ₽"]],
+"Уход и украшения":[["Осмотр / консультация","до 500 ₽"],["Замена украшения","500 ₽"],["Снятие","500 ₽"],["Даунсайз (один прокол)","1 000 ₽"],["Апсайз","1 000 ₽"],["Восстановление прокола","500–2 000 ₽"],["Лечение","до 1 000 ₽"],["Проф. чистка украшений","500 ₽"],["Растягивание тоннелей","2 000–3 000 ₽"]]};
+const tabs=document.getElementById('tabs'),pl=document.getElementById('plist'),svc=document.getElementById('svc');
+Object.keys(P).forEach((k,i)=>{const b=document.createElement('button');b.className='tab'+(i?'':' on');b.textContent=k;b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(k)};tabs.appendChild(b);P[k].forEach(([n,p])=>{const o=document.createElement('option');o.textContent=n+' — '+p;svc.appendChild(o)})});
+function show(k){pl.innerHTML='';P[k].forEach(([n,p])=>{const d=document.createElement('div');d.className='pi';d.innerHTML='<span>'+n+'</span><b>'+p+'</b>';d.onclick=()=>{[...svc.options].forEach(o=>{if(o.textContent.startsWith(n+' —'))o.selected=true});location.hash='book'};pl.appendChild(d)})}
+show('Уши');
+const days=document.getElementById('days'),times=document.getElementById('times'),dn=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+function chips(el,arr){el.innerHTML='';arr.forEach((t,i)=>{const c=document.createElement('button');c.type='button';c.className='chip'+(i?'':' on');c.textContent=t;c.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on')};el.appendChild(c)})}
+const now=new Date();chips(days,[0,1,2,3,4,5,6].map(i=>{const d=new Date(now);d.setDate(d.getDate()+i);return (i==0?'Сегодня':i==1?'Завтра':dn[d.getDay()])+' '+d.getDate()+'.'+String(d.getMonth()+1).padStart(2,'0')}));
+chips(times,['12:00','13:30','15:00','16:30','18:00','19:30','21:00']);
+function send(e){e.preventDefault();document.getElementById('ok').style.display='block';return false}
+</script>
+</body>
+</html>
