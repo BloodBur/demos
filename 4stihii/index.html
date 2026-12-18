@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4 Стихии — массаж, депиляция и уход за волосами в Барнауле</title>
+<meta name="description" content="Кабинет «4 Стихии», Барнаул, проспект Ленина 195. Массаж, шугаринг и воск, уход за лицом, реконструкция волос. Ежедневно 9:00–23:00.">
+<style>
+:root{--bg:#f6f1ea;--ink:#2a2622;--mute:#7a7066;--line:#e4dacd;--earth:#8a5a3b;--water:#3f7f8c;--fire:#d0703c;--air:#a9b8c4;--card:#fffdf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+header{position:sticky;top:0;z-index:20;background:rgba(246,241,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.dots{display:grid;grid-template-columns:1fr 1fr;gap:3px;width:30px;height:30px}
+.dots i{border-radius:50%}
+.dots i:nth-child(1){background:var(--water)}.dots i:nth-child(2){background:var(--fire)}.dots i:nth-child(3){background:var(--earth)}.dots i:nth-child(4){background:var(--air)}
+.nav nav{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+.btn{display:inline-block;background:var(--earth);color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{padding:76px 0 56px}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;color:var(--earth);margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08}
+.hero p{color:var(--mute);font-size:18px;max-width:520px;margin:18px 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.el{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.e{aspect-ratio:1;border-radius:28px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.e b{font-size:18px}.e small{opacity:.85;font-size:13px}
+.e1{background:linear-gradient(160deg,#5a9aa6,var(--water))}.e2{background:linear-gradient(160deg,#e79a63,var(--fire))}.e3{background:linear-gradient(160deg,#a87656,var(--earth))}.e4{background:linear-gradient(160deg,#c9d4dc,#8e9fad)}
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:28px;max-width:620px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer;font-size:14px}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.price{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pi{display:flex;justify-content:space-between;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px;cursor:pointer}
+.pi:hover{border-color:var(--earth)}
+.pi b{white-space:nowrap;color:var(--earth)}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.p h4{font-size:15px;margin-bottom:10px}.p b{font-size:24px;color:var(--fire)}
+.dark{background:#2a2622;color:#f3ece3}.dark .sub{color:#bfb3a6}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.st{border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:20px}
+.st p{color:#bfb3a6;font-size:14px;margin-top:4px}
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:14px}
+label{font-size:13px;color:var(--mute)}
+input,select{width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:15px;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.chip.on{border-color:var(--earth);background:#f1e5da;color:var(--earth)}
+.ok{display:none;padding:14px;border-radius:12px;background:#f1e5da;font-size:14px}
+.info{display:grid;gap:14px;align-content:start}
+.ib{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.ib p{color:var(--mute)}
+.links{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.links a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30}
+@media(max-width:860px){.nav nav{display:none}.hero .g,.book{grid-template-columns:1fr}.price{grid-template-columns:1fr}.pk{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span class="dots"><i></i><i></i><i></i><i></i></span>4 Стихии</a>
+<nav><a href="#price">Цены</a><a href="#packs">Пакеты</a><a href="#book">Запись</a></nav>
+<a class="btn" href="#book">Записаться</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap g">
+<div>
+<span class="tag">★ 5.0 в 2ГИС · 95 оценок</span>
+<h1 class="serif">Массаж, гладкая кожа и красивые волосы в одном кабинете</h1>
+<p>Уютный кабинет на проспекте Ленина. Массаж, шугаринг и воск, уход за лицом и реконструкция волос. Работаем каждый день с 9 до 23.</p>
+<div class="row"><a class="btn" href="#book">Записаться</a><a class="btn ghost" href="#price">Смотреть цены</a></div>
+</div>
+<div class="el">
+<div class="e e1"><b>Массаж</b><small>от 1 000 ₽</small></div>
+<div class="e e2"><b>Шугаринг и воск</b><small>от 250 ₽</small></div>
+<div class="e e3"><b>Волосы</b><small>от 1 000 ₽</small></div>
+<div class="e e4"><b>Уход за лицом</b><small>от 700 ₽</small></div>
+</div>
+</div></div>
+
+<section id="price" style="padding-top:20px"><div class="wrap">
+<h2 class="serif">Цены</h2>
+<p class="sub">Нажмите на услугу, и она подставится в форму записи.</p>
+<div class="tabs" id="tabs"></div>
+<div class="price" id="plist"></div>
+</div></section>
+
+<section id="packs" style="padding-top:10px"><div class="wrap">
+<h2 class="serif">Пакеты для фигуры</h2>
+<p class="sub">Курсы аппаратного массажа. Разовый сеанс 60 минут: 1 000 ₽.</p>
+<div class="pk">
+<div class="p"><h4>Экспресс-похудение</h4><b>4 000 ₽</b></div>
+<div class="p"><h4>Приятные потери — легко!</h4><b>7 500 ₽</b></div>
+<div class="p"><h4>Красивая фигура</h4><b>10 000 ₽</b></div>
+<div class="p"><h4>Полный безлимит</h4><b>15 000 ₽</b></div>
+</div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<h2 class="serif">Как записаться</h2>
+<p class="sub">Пара минут, без звонков.</p>
+<div class="steps">
+<div class="st"><b>Выберите услугу</b><p>Из прайса выше или «нужна консультация».</p></div>
+<div class="st"><b>День и время</b><p>Ежедневно с 9:00 до 23:00.</p></div>
+<div class="st"><b>Подтверждение</b><p>Юлия напишет вам и подтвердит запись.</p></div>
+</div>
+</div></section>
+
+<section id="book"><div class="wrap">
+<h2 class="serif">Онлайн-запись</h2>
+<p class="sub">Оставьте заявку, мастер свяжется с вами.</p>
+<div class="book">
+<form onsubmit="return send(event)">
+<label>Услуга<select id="svc"></select></label>
+<label>День<div class="chips" id="days"></div></label>
+<label>Время<div class="chips" id="times"></div></label>
+<label>Ваше имя<input required placeholder="Как к вам обращаться"></label>
+<label>Телефон или Telegram<input required placeholder="+7 ___ ___-__-__"></label>
+<button class="btn" type="submit">Отправить заявку</button>
+<div class="ok" id="ok">Спасибо! Скоро свяжемся, чтобы подтвердить время.</div>
+</form>
+<div class="info">
+<div class="ib"><h4>📍 Адрес</h4><p>Барнаул, проспект Ленина, 195</p></div>
+<div class="ib"><h4>🕘 Режим работы</h4><p>Ежедневно 9:00–23:00</p></div>
+<div class="ib"><h4>📞 Связаться</h4><p><a href="tel:+79520014199">+7 952 001-41-99</a></p>
+<div class="links"><a href="https://wa.me/79520014199">WhatsApp</a><a href="https://t.me/Julie_K94">Telegram</a><a href="https://vk.ru/jyliyak">ВКонтакте</a></div></div>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">© 4 Стихии · Барнаул, проспект Ленина, 195 · Демо-версия сайта</div></footer>
+<a class="btn fab" href="#book">Записаться</a>
+<script>
+const P={
+"Массаж":[["Классический, 60 мин","1 700 ₽"],["Классический общий, 90 мин","2 300 ₽"],["Расслабляющий, 60 мин","1 700 ₽"],["Медовый","1 000 ₽"],["Баночный антицеллюлитный","1 000 ₽"],["Массаж лица и головы","1 000 ₽"]],
+"Шугаринг":[["Подмышечные впадины","450 ₽"],["Руки до локтя","600 ₽"],["Руки полностью","1 300 ₽"],["Голени / бёдра","600 ₽"],["Ноги полностью","1 300 ₽"],["Грудь / живот","700 ₽"],["Спина","1 300 ₽"],["Поясница","500 ₽"],["1 зона на лице","350 ₽"],["Бикини классика","400 ₽"],["Бикини среднее","450 ₽"],["Глубокое бикини","600 ₽"]],
+"Воск":[["Подмышечные впадины","300 ₽"],["Руки до локтя","400 ₽"],["Руки полностью","500 ₽"],["Голени","450 ₽"],["Ноги полностью","600 ₽"],["1 зона на лице","250 ₽"],["Ягодицы","350 ₽"],["Живот полностью","350 ₽"]],
+"Лицо":[["Гидровакуумная чистка","2 000 ₽"],["Ультразвуковая чистка","1 500 ₽"],["Гигиеническая чистка","900 ₽"],["RF-лифтинг","1 200 ₽"],["Кислородная мезотерапия","1 200 ₽"],["LED-терапия","800 ₽"],["Криотерапия","700 ₽"],["Ультразвуковой фонофорез","500 ₽"]],
+"Волосы":[["Тотальная реконструкция","3 000 ₽"],["Кератиновое выпрямление","2 500 ₽"],["Ботокс волос","2 500 ₽"],["Нанопластика","2 500 ₽"],["Биксипластия","2 500 ₽"],["Холодное восстановление","1 500 ₽"],["Коллагенирование","1 500 ₽"],["Полировка волос","1 000 ₽"]]};
+const tabs=document.getElementById('tabs'),pl=document.getElementById('plist'),svc=document.getElementById('svc');
+Object.keys(P).forEach((k,i)=>{const b=document.createElement('button');b.className='tab'+(i?'':' on');b.textContent=k;b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(k)};tabs.appendChild(b);P[k].forEach(([n,p])=>{const o=document.createElement('option');o.textContent=k+': '+n+' — '+p;svc.appendChild(o)})});
+function show(k){pl.innerHTML='';P[k].forEach(([n,p])=>{const d=document.createElement('div');d.className='pi';d.innerHTML='<span>'+n+'</span><b>'+p+'</b>';d.onclick=()=>{[...svc.options].forEach(o=>{if(o.textContent.startsWith(k+': '+n+' —'))o.selected=true});location.hash='book'};pl.appendChild(d)})}
+show('Массаж');
+const days=document.getElementById('days'),times=document.getElementById('times'),dn=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+function chips(el,arr){el.innerHTML='';arr.forEach((t,i)=>{const c=document.createElement('button');c.type='button';c.className='chip'+(i?'':' on');c.textContent=t;c.onclick=()=>{el.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on')};el.appendChild(c)})}
+const now=new Date();chips(days,[0,1,2,3,4,5,6].map(i=>{const d=new Date(now);d.setDate(d.getDate()+i);return (i==0?'Сегодня':i==1?'Завтра':dn[d.getDay()])+' '+d.getDate()+'.'+String(d.getMonth()+1).padStart(2,'0')}));
+chips(times,['09:00','11:00','13:00','15:00','17:00','19:00','21:00']);
+function send(e){e.preventDefault();document.getElementById('ok').style.display='block';return false}
+</script>
+</body>
+</html>
