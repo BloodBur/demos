@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Студия бровей, ресниц и перманентного макияжа — Иркутск</title>
+<meta name="description" content="Студия красоты бровей, ресниц и перманентного макияжа в Иркутске, ул. Летописца Нита Романова, 31. Ежедневно 8:00–20:00 по предварительной записи.">
+<style>
+:root{--bg:#f6efe9;--ink:#33241f;--mute:#8b766b;--line:#e6d8cd;--rose:#b5675c;--deep:#3a2621;--gold:#c59a6a;--card:#fffaf6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.w{max-width:1060px;margin:0 auto;padding:0 20px}
+.s{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+header{position:sticky;top:0;z-index:20;background:rgba(246,239,233,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-size:22px;color:var(--deep);letter-spacing:.3px}.logo i{color:var(--rose)}
+.nav nav{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+.btn{display:inline-block;background:var(--rose);color:#fff;font-weight:600;padding:13px 26px;border-radius:999px;border:0;cursor:pointer;font-size:15px}
+.btn.g{background:transparent;color:var(--deep);border:1px solid var(--deep)}
+.hero{padding:60px 0 36px}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;color:var(--rose);margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.1;color:var(--deep)}
+.hero p{color:var(--mute);font-size:18px;max-width:500px;margin:18px 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.ph{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(58,38,33,.18);background:#e9d8cc;aspect-ratio:4/5}
+.ph img{width:122%;height:122%;object-fit:cover;object-position:left top;display:block}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.f b{display:block;font-size:22px;color:var(--rose)}.f span{font-size:13px;color:var(--mute)}
+section{padding:58px 0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:8px;color:var(--deep)}
+.sub{color:var(--mute);margin-bottom:26px;max-width:620px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;cursor:pointer;transition:.2s}
+.card:hover{border-color:var(--rose);transform:translateY(-3px)}
+.card em{font-style:normal;color:var(--gold);font-size:13px;letter-spacing:1px;text-transform:uppercase}
+.card h3{font-family:Georgia,serif;font-weight:400;font-size:24px;margin:8px 0;color:var(--deep)}
+.card p{color:var(--mute);font-size:14px}
+.card b{display:block;margin-top:16px;color:var(--rose);font-size:14px}
+.dark{background:var(--deep);color:#f1e4da}.dark h2{color:#f0d9bd}.dark .sub{color:#c9b3a6}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.c{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px}
+.c h4{font-family:Georgia,serif;font-weight:400;font-size:20px;color:#f0d9bd;margin-bottom:6px}
+.c p{color:#c9b3a6;font-size:14px}
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:14px}
+label{font-size:13px;color:var(--mute)}
+input,select{width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:15px;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.chip.on{border-color:var(--rose);background:#f6e3de;color:var(--rose)}
+.ok{display:none;padding:14px;border-radius:12px;background:#f6e3de;font-size:14px;color:var(--rose)}
+.info{display:grid;gap:12px;align-content:start}
+.ib{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.ib small{color:var(--mute);display:block;font-size:12px;text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+footer{padding:30px 0 50px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:820px){.hero .g,.book,.cols,.cards{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.nav nav{display:none}.ph{max-width:420px}}
+</style>
+</head>
+<body>
+<header><div class="w nav"><div class="logo s">Студия <i>красоты</i></div><nav><a href="#uslugi">Услуги</a><a href="#zapis">Запись</a><a href="#kontakty">Контакты</a></nav><a class="btn" href="#zapis">Записаться</a></div></header>
+
+<div class="hero"><div class="w g">
+<div><span class="tag">★ 5.0 · 57 оценок в 2ГИС · Иркутск</span>
+<h1 class="s">Брови, ресницы и перманентный макияж в Иркутске</h1>
+<p>Студия красоты бровей, ресниц и перманентного макияжа. Работаем ежедневно с 8:00 до 20:00 по предварительной записи.</p>
+<div class="row"><a class="btn" href="#zapis">Записаться онлайн</a><a class="btn g" href="#uslugi">Что мы делаем</a></div></div>
+<div class="ph"><img src="https://i8.photo.2gis.com/main/branch/11/70000001100100719/common" alt="Работа студии" onerror="this.style.display='none'"></div>
+</div></div>
+
+<div class="w"><div class="facts">
+<div class="f"><b>5.0</b><span>рейтинг в 2ГИС</span></div>
+<div class="f"><b>57</b><span>оценок клиентов</span></div>
+<div class="f"><b>8–20</b><span>ежедневно</span></div>
+<div class="f"><b>3</b><span>направления работы</span></div>
+</div></div>
+
+<section id="uslugi"><div class="w">
+<h2 class="s">Направления</h2>
+<p class="sub">Нажмите на направление, и оно подставится в форму записи. Стоимость процедур вы можете добавить сюда в любой момент.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section class="dark"><div class="w">
+<h2 class="s">Запись без переписки</h2>
+<p class="sub">Клиент выбирает направление и время на сайте, а заявка приходит вам в Telegram.</p>
+<div class="cols">
+<div class="c"><h4>1. Выбирает направление</h4><p>Брови, ресницы или перманентный макияж.</p></div>
+<div class="c"><h4>2. Оставляет заявку</h4><p>Имя, телефон, удобный день и время.</p></div>
+<div class="c"><h4>3. Вы подтверждаете</h4><p>Уведомление приходит сразу, ответ в пару касаний.</p></div>
+</div></div></section>
+
+<section id="zapis"><div class="w">
+<h2 class="s">Онлайн-запись</h2>
+<p class="sub">Это демо-версия: заявка никуда не уходит, но в рабочем сайте попадёт вам в Telegram.</p>
+<div class="book">
+<form onsubmit="return go(event)">
+<label>Направление<select id="svc"></select></label>
+<label>Когда удобно<div class="chips" id="days"></div></label>
+<label>Время<div class="chips" id="times"></div></label>
+<label>Ваше имя<input id="nm" placeholder="Как к вам обращаться"></label>
+<label>Телефон<input id="ph" placeholder="+7 ___ ___-__-__"></label>
+<button class="btn" type="submit">Отправить заявку</button>
+<div class="ok" id="ok"></div>
+</form>
+<div class="info" id="kontakty">
+<div class="ib"><small>Адрес</small>Иркутск, улица Летописца Нита Романова, 31</div>
+<div class="ib"><small>Часы работы</small>Ежедневно, 8:00–20:00, по предварительной записи</div>
+<div class="ib"><small>Телефон</small>+7 904 143-63-09</div>
+<div class="ib"><small>Мы в сети</small>Telegram: @tatyanademyanchuk<br>ВКонтакте: vk.ru/tatyana_demyanchuk</div>
+</div></div>
+</div></section>
+
+<footer><div class="w">© Студия красоты бровей, ресниц и перманентного макияжа, Иркутск · Демо-версия сайта</div></footer>
+
+<script>
+var S=[["Перманентный макияж","Брови, губы, веки","Запись на консультацию"],["Оформление бровей и ресниц","Форма, цвет, уход","Запись на процедуру"],["Обучение мастеров","Для салонов красоты","Узнать о программе"]];
+var cards=document.getElementById('cards'),svc=document.getElementById('svc');
+S.forEach(function(x,i){var d=document.createElement('div');d.className='card';d.innerHTML='<em>0'+(i+1)+'</em><h3>'+x[0]+'</h3><p>'+x[1]+'</p><b>'+x[2]+' →</b>';d.onclick=function(){svc.value=x[0];document.getElementById('zapis').scrollIntoView({behavior:'smooth'})};cards.appendChild(d);var o=document.createElement('option');o.value=x[0];o.textContent=x[0];svc.appendChild(o)});
+function chips(id,arr){var box=document.getElementById(id);arr.forEach(function(v,i){var c=document.createElement('div');c.className='chip'+(i==0?' on':'');c.textContent=v;c.onclick=function(){[].forEach.call(box.children,function(e){e.classList.remove('on')});c.classList.add('on')};box.appendChild(c)})}
+chips('days',['Сегодня','Завтра','Послезавтра','В выходные']);chips('times',['09:00','11:00','13:00','15:00','17:00','19:00']);
+function go(e){e.preventDefault();var n=document.getElementById('nm').value||'гость',o=document.getElementById('ok');o.style.display='block';o.textContent='Спасибо, '+n+'! Заявка принята (демо): мастер свяжется с вами и подтвердит запись.';return false}
+</script>
+</body>
+</html>
