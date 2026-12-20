@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кухня на заказ в Уфе: бесплатный замер и 3D-проект</title>
+<meta name="description" content="Кухни на заказ в Уфе. Бесплатный замер и 3D-проект до оплаты. Оставьте номер, перезвоним в течение рабочего дня.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ec;--ink:#1f1d1a;--mut:#6f675d;--card:#fffdf9;--line:#e4dcd0;--oak:#b98b5e;--oak2:#8a6440;--gr:#2b2b2d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.08}
+header{border-bottom:1px solid var(--line);background:rgba(246,242,236,.9)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600}
+.logo span{color:var(--oak)}
+.tel{font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:56px 0 70px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--oak2);background:#efe3d4;padding:7px 14px;border-radius:30px}
+h1{font-size:clamp(40px,6vw,66px);margin:16px 0 18px}
+.lead{color:var(--mut);font-size:17px;max-width:520px}
+.facts{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}
+.facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:32px}
+.facts span{font-size:13px;color:var(--mut)}
+.f{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;gap:12px;box-shadow:0 30px 60px -36px rgba(60,40,20,.45)}
+.f h2{font-size:30px}
+.f p{color:var(--mut);font-size:14px}
+.f input,.f select{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--line);background:#fff;font:inherit;font-size:16px}
+.btn{padding:16px 24px;border-radius:40px;border:0;background:var(--gr);color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+.ok{display:none;background:#e6f2e9;border:1px solid #9ccaa8;border-radius:14px;padding:14px;color:#25563a}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;padding-bottom:70px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step b{color:var(--oak);font-family:'Cormorant Garamond',serif;font-size:30px}
+.step h3{font-size:22px;margin:4px 0 6px}
+.step p{color:var(--mut);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px;text-align:center}
+.demo{position:fixed;left:12px;bottom:12px;background:#000c;color:#fff;font-size:12px;padding:6px 12px;border-radius:999px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:34px 0 50px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="logo">Основа<span>.</span>Кухни</div><a class="tel" href="tel:+79375003999">+7 937 500-39-99</a></div></header>
+
+<main class="wrap hero">
+<div>
+<span class="tag">Кухни на заказ в Уфе · 5.0 в 2ГИС</span>
+<h1>Кухня по вашим размерам: замер и 3D-проект бесплатно</h1>
+<p class="lead">Проектируем, производим и устанавливаем кухни на заказ. Вы увидите кухню в 3D ещё до оплаты.</p>
+<div class="facts"><div><b>0 ₽</b><span>замер и 3D-проект</span></div><div><b>от 30 дней</b><span>срок изготовления</span></div><div><b>5.0</b><span>рейтинг в 2ГИС</span></div></div>
+</div>
+<form class="f" id="f">
+<h2>Вызвать замерщика</h2>
+<p>Оставьте номер, перезвоним в течение рабочего дня и договоримся о времени.</p>
+<input placeholder="Ваше имя" required>
+<input placeholder="+7 (___) ___-__-__" type="tel" inputmode="tel" required>
+<select><option>Что нужно сделать?</option><option>Кухня</option><option>Шкаф-купе</option><option>Детская мебель</option><option>Другое</option></select>
+<input type="hidden" id="src">
+<button class="btn" type="submit">Вызвать замерщика</button>
+<div class="ok" id="ok">Спасибо! Заявка принята, свяжемся в течение рабочего дня.</div>
+</form>
+</main>
+
+<section class="wrap"><div class="steps">
+<div class="step"><b>1</b><h3>Заявка</h3><p>Оставляете номер на странице</p></div>
+<div class="step"><b>2</b><h3>Замер</h3><p>Бесплатно приезжаем в удобное время</p></div>
+<div class="step"><b>3</b><h3>3D-проект</h3><p>Показываем кухню и согласуем детали</p></div>
+<div class="step"><b>4</b><h3>Изготовление</h3><p>Производим и устанавливаем</p></div>
+</div></section>
+
+<footer>Основа Кухни · Уфа, улица Менделеева, 141</footer>
+<div class="demo">демо-версия</div>
+<script>
+var q=new URLSearchParams(location.search);document.getElementById('src').value=q.get('src')||'';
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.querySelector('button').style.display='none';});
+</script>
+</body>
+</html>
