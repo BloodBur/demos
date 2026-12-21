@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blaim, салон красоты, Иркутск</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1a22;--plum:#5a2742;--rose:#c98a9b;--sand:#f6efe8;--cream:#fbf7f2;--line:#e6d9cf}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:rgba(251,247,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:.18em;font-weight:600;color:var(--plum)}
+nav{display:flex;gap:28px;font-size:14px;letter-spacing:.06em}
+nav a:hover{color:var(--rose)}
+.btn{display:inline-block;background:var(--plum);color:#fff;padding:14px 30px;border-radius:40px;font-size:14px;letter-spacing:.08em;border:0;cursor:pointer;font-family:inherit;transition:.25s}
+.btn:hover{background:#7a3558;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:4vw;padding:120px 6vw 60px;background:radial-gradient(circle at 80% 20%,#f1dfe0 0,transparent 55%),var(--cream)}
+.hero small{letter-spacing:.3em;font-size:12px;color:var(--rose);text-transform:uppercase}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,7vw,92px);line-height:1;margin:18px 0 22px;color:var(--plum);font-weight:600}
+.hero h1 em{font-weight:500;color:var(--rose)}
+.hero p{max-width:480px;font-weight:300;font-size:18px;margin-bottom:34px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.frame{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;overflow:hidden;background:linear-gradient(160deg,#e8c9cf,#9b5a73);position:relative;box-shadow:0 30px 60px rgba(90,39,66,.25)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;left:-14px;bottom:36px;background:#fff;border-radius:18px;padding:14px 20px;box-shadow:0 14px 30px rgba(0,0,0,.12);font-size:13px}
+.badge b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--plum);line-height:1}
+section{padding:100px 6vw}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.5vw,56px);color:var(--plum);font-weight:600;margin-bottom:12px}
+.lead{color:#6c5a62;max-width:560px;font-weight:300;margin-bottom:50px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px 28px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(90,39,66,.12);border-color:var(--rose)}
+.card i{font-style:normal;font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--rose)}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:28px;margin:6px 0 8px;color:var(--plum)}
+.card p{font-weight:300;font-size:15px;color:#6c5a62}
+.band{background:var(--plum);color:#fff;padding:70px 6vw;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.band b{font-family:'Cormorant Garamond',serif;font-size:60px;font-weight:600;display:block;line-height:1}
+.band span{font-weight:300;opacity:.85;font-size:14px;letter-spacing:.08em}
+.promo{background:var(--sand);border-radius:28px;padding:50px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.promo h3{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--plum);margin-bottom:10px}
+form{display:grid;gap:12px}
+input,select{width:100%;padding:15px 18px;border-radius:14px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:15px;color:var(--ink)}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contacts p{margin-bottom:10px;font-weight:300;font-size:17px}
+.contacts b{font-weight:500}
+footer{padding:34px 6vw;border-top:1px solid var(--line);font-size:13px;color:#8a7880;display:flex;justify-content:space-between}
+.demo{position:fixed;left:14px;bottom:14px;background:#2a1a22;color:#fff;font-size:11px;padding:6px 12px;border-radius:20px;opacity:.85;z-index:20}
+@media(max-width:860px){nav{display:none}.hero,.promo,.contacts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.band{grid-template-columns:1fr}.frame{max-width:380px}.promo{padding:30px}}
+</style></head><body>
+<header><div class="logo">BLAIM</div><nav><a href="#services">Услуги</a><a href="#promo">Запись</a><a href="#contacts">Контакты</a></nav><a class="btn" href="#promo">Записаться</a></header>
+<div class="hero"><div><small>Салон красоты · Иркутск</small><h1>Красота,<br><em>которая вам к лицу</em></h1><p>Окрашивание, стрижки, ресницы, маникюр и педикюр в одном месте. Премиальные уходы и внимательные мастера.</p><div class="row"><a class="btn" href="#promo">Записаться онлайн</a><a class="btn ghost" href="#services">Смотреть услуги</a></div></div>
+<div class="frame"><img src="https://i5.photo.2gis.com/main/branch/11/70000001090662492/common" alt="Blaim" onerror="this.style.display='none'"><div class="badge"><b>4.8</b>рейтинг, 314 отзывов в 2ГИС</div></div></div>
+<section id="services"><h2>Услуги</h2><p class="lead">Всё, что нужно для ухода и образа, под одной крышей. Точный прайс администратор уточнит при записи.</p>
+<div class="grid">
+<div class="card"><i>01</i><h3>Окрашивание</h3><p>Окрашивание любой сложности и премиальные уходы за волосами.</p></div>
+<div class="card"><i>02</i><h3>Стрижки</h3><p>Стрижки и укладки, подобранные под форму лица и ваш ритм жизни.</p></div>
+<div class="card"><i>03</i><h3>Ресницы</h3><p>Наращивание и уход, чтобы взгляд был выразительным.</p></div>
+<div class="card"><i>04</i><h3>Маникюр</h3><p>Ногтевой сервис с аккуратным покрытием и безопасной обработкой.</p></div>
+<div class="card"><i>05</i><h3>Педикюр</h3><p>Уход за стопами и покрытие, после которого приятно ходить босиком.</p></div>
+<div class="card"><i>06</i><h3>Премиальные уходы</h3><p>Восстановление и блеск волос после окрашивания и в течение сезона.</p></div>
+</div></section>
+<div class="band"><div><b>4.8</b><span>средняя оценка гостей</span></div><div><b>314</b><span>отзывов в 2ГИС</span></div><div><b>10–21</b><span>работаем ежедневно</span></div></div>
+<section id="promo"><div class="promo"><div><h3>Скидка новым клиентам</h3><p style="font-weight:300">Приходите впервые, и мы сделаем приветственную скидку на услуги. Размер скидки уточнит администратор при записи.</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Заявка принята (демо-версия)'"><select><option>Окрашивание</option><option>Стрижка</option><option>Ресницы</option><option>Маникюр</option><option>Педикюр</option></select><input placeholder="Удобная дата и время"><input placeholder="Ваше имя"><input placeholder="Телефон" type="tel"><button class="btn" type="submit">Записаться</button></form></div></section>
+<section id="contacts" style="padding-top:20px"><h2>Контакты</h2><div class="contacts"><div><p><b>Адрес:</b> Иркутск, территория Гусарская, 2</p><p><b>Телефон:</b> +7 914 908-62-31</p><p><b>Часы работы:</b> ежедневно, 10:00 – 21:00</p></div><div style="background:linear-gradient(135deg,#f1dfe0,#e8c9cf);border-radius:24px;min-height:200px;display:flex;align-items:center;justify-content:center;color:var(--plum);font-family:'Cormorant Garamond',serif;font-size:26px">Карта и маршрут</div></div></section>
+<footer><span>© Blaim, салон красоты</span><span>Иркутск</span></footer>
+<div class="demo">демо-версия</div>
+</body></html>
